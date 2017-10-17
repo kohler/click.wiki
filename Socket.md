@@ -69,8 +69,8 @@ possible, even if there is only a small amount of data. When not set,
 data is buffered until there is a sufficient amount to send out,
 thereby avoiding the frequent sending of small packets, which results
 in poor utilization of the network. Default is true.
-* 
-CLIENT
+
+* CLIENT
 
     Boolean. If set, forces the socket to connect() (if SOCK&#95;STREAM) to
     the specified address/port (if AF&#95;INET) or file handle (if AF&#95;UNIX),

@@ -30,22 +30,22 @@ IPClassifier understands are:
 
 * <strong>ip proto PROTO</strong> — PROTO is an IP protocol name (see below) or a valid IP protocol number.
 Matches packets of the given protocol.
-* 
-<strong>&#91;SRCORDST&#93; host IPADDR</strong>
+
+* <strong>&#91;SRCORDST&#93; host IPADDR</strong>
 
     IPADDR is an IP address and SRCORDST is 'src', 'dst', 'src or dst', or 'src
     and dst'. (If SRCORDST is missing, 'src or dst' is assumed.) Matches
     packets sent to and/or from the given address.
 
-* 
-<strong>&#91;SRCORDST&#93; net NETADDR</strong>
+
+* <strong>&#91;SRCORDST&#93; net NETADDR</strong>
 
     NETADDR is an IP network address (either CIDR-style 'IPADDR/BITS' or
     'IPADDR mask MASK') and SRCORDST is as above. Matches packets sent to
     and/or from the given network.
 
-* 
-<strong>&#91;SRCORDST&#93; &#91;tcp | udp&#93; port PORT</strong>
+
+* <strong>&#91;SRCORDST&#93; &#91;tcp | udp&#93; port PORT</strong>
 
     PORT is a TCP or UDP port name (see below) or number and SRCORDST is as
     above. Matches packets sent to and/or from the given TCP or UDP port. If
@@ -72,21 +72,21 @@ option.
 window length. Note that window scaling is not applied.
 * <strong>icmp type TYPE</strong> — TYPE is a value between 0 and 255 or an ICMP type name (see below). Matches
 ICMP packets with the given ICMP type.
-* 
-<strong>ip&#91;POS:LEN&#93; VALUE</strong>
+
+* <strong>ip&#91;POS:LEN&#93; VALUE</strong>
 
     Matches packets whose IP header field starting at byte position POS, and going
     on for LEN bytes, equals VALUE.  You can say <strong>ip&#91;POS&#93;</strong> instead of
     <strong>ip&#91;POS:1&#93;</strong>.
 
-* 
-<strong>transp&#91;POS:LEN&#93; VALUE</strong>
+
+* <strong>transp&#91;POS:LEN&#93; VALUE</strong>
 
     Like <strong>ip&#91;POS:LEN&#93;</strong>, but for transport header fields.  You can also give
     particular transport protocols, such as <strong>tcp&#91;POS:LEN&#93;</strong>.
 
-* 
-<strong>&#91;SRCORDST&#93; ether host ETH</strong>
+
+* <strong>&#91;SRCORDST&#93; ether host ETH</strong>
 
     Matches packets whose source and/or destination Ethernet address matches ETH.
     The packet's MAC header annotation must be set.

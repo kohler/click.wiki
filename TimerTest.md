@@ -49,8 +49,8 @@ ELEMENT HANDLERS
 
 * <strong>scheduled</strong> (read/write) — Boolean. Returns whether the TimerTest's timer is scheduled.
 * <strong>expiry</strong> (read-only) — Timestamp. Returns the expiration time for the TimerTest's timer, if any.
-* 
-<strong>schedule&#95;after</strong> (write-only)
+
+* <strong>schedule&#95;after</strong> (write-only)
 
     Schedule the TimerTest's timer to fire after a given time.
 

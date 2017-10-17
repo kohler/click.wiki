@@ -100,13 +100,13 @@ ELEMENT HANDLERS
     
 
 * <strong>count</strong> (read-only) — Returns the number of packets output so far.
-* 
-<strong>reset&#95;counts</strong> (write-only)
+
+* <strong>reset&#95;counts</strong> (write-only)
 
     Resets "count" to 0.
 
-* 
-<strong>sampling&#95;prob</strong> (read-only)
+
+* <strong>sampling&#95;prob</strong> (read-only)
 
     Returns the sampling probability (see the SAMPLE keyword argument).
 
@@ -116,23 +116,23 @@ ELEMENT HANDLERS
 * <strong>filesize</strong> (read-only) — Returns the length of the FromDump file, in bytes, or "-" if that length
 cannot be determined (because the file was compressed, for example).
 * <strong>filepos</strong> (read/write) — Returns or sets FromDump's position in the (uncompressed) file, in bytes.
-* 
-<strong>packet&#95;filepos</strong> (read-only)
+
+* <strong>packet&#95;filepos</strong> (read-only)
 
     Returns the (uncompressed) file position of the last packet emitted, in bytes.
     This handler is useful for elements like [AggregateIPFlows](AggregateIPFlows) that can record
     statistics about portions of a trace; with packet&#95;filepos, they can note
     exactly where the relevant portion begins.
 
-* 
-<strong>extend&#95;interval</strong> (write-only)
+
+* <strong>extend&#95;interval</strong> (write-only)
 
     Text is a time interval. If END&#95;TIME or one of its cousins was specified, then
     writing to this handler extends END&#95;TIME by that many seconds. Also, ACTIVE is
     set to true.
 
-* 
-<strong>reset&#95;timing</strong> (write-only)
+
+* <strong>reset&#95;timing</strong> (write-only)
 
     Resets timing information.  Useful when TIMING is true and you skate around in
     the file by writing <code>filepos</code>.

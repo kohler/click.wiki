@@ -32,14 +32,14 @@ ELEMENT HANDLERS
     
 
 * <strong>switch</strong> (read/write) — Return or set the K parameter.
-* 
-<strong>CLICK&#95;LLRPC&#95;GET&#95;SWITCH</strong> (llrpc)
+
+* <strong>CLICK&#95;LLRPC&#95;GET&#95;SWITCH</strong> (llrpc)
 
     Argument is a pointer to an integer, in which the [Switch](Switch)'s K parameter is
     stored.
 
-* 
-<strong>CLICK&#95;LLRPC&#95;SET&#95;SWITCH</strong> (llrpc)
+
+* <strong>CLICK&#95;LLRPC&#95;SET&#95;SWITCH</strong> (llrpc)
 
     Argument is a pointer to an integer. Sets the K parameter to that integer.
 

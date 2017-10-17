@@ -30,8 +30,8 @@ ELEMENT HANDLERS
 
 * <strong>debug</strong> (read/write) — Enable debugging
 * <strong>eth</strong> (read/write) — Station's MAC address
-* 
-<strong>send&#95;probe write</strong> (only)
+
+* <strong>send&#95;probe write</strong> (only)
 
     Sends a probe request
 

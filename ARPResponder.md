@@ -53,8 +53,8 @@ ELEMENT HANDLERS
 
 * <strong>table</strong> (read-only) — Return the ARPResponder's current table, with one IP network entry per
 line.
-* 
-<strong>lookup</strong> (read with parameters)
+
+* <strong>lookup</strong> (read with parameters)
 
     Takes an IP address as a parameter and returns the corresponding Ethernet
     address, if any.

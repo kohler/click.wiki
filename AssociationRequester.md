@@ -31,8 +31,8 @@ ELEMENT HANDLERS
 * <strong>bssid</strong> (read/write) — The bssid to associate to
 * <strong>eth</strong> (read/write) — The station's ethernet address
 * <strong>ssid</strong> (read/write) — The ssid to associate to
-* 
-<strong>listen&#95;interval</strong> (read/write)
+
+* <strong>listen&#95;interval</strong> (read/write)
 
     The listen interval for the station, in milliseconds
 

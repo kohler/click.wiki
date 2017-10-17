@@ -48,14 +48,14 @@ ELEMENT HANDLERS
     
 
 * <strong>count</strong> (read-only) — Returns the total number of packets seen.
-* 
-<strong>received <em>AGG</em></strong> (read-only)
+
+* <strong>received <em>AGG</em></strong> (read-only)
 
     Returns a newline-separated list of packet numbers in aggregate <em>AGG</em> that
     were received on any input.
 
-* 
-<strong>undelivered <em>AGG</em></strong> (read-only)
+
+* <strong>undelivered <em>AGG</em></strong> (read-only)
 
     Returns a newline-separated list of packet numbers in aggregate <em>AGG</em> that
     were received on input 0, but not received on input 1.  Only available if the

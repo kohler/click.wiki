@@ -106,8 +106,8 @@ names a global handler. (There are seven global read handlers, named
 that terminates) the READDATA line as arguments, and return the results with
 "DATA <em>n</em>" as in the READ command. Introduced in version 1.2 of the
 ControlSocket protocol.
-* 
-READUNTIL <em>handler</em> <em>terminator</em>
+
+* READUNTIL <em>handler</em> <em>terminator</em>
 
     Call a read <em>handler</em> and return the results with "DATA <em>n</em>" as in the READ
     command. Parameters for <em>handler</em> are read from the input stream. Parameter
@@ -117,15 +117,15 @@ READUNTIL <em>handler</em> <em>terminator</em>
     <em>terminator</em> and the input lines. Introduced in version 1.3 of the
     ControlSocket protocol.
 
-* 
-WRITE <em>handler</em> <em>params...</em>
+
+* WRITE <em>handler</em> <em>params...</em>
 
     Call a write <em>handler</em>, passing the <em>params</em>, if any, as arguments.
 
 * WRITEDATA <em>handler</em> <em>n</em> — Call a write <em>handler</em>. The arguments to pass are the <em>n</em> bytes immediately
 following (the CRLF that terminates) the WRITEDATA line.
-* 
-WRITEUNTIL <em>handler</em> <em>terminator</em>
+
+* WRITEUNTIL <em>handler</em> <em>terminator</em>
 
     Call a write <em>handler</em>. The arguments to pass are the read from the input
     stream, stopping at the first line that equals <em>terminator</em>.
@@ -134,8 +134,8 @@ WRITEUNTIL <em>handler</em> <em>terminator</em>
 for readable handlers, and an appropriate error status for non-readable
 handlers or nonexistent handlers.
 * CHECKWRITE <em>handler</em> — Checks whether a <em>handler</em> exists and is writable.
-* 
-LLRPC <em>llrpc</em> &#91;<em>n</em>&#93;
+
+* LLRPC <em>llrpc</em> &#91;<em>n</em>&#93;
 
     Call an LLRPC <em>llrpc</em> and return the results. <em>Llrpc</em> should have the form
     <code><em>element</em>&#35;<em>hexnumber</em></code>. The <code><em>hexnumber</em></code> is the LLRPC number, from

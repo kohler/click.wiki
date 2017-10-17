@@ -94,8 +94,8 @@ continues to be updated and route ads continue to be sent.  When
 the node becomes unpaused, packets are routed using the real route
 table.  The node is initially unpaused.  This functionality may be
 disabled at compile-time.
-* 
-<strong>use&#95;old&#95;route</strong> (read/write)
+
+* <strong>use&#95;old&#95;route</strong> (read/write)
 
     Unsigned integer 0-2.  If 0 (default), immediately use routes with
     newer sequence numbers.  If 1, only use new routes after the

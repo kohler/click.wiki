@@ -139,8 +139,8 @@ next instruction.  TIME has microsecond precision.
     
 
 * '<code>label</code> LABEL' — Defines a label named LABEL.
-* 
-'<code>goto</code> LABEL &#91;CONDITION&#93;'
+
+* '<code>goto</code> LABEL &#91;CONDITION&#93;'
 
     Transfers control to the named label.  Script elements detect loops; if an
     element's script appears to be looping (it executes 1000 goto instructions
@@ -165,15 +165,15 @@ drop the packet.
 * '<code>stop</code>' — End execution of this script as by '<code>end</code>', and additionally ask the driver
 to stop.  (A TYPE DRIVER Script, or [DriverManager](DriverManager) element, can intercept
 this request.)
-* 
-'<code>return</code> &#91;VALUE&#93;', '<code>returnq</code> &#91;VALUE&#93;'
+
+* '<code>return</code> &#91;VALUE&#93;', '<code>returnq</code> &#91;VALUE&#93;'
 
     End execution of this script.  In passive scripts, VALUE is returned as the
     value of the <code>run</code> handler.  In packet scripts, VALUE is the port on which
     the packet should be emitted.
 
-* 
-'<code>error</code> &#91;MSG&#93;', '<code>errorq</code> &#91;MSG&#93;'
+
+* '<code>error</code> &#91;MSG&#93;', '<code>errorq</code> &#91;MSG&#93;'
 
     End execution of the script and indicate an error.  The optional error message
     MSG is reported if given.
@@ -197,8 +197,8 @@ are:
 
 * <code>ACTIVE</code> — The script starts running as soon as the router is initialized. ACTIVE is
 the default for Script elements without ports.
-* 
-<code>PASSIVE</code>
+
+* <code>PASSIVE</code>
 
     The script runs in response to a handler, namely the <code>run</code> handler.
     Passive scripts can help build complex handlers from existing simple ones; for
@@ -219,8 +219,8 @@ the default for Script elements without ports.
 script, the <code>$input</code> variable equals the packet input port. The script's
 return value is used as the output port number. PACKET is the default for
 Script elements with ports.
-* 
-<code>PROXY</code>
+
+* <code>PROXY</code>
 
     The script runs in response to <em>any</em> handler (except Script's predefined
     handlers).  Within the script, the <code>$0</code> variable equals the handler's name,
@@ -298,28 +298,28 @@ ELEMENT HANDLERS
 * <strong>goto</strong> (write-only) — Move the instruction pointer to the specified label.
 * <strong>run</strong> (read/write) — Run the script.  If the script ends with a '<code>return</code>' instruction, then the
 handler returns with that value.
-* 
-<strong>add</strong> (read with parameters)
+
+* <strong>add</strong> (read with parameters)
 
     Useful for arithmetic.  Adds a space-separated list of integers; for example,
     '<code>add 10 5 2</code>' returns "<code>17</code>".  (At user level, the arithmetic and
     comparison operators can parse floating-point numbers as well as integers.)
 
-* 
-<strong>sub</strong> (read with parameters)
+
+* <strong>sub</strong> (read with parameters)
 
     Subtracts a space-separated list of
     numbers; for example, '<code>sub 10 5 2</code>' returns
     "<code>3</code>".
 
-* 
-<strong>min, max</strong> (read with parameters)
+
+* <strong>min, max</strong> (read with parameters)
 
     Finds the minimum or maximum of a space-separated list of
     numbers; for example, '<code>max 5 10 2</code>' returns "<code>10</code>".
 
-* 
-<strong>mul, div, idiv</strong> (read with parameters)
+
+* <strong>mul, div, idiv</strong> (read with parameters)
 
     Multiplies or divides a space-separated list of numbers and returns the
     result.  At user level, the '<code>idiv</code>' handler truncates its result to an
@@ -327,116 +327,116 @@ handler returns with that value.
     floating-point number; in the kernel, '<code>idiv</code>' and '<code>div</code>' both perform
     integer division.
 
-* 
-<strong>mod, rem</strong> (read with parameters)
+
+* <strong>mod, rem</strong> (read with parameters)
 
     Returns the remainder of two space-separated numbers; for example, '<code>mod 7 3</code>'
     returns "<code>1</code>".  '<code>mod</code>' expects integer operands and returns the integer
     modulus.  At user level, '<code>rem</code>' implements floating-point remainder; in the
     kernel, it is the same as '<code>mod</code>'.
 
-* 
-<strong>neg</strong> (read with parameters)
+
+* <strong>neg</strong> (read with parameters)
 
     Returns the negative of its numeric parameter.
 
-* 
-<strong>abs</strong> (read with parameters)
+
+* <strong>abs</strong> (read with parameters)
 
     Returns the absolute value of its numeric parameter.
 
-* 
-<strong>eq, ne, lt, gt, le, ge</strong> (read with parameters)
+
+* <strong>eq, ne, lt, gt, le, ge</strong> (read with parameters)
 
     Compares two parameters and returns the result.  For example, '<code>eq 10 0xA</code>'
     returns "<code>true</code>", and '<code>le 9 8</code>' returns "<code>false</code>".  If either parameter
     cannot be interpreted as a number, performs a string comparison in bytewise
     lexicographic order.  For example, '<code>eq 10x 10x</code>' returns "<code>true</code>".
 
-* 
-<strong>not</strong> (read with parameters)
+
+* <strong>not</strong> (read with parameters)
 
     Useful for true/false operations.  Parses its parameter as a Boolean and
     returns its negation.
 
-* 
-<strong>and, or</strong> (read with parameters)
+
+* <strong>and, or</strong> (read with parameters)
 
     Useful for true/false operations.  Parses all parameters as Booleans and
     returns their conjunction or disjunction, respectively.
 
-* 
-<strong>nand, nor</strong> (read with parameters)
+
+* <strong>nand, nor</strong> (read with parameters)
 
     Like "not (and ...)" and "not (or ...)", respectively.
 
-* 
-<strong>if</strong> (read with parameters)
+
+* <strong>if</strong> (read with parameters)
 
     Expects three space-separated parameters, the first a Boolean.  Returns the
     second parameter if the Boolean is true, or the third parameter if the Boolean
     is false.
 
-* 
-<strong>in</strong> (read with parameters)
+
+* <strong>in</strong> (read with parameters)
 
     Returns true if the first space-separated argument equals any of the other
     arguments, using string comparison.  For example, '<code>in foo bar foo</code>'
     returns "<code>true</code>".
 
-* 
-<strong>sprintf</strong> (read with parameters)
+
+* <strong>sprintf</strong> (read with parameters)
 
     Parses its parameters as a space-separated list of arguments.  The first
     argument is a format string; the remaining arguments are formatted
     accordingly.  For example, '<code>sprintf "%05x" 127</code>' returns "<code>0007F</code>".
 
-* 
-<strong>random</strong> (read with parameters)
+
+* <strong>random</strong> (read with parameters)
 
     Given zero arguments, returns a random integer between 0 and RAND&#95;MAX.  Given
     one argument N, returns a random integer between 0 and N-1.  Given two
     arguments N1 and N2, returns a random integer between N1 and N2.
 
-* 
-<strong>length</strong> (read with parameters)
+
+* <strong>length</strong> (read with parameters)
 
     Returns the length of its parameter string as a decimal number.  For
     example, '<code>read abcdef</code>' returns "<code>5</code>".
 
-* 
-<strong>unquote</strong> (read with parameters)
+
+* <strong>unquote</strong> (read with parameters)
 
     Returns its parameter string with one layer of quotes removed.
 
-* 
-<strong>readable, writable</strong> (read with parameters)
+
+* <strong>readable, writable</strong> (read with parameters)
 
     Parses its parameters as a space-separated list of handler names.  Returns
     true if all the named handlers exist and are readable (or writable).
 
 * <strong>now</strong> (read-only) — Returns the current timestamp.
-* 
-<strong>cat</strong> (read with parameters)
+
+* <strong>cat</strong> (read with parameters)
 
     User-level only.  Argument is a filename; reads and returns the file's
     contents.  This handler is not accessible via ControlSocket.
 
-* 
-<strong>catq</strong> (read with parameters)
+
+* <strong>catq</strong> (read with parameters)
 
     User-level only.  Like cat, but returns a quoted version of the file.
 
-* 
-<strong>kill</strong> (read with parameters)
+
+* <strong>kill</strong> (read with parameters)
 
     User-level only.  Argument is a signal ID followed by one or more process
     IDs.  Those processes are killed by that signal.  This handler is not
     accessible via ControlSocket.  The "$$" variable may be useful when calling
     <code>kill</code>; it expands to the driver's process ID.
 
-* 
-<strong>get</strong> (read with parameters)
+
+* <strong>get</strong> (read with parameters)
 
     The argument is a variable name.  Returns the value of that script variable.
 

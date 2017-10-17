@@ -47,8 +47,8 @@ average queue length equals MAX&#95;THRESH.
 * QUEUES — This argument is a space-separated list of Storage element names. RED will use
 those elements' queue lengths, rather than any elements found via flow-based
 router context.
-* 
-STABILITY
+
+* STABILITY
 
     Unsigned. This number determines how stable the average queue size is -- that
     is, how quickly it changes due to fluctuations in the instantaneous queue
@@ -101,8 +101,8 @@ ELEMENT HANDLERS
 * <strong>max&#95;p</strong> (read/write) — Returns or sets the MAX&#95;P configuration parameter.
 * <strong>drops</strong> (read-only) — Returns the number of packets dropped so far.
 * <strong>queues</strong> (read-only) — Returns the Queues associated with this RED element, listed one per line.
-* 
-<strong>avg&#95;queue&#95;size</strong> (read-only)
+
+* <strong>avg&#95;queue&#95;size</strong> (read-only)
 
     Returns the current average queue size.
 

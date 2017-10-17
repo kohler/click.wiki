@@ -49,8 +49,8 @@ packets as follows:
 
 * 'drop' or 'discard' — Discards input packets.
 * 'pass OUTPUT' — Sends input packets to output port OUTPUT.  No mappings are installed.
-* 
-'keep FOUTPUT ROUTPUT'
+
+* 'keep FOUTPUT ROUTPUT'
 
     Installs mappings that preserve the input packet's flow ID.  Specifically,
     given an input packet with flow ID (SA, SP, DA, DP, PROTO), two mappings are
@@ -62,8 +62,8 @@ packets as follows:
     packets from the reply flow are emitted on output port ROUTPUT unchanged.
 
 
-* 
-'pattern SADDR SPORT DADDR DPORT FOUTPUT ROUTPUT'
+
+* 'pattern SADDR SPORT DADDR DPORT FOUTPUT ROUTPUT'
 
     Creates a mapping according to the given pattern, 'SADDR SPORT DADDR DPORT'.
     Any pattern field may be a dash '-', in which case the packet's corresponding

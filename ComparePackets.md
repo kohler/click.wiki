@@ -40,14 +40,14 @@ ELEMENT HANDLERS
     
 
 * <strong>diffs</strong> (read-only) — Returns the number of different packet pairs seen.
-* 
-<strong>diff&#95;details</strong> (read-only)
+
+* <strong>diff&#95;details</strong> (read-only)
 
     Returns a text file showing how many different packet pairs ComparePackets has
     seen, subdivided by type of difference.
 
-* 
-<strong>all&#95;same</strong> (read-only)
+
+* <strong>all&#95;same</strong> (read-only)
 
     Returns "true" iff all packet pairs seen so far have been identical.
 

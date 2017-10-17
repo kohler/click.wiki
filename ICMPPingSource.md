@@ -59,8 +59,8 @@ ELEMENT HANDLERS
 * <strong>count</strong> (read-only) — Reports the number of packets sent so far.
 * <strong>limit</strong> (write-only) — Sets the LIMIT argument.
 * <strong>interval</strong> (write-only) — Sets the INTERVAL argument.
-* 
-<strong>reset&#95;counts</strong> (write-only)
+
+* <strong>reset&#95;counts</strong> (write-only)
 
     Resets all counters to zero.
 

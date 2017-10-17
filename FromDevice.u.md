@@ -97,13 +97,13 @@ ELEMENT HANDLERS
     
 
 * <strong>count</strong> (read-only) — Returns the number of packets read by the device.
-* 
-<strong>reset&#95;counts</strong> (write-only)
+
+* <strong>reset&#95;counts</strong> (write-only)
 
     Resets "count" to zero.
 
-* 
-<strong>kernel&#95;drops</strong> (read-only)
+
+* <strong>kernel&#95;drops</strong> (read-only)
 
     Returns the number of packets dropped by the kernel, probably due to memory
     constraints, before [FromDevice](FromDevice) could get them. This may be an integer; the

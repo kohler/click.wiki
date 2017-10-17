@@ -36,15 +36,15 @@ ELEMENT HANDLERS
     
 
 * <strong>length</strong> (read-only) — Returns the current number of packets in the queue.
-* 
-<strong>highwater&#95;length</strong> (read-only)
+
+* <strong>highwater&#95;length</strong> (read-only)
 
     Returns the maximum number of packets that have ever been in the queue at once.
 
 * <strong>capacity</strong> (read/write) — Returns or sets the queue's capacity.
 * <strong>drops</strong> (read-only) — Returns the number of packets dropped by the queue so far.
-* 
-<strong>reset&#95;counts</strong> (write-only)
+
+* <strong>reset&#95;counts</strong> (write-only)
 
     When written, resets the <code>drops</code> and <code>highwater&#95;length</code> counters.
 

@@ -65,8 +65,8 @@ ELEMENT HANDLERS
 
 * <strong>table</strong> (read-only) — Returns a human-readable description of the TCPRewriter's current mapping
 table.
-* 
-<strong>lookup</strong> (read)
+
+* <strong>lookup</strong> (read)
 
     Takes a flow as a space-separated
             saddr sport daddr dport

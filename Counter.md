@@ -43,56 +43,56 @@ ELEMENT HANDLERS
     
 
 * <strong>count</strong> (read-only) — Returns the number of packets that have passed through since the last reset.
-* 
-<strong>byte&#95;count</strong> (read-only)
+
+* <strong>byte&#95;count</strong> (read-only)
 
     Returns the number of bytes that have passed through since the last reset.
 
 * <strong>rate</strong> (read-only) — Returns the recent arrival rate, measured by exponential
 weighted moving average, in packets per second.
-* 
-<strong>bit&#95;rate</strong> (read-only)
+
+* <strong>bit&#95;rate</strong> (read-only)
 
     Returns the recent arrival rate, measured by exponential
     weighted moving average, in bits per second.
 
-* 
-<strong>byte&#95;rate</strong> (read-only)
+
+* <strong>byte&#95;rate</strong> (read-only)
 
     Returns the recent arrival rate, measured by exponential
     weighted moving average, in bytes per second.
 
-* 
-<strong>reset&#95;counts</strong> (write-only)
+
+* <strong>reset&#95;counts</strong> (write-only)
 
     Resets the counts and rates to zero.
 
 * <strong>reset</strong> (write-only) — Same as 'reset&#95;counts'.
-* 
-<strong>count&#95;call</strong> (write-only)
+
+* <strong>count&#95;call</strong> (write-only)
 
     Writes a new COUNT&#95;CALL argument. The handler can be omitted.
 
-* 
-<strong>byte&#95;count&#95;call</strong> (write-only)
+
+* <strong>byte&#95;count&#95;call</strong> (write-only)
 
     Writes a new BYTE&#95;COUNT&#95;CALL argument. The handler can be omitted.
 
-* 
-<strong>CLICK&#95;LLRPC&#95;GET&#95;RATE</strong> (llrpc)
+
+* <strong>CLICK&#95;LLRPC&#95;GET&#95;RATE</strong> (llrpc)
 
     Argument is a pointer to an integer that must be 0.  Returns the recent
     arrival rate (measured by exponential weighted moving average) in
     packets per second.
 
-* 
-<strong>CLICK&#95;LLRPC&#95;GET&#95;COUNT</strong> (llrpc)
+
+* <strong>CLICK&#95;LLRPC&#95;GET&#95;COUNT</strong> (llrpc)
 
     Argument is a pointer to an integer that must be 0 (packet count) or 1 (byte
     count). Returns the current packet or byte count.
 
-* 
-<strong>CLICK&#95;LLRPC&#95;GET&#95;COUNTS</strong> (llrpc)
+
+* <strong>CLICK&#95;LLRPC&#95;GET&#95;COUNTS</strong> (llrpc)
 
     Argument is a pointer to a click&#95;llrpc&#95;counts&#95;st structure (see
     <click/llrpc.h>). The <code>keys</code> components must be 0 (packet count) or 1 (byte

@@ -51,8 +51,8 @@ comes the offset and length, which can take several forms:
 * <code>&#91;OFFSET:LENGTH&#93;</code> — The LENGTH bytes starting at byte OFFSET.
 * <code>&#91;OFFSET1-OFFSET2&#93;</code> — From byte OFFSET1 to byte OFFSET2, inclusive.
 * <code>&#91;OFFSET&#93;</code> — The single byte at OFFSET.
-* 
-<code>{OFFSET:LENGTH}</code>, <code>{OFFSET1-OFFSET2}</code>, <code>{OFFSET}</code>
+
+* <code>{OFFSET:LENGTH}</code>, <code>{OFFSET1-OFFSET2}</code>, <code>{OFFSET}</code>
 
     Similar, but OFFSETs and LENGTHs are measured in bits.
 
@@ -114,14 +114,14 @@ ELEMENT HANDLERS
 
 * <strong>header</strong> (read-only) — Returns the header type AggregateIP is using: either "ip", "transp", or
 "payload".
-* 
-<strong>bit&#95;offset</strong> (read-only)
+
+* <strong>bit&#95;offset</strong> (read-only)
 
     Returns the offset into the header of the start of the aggregated field, in
     bits.
 
-* 
-<strong>bit&#95;length</strong> (read-only)
+
+* <strong>bit&#95;length</strong> (read-only)
 
     Returns the length of the aggregated field, in bits.
 

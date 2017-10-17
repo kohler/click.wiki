@@ -46,8 +46,8 @@ INPUTSPEC handle input packets as follows:
 
 * 'drop' or 'discard' — Discards input packets.
 * 'pass OUTPUT' — Sends input packets to output port OUTPUT.  No mappings are installed.
-* 
-'keep FOUTPUT ROUTPUT'
+
+* 'keep FOUTPUT ROUTPUT'
 
     Installs mappings that preserve the input packet's flow ID.  Specifically,
     given an input packet with flow ID (SA, SP, DA, DP, PROTO), two mappings are
@@ -59,8 +59,8 @@ INPUTSPEC handle input packets as follows:
     packets from the reply flow are emitted on output port ROUTPUT unchanged.
 
 
-* 
-'pattern SADDR SPORT DADDR DPORT FOUTPUT ROUTPUT'
+
+* 'pattern SADDR SPORT DADDR DPORT FOUTPUT ROUTPUT'
 
     Creates a mapping according to the given pattern, 'SADDR SPORT DADDR DPORT'.
     Any pattern field may be a dash '-', in which case the packet's corresponding
@@ -116,8 +116,8 @@ than TCP&#95;DONE&#95;TIMEOUT.
 successfully processed packet. Defaults to 5 seconds. Incoming flows are
 dropped if an IPRewriter's mapping table is full of guaranteed flows.
 * UDP&#95;TIMEOUT <em>time</em> — Time out UDP connections every <em>time</em> seconds. Default is 5 minutes.
-* 
-UDP&#95;STREAMING&#95;TIMEOUT <em>time</em>
+
+* UDP&#95;STREAMING&#95;TIMEOUT <em>time</em>
 
     Timeout UDP streaming connections every <em>time</em> seconds. A "streaming"
     connection, in contrast to an "RPC-like" connection, comprises at least 3
@@ -158,21 +158,21 @@ ELEMENT HANDLERS
 space-separated numbers, where the first is the capacity and the second is the
 short-term flow reservation.  When writing, the short-term reservation can be
 omitted; it is then set to the minimum of 50 and one-eighth the capacity.
-* 
-<strong>tcp&#95;table</strong> (read-only)
+
+* <strong>tcp&#95;table</strong> (read-only)
 
     Returns a human-readable description of the IPRewriter's current TCP mapping
     table. An unparsed mapping includes both directions' output ports; the
     relevant output port is starred.
 
-* 
-<strong>udp&#95;table</strong> (read-only)
+
+* <strong>udp&#95;table</strong> (read-only)
 
     Returns a human-readable description of the IPRewriter's current UDP mapping
     table.
 
-* 
-<strong>tcp&#95;lookup</strong> (read)
+
+* <strong>tcp&#95;lookup</strong> (read)
 
     Takes a TCP flow as a space-separated
             saddr sport daddr dport

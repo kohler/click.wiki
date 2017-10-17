@@ -90,8 +90,8 @@ ELEMENT HANDLERS
 
 * <strong>table</strong> (read-only) — Returns a human-readable description of the IPAddrRewriter's current mapping
 table.
-* 
-<strong>table&#95;size</strong> (read-only)
+
+* <strong>table&#95;size</strong> (read-only)
 
     Returns the number of mappings in the table.
 

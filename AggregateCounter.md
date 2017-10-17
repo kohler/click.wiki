@@ -52,8 +52,8 @@ Default is true.
 Default is never to stop.
 * AGGREGATE&#95;FREEZE — Unsigned. Freeze the AggregateCounter once <em>N</em> distinct aggregates have been
 seen. Default is never to freeze.
-* 
-AGGREGATE&#95;CALL
+
+* AGGREGATE&#95;CALL
 
     Argument is '<em>N</em> <em>HANDLER</em> &#91;<em>VALUE</em>&#93;'. Call the given write handler, with
     the supplied value, once <em>N</em> distinct aggregates have been seen.
@@ -65,8 +65,8 @@ AGGREGATE&#95;CALL
 reached or exceeded <em>N</em>. Default is never to stop.
 * COUNT&#95;FREEZE — Unsigned. Freeze the AggregateCounter once the total count has reached or
 exceeded <em>N</em>. Default is never to freeze.
-* 
-COUNT&#95;CALL
+
+* COUNT&#95;CALL
 
     Argument is '<em>N</em> <em>HANDLER</em> &#91;<em>VALUE</em>&#93;'. Call the given write handler, with
     the supplied value, once the total count has reached or exceeded <em>N</em>.
@@ -117,8 +117,8 @@ inactive ('false'), it does not record information about any packets that
 pass. It starts out active.
 * <strong>stop</strong> (write-only) — When any value is written to this handler, AggregateCounter sets 'active' to
 false and additionally stops the driver.
-* 
-<strong>counts&#95;pdf</strong> (write-only)
+
+* <strong>counts&#95;pdf</strong> (write-only)
 
     When any value is written to this handler, AggregateCounter will recalculate
     its counters. The new aggregate identifiers equal the old counts; the new
@@ -128,13 +128,13 @@ false and additionally stops the driver.
     aggregate, with its number of occurrences in the multiset as its count.
 
 * <strong>banner</strong> (read/write) — Returns or sets the BANNER setting.
-* 
-<strong>aggregate&#95;call</strong> (read/write)
+
+* <strong>aggregate&#95;call</strong> (read/write)
 
     Returns or sets the AGGREGATE&#95;CALL setting.
 
-* 
-<strong>count&#95;call</strong> (read/write)
+
+* <strong>count&#95;call</strong> (read/write)
 
     Returns or sets the COUNT&#95;CALL setting.
 

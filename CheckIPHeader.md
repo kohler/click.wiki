@@ -86,8 +86,8 @@ ELEMENT HANDLERS
     
 
 * <strong>drops</strong> (read-only) — Returns the number of incorrect packets CheckIPHeader has seen.
-* 
-<strong>drop&#95;details</strong> (read-only)
+
+* <strong>drop&#95;details</strong> (read-only)
 
     Returns a text file showing how many erroneous packets CheckIPHeader has seen,
     subdivided by error. Only available if the DETAILS keyword argument was true.

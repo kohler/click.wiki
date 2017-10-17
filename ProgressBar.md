@@ -98,8 +98,8 @@ will not redraw itself.
 * <strong>banner</strong> (read/write) — Returns or sets the BANNER string.
 * <strong>poshandler</strong> (read/write) — Returns or sets the read handlers used to read the position, as a
 space-separated list.
-* 
-<strong>sizehandler</strong> (read/write)
+
+* <strong>sizehandler</strong> (read/write)
 
     Returns or sets the read handlers used to read the size, as a space-separated
     list.

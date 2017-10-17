@@ -46,8 +46,8 @@ is preserved as well. CLASS 3 preserves classes A, B, and C, and CLASS 4
 preserves classes A, B, C, and D. The CLASS flag works by preserving leading
 one bits; higher CLASSes, up to 32, preserve more one bits. Default CLASS is 0
 (no preservation).
-* 
-PRESERVE&#95;8
+
+* PRESERVE&#95;8
 
     Space-separated list of integers. Preserve the listed 8-bit prefixes. For
     example, with 'PRESERVE&#95;8 18', an output address is in the network 18.0.0.0/8

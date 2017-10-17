@@ -102,8 +102,8 @@ ELEMENT HANDLERS
 * <strong>filesize</strong> (read-only) — Returns the length of the FromDAGDump file, in bytes, or "-" if that length
 cannot be determined (because the file was compressed, for example).
 * <strong>filepos</strong> (read-only) — Returns FromDAGDump's position in the (uncompressed) file, in bytes.
-* 
-<strong>extend&#95;interval</strong> (write-only)
+
+* <strong>extend&#95;interval</strong> (write-only)
 
     Text is a time interval. If END&#95;TIME or one of its cousins was specified, then
     writing to this handler extends END&#95;TIME by that many seconds. Also, ACTIVE is
