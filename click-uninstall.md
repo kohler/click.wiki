@@ -7,7 +7,7 @@ Synopsis
 --------
 
 **click-uninstall**
-<i>&#46;options&#46;</i>
+<i>&#91;options&#93;</i>
 
 Description
 -----------

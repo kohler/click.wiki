@@ -7,9 +7,9 @@ Synopsis
 --------
 
 **click-xform**
-&#46;<i>options</i>&#46;
-&#46;<i>param</i>=<i>value</i> ...&#46;
-&#46;<i>router-file</i> &#46;<i>pattern-files</i>...&#46;&#46;
+&#91;<i>options</i>&#93;
+&#91;<i>param</i>=<i>value</i> ...&#93;
+&#91;<i>router-file</i> &#91;<i>pattern-files</i>...&#93;&#93;
 
 Description
 -----------
@@ -28,7 +28,7 @@ of one pattern text and one replacement text. The replacement for a pattern
 named
 ‘<i>X</i>’
 must be named
-‘<i>X</i>&#46;Replacement’.
+‘<i>X</i>&#95;Replacement’.
 This example pattern file replaces all Queues with Queue-Shaper
 combinations:
 
@@ -36,7 +36,7 @@ combinations:
 > <pre>elementclass QueuePattern {
 >   input -&gt; Queue -&gt; output;
 > }
-> elementclass QueuePattern&#46;Replacement {
+> elementclass QueuePattern&#95;Replacement {
 >   input -&gt; Queue -&gt; Shaper(200) -&gt; output;
 > }
 > </pre>
@@ -52,7 +52,7 @@ The formal definition of matching is given below.
 
 Any configuration strings in the pattern must match the configuration
 strings in the configuration subset. The pattern can use variables, which
-look like ‘$&#46;letters, numbers and underscores&#46;’, to match a set of
+look like ‘$&#91;letters, numbers and underscores&#93;’, to match a set of
 configuration strings; except for variables, the strings must match
 verbatim. A variable matches a single configuration argument. The same
 variable can be used multiple times in a pattern; if so, then it must match
@@ -66,7 +66,7 @@ applying this pattern
 >   input -&gt; Meter($a)
 >         -&gt; Shaper($b) -&gt; output;
 > }
-> elementclass Meters&#46;Replacement {
+> elementclass Meters&#95;Replacement {
 >   input -&gt; Meter($b)
 >         -&gt; SlowShaper($a) -&gt; output;
 > }
@@ -97,13 +97,13 @@ match the same text:
 > <pre>elementclass Evil1 {
 >   input -&gt; Queue -&gt; output;
 > }
-> elementclass Evil1&#46;Replacement {
+> elementclass Evil1&#95;Replacement {
 >   input -&gt; Queue -&gt; output;
 > }
 > elementclass Evil2 {
 >   input -&gt; Queue -&gt; output;
 > }
-> elementclass Evil2&#46;Replacement {
+> elementclass Evil2&#95;Replacement {
 >   input -&gt; Queue -&gt; output;
 > }
 > </pre>
@@ -196,16 +196,16 @@ map(<i>p</i>) also has class <i>K</i>).
 assignment.    
 
 3. For every connection
-‘<i>p1</i> &#46;<i>x</i>&#46; -&gt; &#46;<i>y</i>&#46; _p2_’
+‘<i>p1</i> &#91;<i>x</i>&#93; -&gt; &#91;<i>y</i>&#93; _p2_’
 in the pattern
 _P_,
 there exists a connection
-‘map(<i>p1</i>) &#46;<i>x</i>&#46; -&gt; &#46;<i>y</i>&#46; map(<i>p2</i>)’
+‘map(<i>p1</i>) &#91;<i>x</i>&#93; -&gt; &#91;<i>y</i>&#93; map(<i>p2</i>)’
 in the configuration subset
 _S_.    
 
 4. For every connection
-‘<i>c1</i> &#46;<i>x</i>&#46; -&gt; &#46;<i>y</i>&#46; _c2_’
+‘<i>c1</i> &#91;<i>x</i>&#93; -&gt; &#91;<i>y</i>&#93; _c2_’
 in the configuration, one of four conditions hold:    
 
 
@@ -223,7 +223,7 @@ _c2_ is in _S_,
 and
 _P_
 has a connection
-‘map-1(<i>c1</i>) &#46;<i>x</i>&#46; -&gt; &#46;<i>y</i>&#46; map-1(<i>c2</i>)’.)    
+‘map-1(<i>c1</i>) &#91;<i>x</i>&#93; -&gt; &#91;<i>y</i>&#93; map-1(<i>c2</i>)’.)    
 
 7. The connection goes into the subset, and corresponds to an input port in
 the pattern. (That is,
@@ -235,11 +235,11 @@ _i_
 so that
 _P_
 has a connection
-‘input &#46;<i>i</i>&#46; -&gt; &#46;<i>y</i>&#46; map-1(<i>c2</i>)’,
+‘input &#91;<i>i</i>&#93; -&gt; &#91;<i>y</i>&#93; map-1(<i>c2</i>)’,
 and for every connection in the pattern
-‘input &#46;<i>i</i>&#46; -&gt; &#46;<i>z</i>&#46; _q_’,
+‘input &#91;<i>i</i>&#93; -&gt; &#91;<i>z</i>&#93; _q_’,
 there is a connection in the configuration
-‘<i>c1</i> &#46;<i>x</i>&#46; -&gt; &#46;<i>z</i>&#46; map(<i>q</i>)’.)    
+‘<i>c1</i> &#91;<i>x</i>&#93; -&gt; &#91;<i>z</i>&#93; map(<i>q</i>)’.)    
 
 8. The connection goes out of the subset, and corresponds to an output port in
 the pattern. (That is,
@@ -251,11 +251,11 @@ _o_
 so that
 _P_
 has a connection
-‘map-1(<i>c1</i>) &#46;<i>x</i>&#46; -&gt; &#46;<i>o</i>&#46; output’,
+‘map-1(<i>c1</i>) &#91;<i>x</i>&#93; -&gt; &#91;<i>o</i>&#93; output’,
 and for every connection in the pattern
-‘<i>q</i> &#46;<i>z</i>&#46; -&gt; &#46;<i>o</i>&#46; output’,
+‘<i>q</i> &#91;<i>z</i>&#93; -&gt; &#91;<i>o</i>&#93; output’,
 there is a connection in the configuration
-‘map(<i>q</i>) &#46;<i>z</i>&#46; -&gt; &#46;<i>y</i>&#46; _c2_’.)    
+‘map(<i>q</i>) &#91;<i>z</i>&#93; -&gt; &#91;<i>y</i>&#93; _c2_’.)    
 
 
 See Also

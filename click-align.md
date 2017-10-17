@@ -7,9 +7,9 @@ Synopsis
 --------
 
 **click-align**
-&#46;<i>options</i>&#46;
-&#46;<i>param</i>=<i>value</i> ...&#46;
-&#46;<i>router-file</i>&#46;
+&#91;<i>options</i>&#93;
+&#91;<i>param</i>=<i>value</i> ...&#93;
+&#91;<i>router-file</i>&#93;
 
 Description
 -----------

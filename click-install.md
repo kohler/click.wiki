@@ -7,9 +7,9 @@ Synopsis
 --------
 
 **click-install**
-&#46;<i>options</i>&#46;
-&#46;<i>param</i>=<i>value</i> ...&#46;
-&#46;<i>router-file</i>&#46;
+&#91;<i>options</i>&#93;
+&#91;<i>param</i>=<i>value</i> ...&#93;
+&#91;<i>router-file</i>&#93;
 
 Description
 -----------
@@ -116,7 +116,7 @@ will use the standard input or output instead, as appropriate.
     Click kernel module; see
     **--uninstall**.
 
-* **-U**, <b>--user=</b><i>USER</i>&#46;:<i>GROUP</i>&#46;
+* **-U**, <b>--user=</b><i>USER</i>&#91;:<i>GROUP</i>&#93;
 
     Set the user ID and group ID of the /click directory hierarchy to
     _USER_

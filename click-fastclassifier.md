@@ -7,9 +7,9 @@ Synopsis
 --------
 
 **click-fastclassifier**
-&#46;<i>options</i>&#46;
-&#46;<i>param</i>=<i>value</i> ...&#46;
-&#46;<i>router-file</i>&#46;
+&#91;<i>options</i>&#93;
+&#91;<i>param</i>=<i>value</i> ...&#93;
+&#91;<i>router-file</i>&#93;
 
 Description
 -----------
@@ -30,11 +30,11 @@ this function:
 
 
 <pre>inline void
-FastClassifier&#46;a&#46;ac::length&#46;unchecked&#46;push(Packet &#46;p)
+FastClassifier&#95;a&#95;ac::length&#95;unchecked&#95;push(Packet &#42;p)
 {
-  const unsigned &#46;data = (const unsigned &#46;)(p-&gt;data() - 0);
- step&#46;0:
-  if ((data&#46;0&#46; &amp; 255U) == 128U) {
+  const unsigned &#42;data = (const unsigned &#42;)(p-&gt;data() - 0);
+ step&#95;0:
+  if ((data&#91;0&#93; &amp; 255U) == 128U) {
     output(0).push(p);
     return;
   }

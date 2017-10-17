@@ -7,9 +7,9 @@ Synopsis
 --------
 
 **click-undead**
-&#46;<i>param</i>=<i>value</i> ...&#46;
-&#46;<i>options</i>&#46;
-&#46;<i>router-file</i>&#46;
+&#91;<i>param</i>=<i>value</i> ...&#93;
+&#91;<i>options</i>&#93;
+&#91;<i>router-file</i>&#93;
 
 Description
 -----------
@@ -69,9 +69,9 @@ will transform this configuration,
 <br>  
 <pre>   Idle -&gt; Counter -&gt; td1 :: ToDump(a);
    InfiniteSource -&gt; ss :: StaticSwitch(1);
-     ss&#46;0&#46; -&gt; ToDump(c);
-     ss&#46;1&#46; -&gt; Queue -&gt; rr :: RoundRobinSched;
-     Idle -&gt; &#46;1&#46;rr;
+     ss&#91;0&#93; -&gt; ToDump(c);
+     ss&#91;1&#93; -&gt; Queue -&gt; rr :: RoundRobinSched;
+     Idle -&gt; &#91;1&#93;rr;
      rr -&gt; td2 :: ToDump(b);
 </pre>into this configuration:
 <br>  
