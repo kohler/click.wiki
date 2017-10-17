@@ -38,12 +38,14 @@ instructions come in two forms, as in <code>set</code> and <code>setq</code>, <c
 substitutions on the text, but do not remove any quotes from the result, while
 the <code>q</code> forms perform substitutions and then remove a layer of quoting.  For
 example, assuming the 'c.count' read handler returns 0:
+
        set x $(c.count)
        print $x             => 0
        set x "$(c.count)"
        print $x             => "0"
        setq x "$(c.count)"
        print $x             => 0
+
 
 
     
@@ -69,18 +71,15 @@ effect.
     If <code>print</code>'s argument starts with a letter, '@', or '&#95;', then it is treated
     as a read handler.  Otherwise, a layer of quotes is removed and the result is
     printed.  For example, assuming the 'c.count' read handler returns "0":
+
            print c.count     => 0
-    
            print "c.count"   => c.count
-    
            print '"c.count"' => "c.count"
-    
            set x c.count
-    
            print $x          => c.count
-    
            print $($x)       => 0
     
+
 
 
 * '<code>printq</code> &#91;>FILE | >>FILE&#93; &#91;TEXT | HANDLER&#93;'
@@ -100,10 +99,11 @@ effect.
     Call a read handler and print the handler name and result to standard error.  (In the kernel, the result is printed to the system log.)  For example, the
     configuration 'Idle -> c::Counter -> Idle; Script(read c.count)' would print
     print this to standard error:
+
            c.count:
-    
            0
     Contrast the '<code>print</code>' instruction.
+
 
 
 * '<code>write</code> HANDLER &#91;ARGS&#93;', '<code>writeq</code> HANDLER &#91;ARGS&#93;'
@@ -205,15 +205,15 @@ the default for Script elements without ports.
     Passive scripts can help build complex handlers from existing simple ones; for
     example, here's a passive script whose <code>s.run</code> read handler returns the sum
     of two Counter handlers.
+
            ... c1 :: Counter ... c2 :: Counter ...
-    
            s :: Script(TYPE PASSIVE,
-    
                   return $(add $(c1.count) $(c2.count)))
     Within the script, the <code>$args</code> variable equals the <code>run</code> handler's
     arguments.  <code>$1</code>, <code>$2</code>, etc. equal the first, second, etc. space-separated
     portions of <code>$args</code>, and <code>$&#35;</code> equals the number of space-separated
     arguments.
+
 
 
 * <code>PACKET</code> —
@@ -227,24 +227,19 @@ Script elements with ports.
     handlers).  Within the script, the <code>$0</code> variable equals the handler's name,
     and the <code>$write</code> variable is "true" if the handler was called as a write
     handler.  For example, consider:
+
            s :: Script(TYPE PROXY,
-    
                   goto nota $(ne $0 a),
-    
                   returnq "you called 'a'",
-    
                   label nota,
-    
                   goto notb $(ne $0 b),
-    
                   returnq "you called 'b'",
-    
                   label notb,
-    
                   error bad handler);
     Calling the read handler "s.a" will return "you called 'a'", calling "s.b"
     will return "you called 'b'", and anything else will produce a "bad handler"
     error.
+
 
 
 * <code>DRIVER</code> —
@@ -273,6 +268,7 @@ read handler's value.  Variable and handler references can be nested inside
 a '<code>$(...)</code>' block.  For example, the following script will print 0, 1, 2, 3,
 and 4 on separate lines, then exit.  Note the use of Script's arithmetic
 handlers.
+
        s :: Script(set x 0,
                    label begin_loop,
                    print $x,
@@ -281,12 +277,14 @@ handlers.
                    stop);
 This can be further shortened since local handler references do not require
 the element name.  Thus, "$(s.add ...)" can be written "$(add ...)", as below.
+
        Script(set x 0,
               label begin_loop,
               print $x,
               set x $(add $x 1),
               goto begin_loop $(lt $x 5),
               stop);
+
 
 
 

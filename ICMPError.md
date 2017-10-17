@@ -94,9 +94,11 @@ EXAMPLES
 This configuration fragment produces ICMP Time Exceeded error
 messages in response to TTL expirations, but limits the
 rate at which such messages can be sent to 10 per second:
+
      dt : DecIPTTL;
      dt[1] -> ICMPError(18.26.4.24, timeexceeded) -> m :: RatedSplitter(10) -> ...
      m[1] -> Discard;
+
 
 
 

@@ -34,8 +34,8 @@ encapsulation header.
 EXAMPLES
 --------
 
-
       UDPIP6Encap(2001:2001:2001:2001::1, 1234, 2001:2001:2001:2001::2, 1234)
+
 
 
 

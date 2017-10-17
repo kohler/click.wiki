@@ -53,6 +53,7 @@ O'Reilly and Associates, 2000). The captialized words (<code>INTERNALNET</code>,
 <code>BASTION</code>, etc.) are addresses that have been registered with
 [AddressInfo](AddressInfo). The rule FTP-7 has a port range that cannot be implemented
 with IPFilter.
+
       IPFilter(// Spoof-1:
                deny src INTERNALNET,
                // HTTP-2:
@@ -101,6 +102,7 @@ with IPFilter.
                   && tcp && src port > 1023 && dst port 53,
                // Default-2:
                deny all);
+
 
 
 

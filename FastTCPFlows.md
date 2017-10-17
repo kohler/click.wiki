@@ -11,6 +11,7 @@ SYNOPSIS
 --------
 
 FastTCPFlows(RATE, LIMIT, LENGTH,<br />
+
      SRCETH, SRCIP,N<>
      DSTETH, DSTIP,N<>
      FLOWS, FLOWSIZE [, ACTIVE])
@@ -67,7 +68,6 @@ Change ACTIVE
 
 EXAMPLES
 --------
-
 
      FastTCPFlows(100000, 500000, 60,
      0:0:0:0:0:0, 1.0.0.1,

@@ -45,9 +45,11 @@ EXAMPLES
 This configuration fragment produces ICMP6 Time Exceeded error
 messages in response to HLIM expirations, but limits the
 rate at which such messages can be sent to 10 per second:
+
      dt : DecIP6HLIM();
      dt[1] -> ICMP6Error(18.26.4.24, 3, 0) -> m :: RatedSplitter(10) -> ...
      m[1] -> Discard;
+
 
 
 

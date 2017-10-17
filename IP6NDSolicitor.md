@@ -43,7 +43,6 @@ are sent to the second output.
 EXAMPLES
 --------
 
-
      c :: Classifier(12/86dd 20/3aff 54/87,
      12/86dd 20/3aff 54/88,
      12/86dd);
@@ -52,6 +51,7 @@ EXAMPLES
      c[1] -> nds[1];
      c[2] -> ... -> nds[0];
      nds[0] -> ... -> ToDevice(eth0);
+
 
 
 

@@ -57,7 +57,6 @@ the difference between the current time and the packet's initial time.
 EXAMPLES
 --------
 
-
         src :: RatedSource(\<00>, LENGTH 22, RATE 1, LIMIT 100)
             -> UDPIPEncap(10.0.1.1, 6667, 20.0.0.2, 6667)
             -> EtherEncap(0x0800, 00:04:23:D0:93:63, 00:17:cb:0d:f8:db)

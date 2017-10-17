@@ -69,7 +69,6 @@ Change ACTIVE
 EXAMPLES
 --------
 
-
      FastUDPSourceIP6(100000, 500000, 60, 0:0:0:0:0:0, 3ffe::1.0.0.1, 1234,
      1:1:1:1:1:1, 3ff2::2.0.0.2, 1234)
      -> ToDevice;

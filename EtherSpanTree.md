@@ -34,6 +34,7 @@ EXAMPLES
 --------
 
 
+
       from_port0, from_port1 :: FromDevice...;
       to_port0, to_port1 :: ToDevice...;
      
@@ -52,6 +53,7 @@ EXAMPLES
      
       c0 [1] -> [0] in_supp [0] -> [0] switch [0] -> [0] out_supp [0] -> q0;
       c1 [1] -> [1] in_supp [1] -> [1] switch [1] -> [1] out_supp [1] -> q1;
+
 
 
 

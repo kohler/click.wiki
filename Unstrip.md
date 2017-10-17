@@ -26,6 +26,7 @@ EXAMPLES
 --------
 
 Use this to get rid of the Ethernet header and put it back on:
+
      Strip(14) -> ... -> Unstrip(14)
 
 

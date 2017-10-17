@@ -167,6 +167,7 @@ EXAMPLES
 --------
 
 For example,
+
       IPClassifier(10.0.0.0/24 and syn,
                    10.0.0.0/24 and fin ack,
                    10.0.0.0/24 and tcp,
@@ -176,6 +177,7 @@ packets from net 10.0.0.x. SYN packets are sent to output 0, FIN packets
 with the ACK bit set to output 1, and all other TCP packets to output 2.
 The last output is for all other IP packets, and non-TCP packets from net
 10.0.0.x.
+
       IPClassifier(dst tcp port 8000 or 8080,
                    dst tcp port > 1023,
                    tcp);
@@ -183,6 +185,7 @@ creates an element with three outputs. The first output is for TCP packets
 destined for port 8000 or 8080; the second output is for TCP packets
 destined for any other user port (that is, port > 1023); and the third
 output is for all other TCP packets. Non-TCP packets are dropped.
+
 
 
 

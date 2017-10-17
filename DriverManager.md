@@ -35,9 +35,11 @@ For example, the following DriverManager element ensures that an element,
 <code>k</code>, has time to clean itself up before the driver is stopped. It waits for
 the first driver stop event, then calls <code>k</code>'s <code>cleanup</code> handler, waits for a
 tenth of a second, and stops the driver.
+
       DriverManager(pause, write k.cleanup, wait 0.1s, stop);
 Use this idiom when one of your elements must emit a last packet or two before
 the router configuration is destroyed.
+
 
 
 

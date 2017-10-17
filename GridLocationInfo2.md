@@ -53,16 +53,14 @@ ELEMENT HANDLERS
 * <strong>loc</strong> (read/write) —
     When reading, returns the element's location information, in this
     format: &#96;&#96;lat, lon, height (err=<err-radius> good=<good?> seq=<seq>)''.
+
          <err-radius> is in metres, <good?> is "yes" or "no", indicating
-    
          whether the location information is at all valid (i.e. don't
-    
          believe any of it unless <good?> is "yes"), and <seq> is the
-    
          location sequence number; it changes every time the location or
-    
          other parameters change.
     When writing, use the same syntax as the configuration arguments.
+
 
 
 * <strong>tag</strong> (read/write) —

@@ -19,6 +19,7 @@ DESCRIPTION
 
 Pretends to be a [GridLocationInfo](GridLocationInfo) element, but actually reads the
 locations from a file. Each line of the file looks like
+
      interval lat lon
 This means means "spend interval seconds moving to lat/lon."
 
@@ -29,6 +30,7 @@ less within 250 meters of 0,0:
 10 .002 .002
 20 0 .003
 30 0 0
+
 
 
 

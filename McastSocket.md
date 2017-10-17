@@ -76,6 +76,7 @@ EXAMPLES
 --------
 
 Start the following Click router:
+
       link :: McastSocket(239.0.0.0, 1234);
      
       arpR :: ARPResponder(10.0.0.1/32 02:02:02:02:02:02) -> link;
@@ -98,10 +99,12 @@ Start the following Click router:
       ) => arpR, [1]arpQ, ip;
 Then grab any Linux live CD image and start a QEMU virtual machine with
 the following options:
+
       qemu -net nic -net socket,mcast=239.0.0.0:1234 -cdrom livecd.iso
 After adding an IP address, you will be able to ping 10.0.0.1 from the
 virtual machine. The use of multicast transparently bridges any number
 of Click and QEMU processes on any number of hosts on a LAN.
+
 
 
 

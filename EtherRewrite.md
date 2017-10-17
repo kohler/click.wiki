@@ -27,7 +27,9 @@ EXAMPLES
 
 Ensure that source address of all packets passing by is 1:1:1:1:1:1, and
 the destination address is 2:2:2:2:2:2:
+
       EtherRewrite(1:1:1:1:1:1, 2:2:2:2:2:2)
+
 
 
 

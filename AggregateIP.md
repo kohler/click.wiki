@@ -100,12 +100,14 @@ EXAMPLES
 
 Here are a bunch of equivalent ways to ask for the top 8 bits of the IP source
 address:
+
             AggregateIP(ip src/8)
             AggregateIP(ip src & 0xFF000000)
             AggregateIP(ip[12])
             AggregateIP("ip[12, 1]")        // protect comma
             AggregateIP("ip{96, 8}")
             AggregateIP(ip{96-103})
+
 
 
 

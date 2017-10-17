@@ -27,6 +27,7 @@ of an [AggregateIPFlows](AggregateIPFlows) element.
 The FILEPATTERN argument gives the pattern used by [ToIPSummaryDump](ToIPSummaryDump) to
 generate filenames. Printf-like &#96;<code>%</code>' escapes in the pattern are expanded
 differently for each flow. Available escapes are:
+
         %n      Aggregate annotation in decimal.
         %.0n    Upper 8 bits of aggregate annotation in decimal.
         %.1n, %.2n, %.3n   Similar for bits 16-23, 8-15, 0-7.
@@ -50,6 +51,7 @@ expands to the aggregate annotation, padded on the left with enough zeroes to
 make at least 6 digits.
 
 Keyword arguments are:
+
 
 
     
@@ -100,8 +102,10 @@ EXAMPLES
 --------
 
 This element
+
       ... -> ToIPFlowDumps(/tmp/flow%03n);
 might create a file <code>/tmp/flow001</code> with the following contents.
+
       !IPSummaryDump 1.1
       !data timestamp direction tcp_flags tcp_seq payload_len tcp_ack
       !flowid 192.150.187.37 3153 18.26.4.44 21 T
@@ -114,6 +118,7 @@ Note that sequence numbers have been offset, so that the first sequence
 numbers seen by ToIPFlowDumps are output as 0. The &#96;<code>!first&#95;seq</code>' comments
 let you reconstruct actual sequence numbers if necessary. Similarly, timestamp
 annotations are relative to &#96;<code>!first&#95;time</code>'.
+
 
 
 

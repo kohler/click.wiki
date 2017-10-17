@@ -39,14 +39,19 @@ each frame is assumed to be fixed at ADD bytes.
 For example, to reframe a fragment stream of IP packets (total length
 in bytes is encoded 2 bytes into the frame as a 2-byte variable in
 network order):
+
       ... -> Reframe(FOFF 2, FLEN 2, NTOH 1, MUL 1, ALIGN 1, ADD 0) -> ...
 Or since these are the keyword defaults:
+
       ... -> Reframe -> ...
 To reframe a fragment stream of IP-in-Ethernet packets:
+
       ... -> Reframe(FOFF 16, FLEN 2, ADD 14) -> ...
 To reframe a fragment stream of fixed-size 100 byte packets:
+
       ... -> Reframe(FLEN 0, ADD 100) -> ...
 Keyword arguments are:
+
 
 
     

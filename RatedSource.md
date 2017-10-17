@@ -55,7 +55,9 @@ EXAMPLES
 --------
 
 
+
       RatedSource(\<0800>, 10, 1000) -> Queue -> ...
+
 
 
 

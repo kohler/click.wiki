@@ -44,6 +44,7 @@ recalculate any checksums.  If you store the address into an existing IP
 packet, the packet's checksum will need to be set -- for example, with
 [SetIPChecksum](SetIPChecksum). And don't forget that you might need to recalculate TCP and UDP
 checksums as well. Here's a useful compound element:
+
       elementclass FixIPChecksums {
           // fix the IP checksum, and any embedded checksums that
           // include data from the IP header (TCP and UDP in particular)
@@ -54,6 +55,7 @@ checksums as well. Here's a useful compound element:
           ipc[1] -> SetUDPChecksum -> output;
           ipc[2] -> output
       }
+
 
 
 

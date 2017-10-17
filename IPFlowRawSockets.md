@@ -35,10 +35,12 @@ raw connections that may be established by upstream elements. For example, in
 a NAPT configuration like that shown below, you might firewall TCP and UDP
 ports 50000-65535 with the iptables command, and then tell the kernel not to
 use ports 50000-65535 for local connections:
+
       iptables -A INPUT -p tcp --dport 50000:65535 -j DROP
       iptables -A INPUT -p udp --dport 50000:65535 -j DROP
       echo 32768 49999 > /proc/sys/net/ipv4/ip_local_port_range
 Keyword arguments are:
+
 
 
     
@@ -80,6 +82,7 @@ EXAMPLES
 The following snippet is the heart of a basic user-level NAPT
 configuration with an external address of 10.0.0.1 and an internal IP path
 represented by ip&#95;from&#95;intern and ip&#95;to&#95;intern.
+
       af :: AggregateIPFlows(TRACEINFO -)
      
       cp :: CheckPaint(0)
@@ -103,6 +106,7 @@ represented by ip&#95;from&#95;intern and ip&#95;to&#95;intern.
       socket -> CheckIPHeader -> IPClassifier(tcp or udp) -> [1]rw
       rw[1] -> af
       cp[1] -> ip_to_intern
+
 
 
 

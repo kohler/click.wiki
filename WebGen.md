@@ -28,6 +28,7 @@ EXAMPLES
 
 kt :: KernelTap(11.11.0.0/16);
 kt -> Strip(14)
+
      -> WebGen(11.11.0.0/16, 10.0.0.1)
      -> EtherEncap(0x0800, 1:1:1:1:1:1, 2:2:2:2:2:2)
      -> kt;

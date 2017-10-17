@@ -55,9 +55,9 @@ rather than the default (which is usually about 28 bytes).
 EXAMPLES
 --------
 
-
      ... -> fr::IPFragmenter(1024) -> Queue(20) -> ...
      fr[1] -> ICMPError(18.26.4.24, 3, 4) -> ...
+
 
 
 

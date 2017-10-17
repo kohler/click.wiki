@@ -29,9 +29,11 @@ EXAMPLES
 --------
 
 
+
        Message("This configuration is deprecated; use test-tun.click instead.", WARNING)
        tun :: KernelTap(1.0.0.1/8);
        ...
+
 
 
 

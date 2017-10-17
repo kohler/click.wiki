@@ -33,6 +33,7 @@ EXAMPLES
 --------
 
 
+
      ... -> GetIP6Address(24) -> rt;
      rt :: LookupIP6Route(
      3ffe:1ce1:2::/128 ::0 0,

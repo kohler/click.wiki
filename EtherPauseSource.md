@@ -79,7 +79,6 @@ Returns or sets the ACTIVE parameter.
 EXAMPLES
 --------
 
-
      EtherPauseSource(00:1e:13:22:48:91, 390)
      -> ToDevice;
 

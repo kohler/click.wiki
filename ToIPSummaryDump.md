@@ -36,140 +36,74 @@ Keyword arguments are:
 * FIELDS —
     Space-separated list of field names. Each line of the summary dump will
     contain those fields. Valid field names, with examples, are:
+
            timestamp    Packet timestamp: '996033261.451094' (either
-    
                         microsecond or nanosecond precision, depending
-    
                         on how Click was compiled)
-    
            ts_sec       Seconds portion of timestamp: '996033261'
-    
            ts_usec      Microseconds portion of timestamp: '451094'
-    
            ts_usec1     Packet timestamp in microseconds
-    
                         (ts_sec*1e6 + ts_usec): '996033261451094'
-    
            ip_src       IP source address: '192.150.187.37'
-    
            ip_dst       IP destination address: '192.168.1.100'
-    
            ip_frag      IP fragment: 'F' (1st frag), 'f' (2nd or
-    
                         later frag), '!' (nonfrag with DF), or
-    
                         '.' (normal nonfrag)
-    
            ip_fragoff   IP fragmentation offset: '0', '0+', '0!'
-    
                         ('+' adds MF, '!' adds DF; offset in bytes)
-    
            ip_len       IP length: '132'
-    
            ip_proto     IP protocol: '10', or 'I' for ICMP, 'T' for
-    
                         TCP, 'U' for UDP
-    
            ip_hl        IP header length in bytes: '20'
-    
            ip_id        IP ID: '48759'
-    
            ip_tos       IP type of service: '29'
-    
            ip_dscp      IP Differentiated Services code point: '29'
-    
            ip_ecn       IP ECN capability: 'no', 'ect1', 'ect2', 'ce'
-    
            ip_ttl       IP time-to-live: '254'
-    
            ip_sum       IP checksum: '43812'
-    
            ip_opt       IP options (see below)
-    
            sport        TCP/UDP source port: '22'
-    
            dport        TCP/UDP destination port: '2943'
-    
            tcp_seq      TCP sequence number: '93167339'
-    
            tcp_ack      TCP acknowledgement number: '93178192'
-    
            tcp_off      TCP offset in bytes: '20'
-    
            tcp_flags    TCP flags: 'SA', '.'
-    
            tcp_opt      TCP options (see below)
-    
            tcp_ntopt    TCP options except NOP, EOL and timestamp
-    
                         (see below)
-    
            tcp_sack     TCP SACK options (see below)
-    
            tcp_window   TCP receive window: '480'
-    
            tcp_urp      TCP urgent pointer: '0'
-    
            udp_len      UDP length: '34'
-    
            icmp_type    ICMP type: '0'
-    
            icmp_code    ICMP code: '2'
-    
            icmp_type_name  ICMP type, named if available: 'echo',
-    
                         '200'
-    
            icmp_code_name  ICMP code, named if available:
-    
                         'sourcequench', '0'
-    
            icmp_flowid  ICMP flow identifier, in network order: '256'
-    
            icmp_seq     ICMP sequence number, in network order: '0'
-    
            icmp_nextmtu  ICMP next-hop MTU (unreach.needfrag only):
-    
                         '256'
-    
            payload      Payload (not including IP/TCP/UDP headers,
-    
                         for this fragment), in a string
-    
            payload_len  Payload length: '34'
-    
            payload_md5  Payload MD5 checksum (in ASCII output,
-    
                         expressed using 22 chars from [A-Za-z0-9_@])
-    
            payload_md5_hex  Payload MD5 checksum (in ASCII output,
-    
                         expressed using 32 hexadecimal digits)
-    
            ip_capture_len  Portion of IP length that contains
-    
                         actual packet data (as opposed to the extra
-    
                         length annotation): '34'
-    
            count        Number of packets: '1'
-    
            direction    Link number (PAINT_ANNO): '2', or '>'/'L'
-    
                         for paint 0, '<'/'R'/'X' for paint 1
-    
            link, paint  Like 'direction', but always numeric
-    
            aggregate    Aggregate number (AGGREGATE_ANNO): '973'
-    
            first_timestamp   Packet "first timestamp" (FIRST_
-    
                         TIMESTAMP_ANNO): '996033261.451094'
-    
            eth_src      Ethernet source: '00-0A-95-A6-D9-BC'
-    
            eth_dst      Ethernet source: '00-0A-95-A6-D9-BC'
-    
            wire_len     Packet wire length: '54'
     If a field does not apply to a particular packet -- for example, '<code>sport</code>' on
     an ICMP packet -- ToIPSummaryDump prints a single dash for that value.
@@ -177,6 +111,7 @@ Keyword arguments are:
     Default FIELDS is 'ip&#95;src ip&#95;dst'. You may also use spaces instead of
     underscores, in which case you must quote field names that contain a space --
     for example, '<code>ip&#95;src ip&#95;dst "tcp seq"</code>'.
+
 
 
 * HEADER —
@@ -219,6 +154,7 @@ EXAMPLES
 --------
 
 Here are a couple lines from the start of a sample verbose dump.
+
       !IPSummaryDump 1.3
       !creator "aciri-ipsumdump -i wvlan0"
       !host no.lcdf.org
@@ -238,6 +174,7 @@ line, down to one field. Missing fields are treated as '<code>-</code>'.
 
 
 
+
 NOTES
 -----
 
@@ -245,6 +182,7 @@ The '<code>len</code>' and '<code>payload&#95;len</code>' fields use the extra l
 annotation. The '<code>count</code>' field uses the extra packets annotation.
 
 The characters corresponding to TCP flags are as follows:
+
        Flag name  Character  Value
        ---------  ---------  -----
        FIN        F          0x01
@@ -267,10 +205,12 @@ checksums were sometimes incorrect.
 
 
 
+
 IP OPTIONS
 ----------
 
 Single IP option fields have the following representations.
+
         EOL, NOP        Not written, but FromIPSummaryDump
                         understands 'eol' and 'nop'
      
@@ -306,10 +246,12 @@ with no options (except possibly EOL and NOP).
 
 
 
+
 TCP OPTIONS
 -----------
 
 Single TCP option fields have the following representations.
+
         EOL, NOP        Not written, but FromIPSummaryDump
                         understands 'eol' and 'nop'
         MSS             'mss1400'
@@ -328,6 +270,7 @@ with no options (except possibly EOL and NOP).
 
 
 
+
 BINARY FORMAT
 -------------
 
@@ -335,6 +278,7 @@ Binary IPSummaryDump files begin with several ASCII lines, just like regular
 files. The line '<code>!binary</code>' indicates that the rest of the file, starting
 immediately after the newline, consists of binary records. Each record looks
 like this:
+
        +---------------+------------...
        |X|record length|    data
        +---------------+------------...
@@ -347,6 +291,7 @@ for metadata lines.
 
 Regular packet records have binary fields stored in the order indicated by
 the '<code>!data</code>' line, as follows:
+
        Field Name    Length  Description
        timestamp        8    timestamp sec + usec
        utimestamp       8    timestamp sec + usec
@@ -388,6 +333,7 @@ followed by that many bytes of data.
 The data stored in a metadata record is just an ASCII string, ending with
 newline, same as in a regular ASCII IPSummaryDump file. '<code>!bad</code>' records, for
 example, are stored this way.
+
 
 
 

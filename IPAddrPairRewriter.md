@@ -50,12 +50,13 @@ These INPUTSPECs behave like those in [IPRewriter](IPRewriter).
     
     Say a packet with address pair (SA, DA) is received, and the corresponding new
     addresses are (SA', DA').  Then two mappings are installed:
+
             (SA, DA) => (SA', DA') [FOUTPUT]
-    
             (DA', SA') => (DA, SA) [ROUTPUT]
     Thus, the input packet is rewritten and sent to FOUTPUT, and packets from the
     reply flow are rewritten to look like part of the original flow and sent to
     ROUTPUT.
+
 
 
 * 'pattern PATNAME FOUTPUT ROUTPUT' —

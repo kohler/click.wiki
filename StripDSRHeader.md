@@ -42,6 +42,7 @@ EXAMPLES
 
 //DSR routing packets should go to input 1 of the DSR router
 DSR&#95;classifier::Classifier(09/C8,-)
+
      -> StripDSRHeader
      -> [... modify payload, stamp in timestamp or so ...]
      -> UnstripDSRHeader

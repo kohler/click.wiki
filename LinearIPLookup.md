@@ -41,6 +41,7 @@ EXAMPLES
 This example delivers broadcasts and packets addressed to the local
 host (18.26.4.24) to itself, packets to net 18.26.4 to the
 local interface, and all others via gateway 18.26.4.1:
+
       ... -> GetIPAddress(16) -> rt;
       rt :: LinearIPLookup(18.26.4.24/32 0,
                            18.26.4.255/32 0,
@@ -49,6 +50,7 @@ local interface, and all others via gateway 18.26.4.1:
                            0/0 18.26.4.1 1);
       rt[0] -> ToHost;
       rt[1] -> ... -> ToDevice(eth0);
+
 
 
 

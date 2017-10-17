@@ -31,9 +31,11 @@ EXAMPLES
 
 Intended to produce redirects in conjunction with [Paint](Paint) and
 [ICMPError](ICMPError) as follows:
+
      FromDevice(eth7) -> Paint(7) -> ...
      routingtable[7] -> pt :: PaintTee(7) -> ... -> ToDevice(eth7)
      pt[1] -> ICMPError(18.26.4.24, 5, 1) -> [0]routingtable;
+
 
 
 

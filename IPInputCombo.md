@@ -20,6 +20,7 @@ DESCRIPTION
 
 A single element encapsulating common tasks on an IP router's input path.
 Effectively equivalent to
+
       elementclass IPInputCombo { $COLOR, $BADADDRS |
         input[0] -> Paint($COLOR)
               -> Strip(14)
@@ -29,6 +30,7 @@ Effectively equivalent to
       }
 The INTERFACES, BADSRC, and GOODDST keyword arguments correspond to
 [CheckIPHeader](CheckIPHeader)'s versions.
+
 
 
 

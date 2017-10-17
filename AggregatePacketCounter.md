@@ -79,6 +79,7 @@ This configuration reads sender- and receiver-side packets from 'cap' dumps,
 and writes the packet numbers of any undelivered packets to <em>/tmp/x</em>.  It
 depends on [FromCapDump](FromCapDump)'s aggregate, packet number, and paint annotations (note
 the use of CheckPaint to ignore acknowledgements).
+
       sender_trace :: FromCapDump(0.s, STOP true, AGGREGATE 1);
       receiver_trace :: FromCapDump(0.r, STOP true, AGGREGATE 1);
       counter :: AggregatePacketCounter;
@@ -88,6 +89,7 @@ the use of CheckPaint to ignore acknowledgements).
      
       DriverManager(wait_pause, wait_pause,
             save counter.undelivered1 /tmp/x);
+
 
 
 

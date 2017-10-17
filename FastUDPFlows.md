@@ -11,6 +11,7 @@ SYNOPSIS
 --------
 
 FastUDPFlows(RATE, LIMIT, LEN,<br />
+
      SRCETH, SRCIP,N<>
      DSTETH, DSTIP,N<>
      FLOWS, FLOWSIZE [, CHECKSUM, ACTIVE])
@@ -65,7 +66,6 @@ Change ACTIVE
 
 EXAMPLES
 --------
-
 
      FastUDPFlows(100000, 500000, 60,
      0:0:0:0:0:0, 1.0.0.1,

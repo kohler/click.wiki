@@ -54,8 +54,10 @@ EXAMPLES
 
 Wraps packets in an IP header specifying IP protocol 4
 (IP-in-IP), with source 18.26.4.24 and destination 140.247.60.147:
+
       IPsecEncap(4, 18.26.4.24, 140.247.60.147)
 You could also say "<code>IPsecEncap(ipip, ...)</code>".
+
 
 
 

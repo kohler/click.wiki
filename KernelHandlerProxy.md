@@ -49,9 +49,11 @@ EXAMPLES
 --------
 
 Click configuration:
+
       proxy :: KernelHandlerProxy
       ControlSocket(TCP, 8800, PROXY proxy, LOCALHOST true)
 Interaction example:
+
       % click-install -e 'x :: Idle'
       % telnet localhost 8800
       Trying 127.0.0.1...
@@ -63,6 +65,7 @@ Interaction example:
       DATA 4
       1
       x
+
 
 
 

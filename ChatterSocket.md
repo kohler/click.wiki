@@ -86,7 +86,9 @@ EXAMPLES
 --------
 
 
+
       ChatterSocket(unix, /tmp/clicksocket);
+
 
 
 

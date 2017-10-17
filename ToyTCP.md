@@ -25,6 +25,7 @@ EXAMPLES
 --------
 
 FromDevice(...)
+
      -> Strip(34)
      -> ToyTCP(80)
      -> IPEncap(6, 1.0.0.1, 1.0.0.2)

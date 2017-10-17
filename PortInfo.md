@@ -21,6 +21,7 @@ Lets you use mnemonic names for TCP and UDP ports.  Each argument has the form
 &#96;NAME PORT&#91;/PROTOCOL&#93;', which associates the given PORT/PROTOCOL pair with the
 NAME.  If PROTOCOL is left off, the NAME applies to both TCP and UDP.  For
 example, in a configuration containing
+
        PortInfo(ssh 22, http 80),
 configuration strings can use <code>ssh</code> and <code>http</code> as mnemonics for the port
 numbers 22 and 80, respectively.
@@ -28,6 +29,7 @@ numbers 22 and 80, respectively.
 PortInfo names are local with respect to compound elements.  That is, names
 created inside a compound element apply only within that compound element and
 its subelements.  For example:
+
        PortInfo(src 10);
        compound :: {
          PortInfo(dst 100);
@@ -35,6 +37,7 @@ its subelements.  For example:
        };
        ... -> UDPIPEncap(1.0.0.1, src, 2.0.0.1, dst) -> ...
                                              // error: `dst' undefined
+
 
 
 

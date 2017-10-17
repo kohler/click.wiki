@@ -30,6 +30,7 @@ protocol (TCP or UDP).  Each mapping contains a new flow identifier and an
 output port.  Input packets with the indexed flow identifier are rewritten to
 use the new flow identifier, then emitted on the output port.  A mapping is
 written as follows:
+
         (SA, SP, DA, DP, PROTO) => (SA', SP', DA', DP') [*OUTPUT]
 When IPRewriter receives a packet, it first looks up that packet in the
 mapping table by flow identifier.  If the table contains a mapping for the
@@ -40,6 +41,7 @@ arrived.  (There are as many input ports as INPUTSPECs.)  Most INPUTSPECs
 install new mappings, so that future packets from the same TCP or UDP flow are
 handled by the mapping table rather than some INPUTSPEC.  The six forms of
 INPUTSPEC handle input packets as follows:
+
 
 
     
@@ -53,11 +55,12 @@ Sends input packets to output port OUTPUT.  No mappings are installed.
     Installs mappings that preserve the input packet's flow ID.  Specifically,
     given an input packet with flow ID (SA, SP, DA, DP, PROTO), two mappings are
     installed:
+
             (SA, SP, DA, DP, PROTO) => (SA, SP, DA, DP) [*FOUTPUT]
-    
             (DA, DP, SA, SP, PROTO) => (DA, DP, SA, SP) [*ROUTPUT]
     Thus, the input packet is emitted on output port FOUTPUT unchanged, and
     packets from the reply flow are emitted on output port ROUTPUT unchanged.
+
 
 
 
@@ -78,12 +81,13 @@ Sends input packets to output port OUTPUT.  No mappings are installed.
     Say a packet with flow ID (SA, SP, DA, DP, PROTO) is received, and the
     corresponding new flow ID is (SA', SP', DA', DP').  Then two mappings are
     installed:
+
             (SA, SP, DA, DP, PROTO) => (SA', SP', DA', DP') [*FOUTPUT]
-    
             (DA', DP', SA', SP', PROTO) => (DA, DP, SA, SP) [*ROUTPUT]
     Thus, the input packet is rewritten and sent to FOUTPUT, and packets from the
     reply flow are rewritten to look like part of the original flow and sent to
     ROUTPUT.
+
 
 
 * 'pattern PATNAME FOUTPUT ROUTPUT' —
@@ -174,9 +178,11 @@ table.
 
 * <strong>tcp&#95;lookup</strong> (read) —
     Takes a TCP flow as a space-separated
+
             saddr sport daddr dport
     and attempts to find a forward mapping for that flow. If found, rewrites the
     flow and returns in the same format.  Otherwise, returns nothing.
+
 
 
 

@@ -29,6 +29,7 @@ EXAMPLES
 
 This element expects IP packets and chooses the output
 based on a hash of the IP destination address:
+
      HashSwitch(16, 4)
 
 

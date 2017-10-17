@@ -24,9 +24,11 @@ avoid "input not connected" error messages.
 
 Idle provides an upstream-empty notifier to inform downstream pullers that
 it is dormant.  As a result, in the configuration
+
      Idle -> SimpleQueue -> Discard;
 the Discard element will itself go dormant.  Use SimpleIdle to avoid this
 effect.
+
 
 
 

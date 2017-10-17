@@ -115,6 +115,7 @@ EXAMPLES
 
 This configuration counts the number of packets in each flow in a trace, using
 [AggregateCounter](AggregateCounter).
+
        FromDump(tracefile.dump, STOP true, FORCE_IP true)
            -> af :: AggregateIPFlows
            -> AggregateCounter
@@ -127,6 +128,7 @@ FromDump are fragments, then AggregateIPFlows will still be hanging onto them
 when FromDump stops the driver. The [DriverManager](DriverManager) element waits for FromDump
 to request a driver stop, then calls the <code>af.clear</code> handler to flush any
 remaining fragments.
+
 
 
 

@@ -73,6 +73,7 @@ FromNetFlowSummaryDump reads line-oriented ASCII files. Blank lines, and lines
 starting with &#96;<code>!</code>' or &#96;<code>&#35;</code>', are ignored. Data lines contain 15 or more
 fields separated by vertical bars &#96;<code>|</code>'. FromNetFlowSummaryDump pays
 attention to some of these fields:
+
       Field  Meaning                       Example
       -----  ----------------------------  ----------
       0      Source IP address             192.4.1.32
@@ -95,6 +96,7 @@ annotation is always set to the flow timestamp.
 
 FromNetFlowSummaryDump is a notifier signal, active when the element is active
 and the dump contains more packets.
+
 
 
 

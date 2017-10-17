@@ -20,6 +20,7 @@ DESCRIPTION
 
 A single element encapsulating common tasks on an IP router's output path.
 Effectively equivalent to
+
      elementclass IPOutputCombo { $COLOR, $IPADDR, $MTU |
      input[0] -> DropBroadcasts
      -> p::PaintTee($COLOR)
@@ -36,6 +37,7 @@ Effectively equivalent to
 Output 0 is the path for normal packets; outputs 1 through 3 are error
 outputs for [PaintTee](PaintTee), [IPGWOptions](IPGWOptions), and [DecIPTTL](DecIPTTL), respectively; and
 output 4 is for packets longer than MTU.
+
 
 
 

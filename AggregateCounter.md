@@ -156,6 +156,7 @@ This configuration reads an IP summary dump in from standard input, aggregates
 based on destination IP address, and counts packets. When the dump is done,
 Click will write the aggregate counter's data to standard output, in text
 form.
+
       FromIPSummaryDump(-, STOP true)
             -> AggregateIP(ip dst)
             -> ac :: AggregateCounter
@@ -163,6 +164,7 @@ form.
      
       DriverManager(wait_pause,
             write ac.write_text_file -);
+
 
 
 

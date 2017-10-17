@@ -70,7 +70,6 @@ Change ACTIVE
 EXAMPLES
 --------
 
-
      FastUDPSource(100000, 500000, 60, 0:0:0:0:0:0, 1.0.0.1, 1234,
      1:1:1:1:1:1, 2.0.0.2, 1234)
      -> ToDevice;

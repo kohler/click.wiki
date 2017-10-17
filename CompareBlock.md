@@ -29,10 +29,10 @@ the packet is pushed on output 1, otherwise on output 0.
 EXAMPLES
 --------
 
-
      b :: CompareBlock(5, 2, 100);
 if (5&#42;fwd&#95;rate > 2&#42;rev&#95;rate) AND (fwd&#95;rate > 100 or rev&#95;rate > 100), send
 packet out on output 1, otherwise on output 0.
+
 
 
 

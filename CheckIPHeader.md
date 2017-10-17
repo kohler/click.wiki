@@ -11,6 +11,7 @@ SYNOPSIS
 --------
 
 CheckIPHeader(&#91;OFFSET, <em>keywords</em> OFFSET, INTERFACES, BADSRC,<br />
+
                            GOODDST, CHECKSUM, VERBOSE, DETAILS])
 
 

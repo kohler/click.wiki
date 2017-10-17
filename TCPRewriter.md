@@ -76,9 +76,11 @@ table.
 
 * <strong>lookup</strong> (read) —
     Takes a flow as a space-separated
+
             saddr sport daddr dport
     and attempts to find a forward mapping for that flow. If found, rewrites the
     flow and returns in the same format.  Otherwise, returns nothing.
+
 
 
 

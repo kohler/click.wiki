@@ -57,12 +57,14 @@ EXAMPLES
 
 This example merges multiple tcpdump(1) files into a single, time-sorted
 stream, and stops the driver when all the files are exhausted.
+
       tss :: TimeSortedSched(STOP true);
       FromDump(FILE1) -> [0] tss;
       FromDump(FILE2) -> [1] tss;
       FromDump(FILE3) -> [2] tss;
       // ...
       tss -> ...;
+
 
 
 

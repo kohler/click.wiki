@@ -28,6 +28,7 @@ Click supports several null-type elements useful for different purposes.
 
 <em>Placeholder elements</em> help make configurations easier to read by allowing a
 more natural declaration order. For example, you might say:
+
       join_point :: Null;
       // packet sources
       src0 :: ...;
@@ -38,11 +39,13 @@ more natural declaration order. For example, you might say:
       join_point -> c :: Classifier -> ...;
 Null is a reasonable class for placeholder elements, but an empty compound
 element serves the same purpose without any runtime overhead.
+
       join_point :: {->};
 [PushNull](PushNull) and [PullNull](PullNull) can be used to force an agnostic configuration to be
 push or pull, respectively.
 
 Null itself is most useful for benchmarking.
+
 
 
 

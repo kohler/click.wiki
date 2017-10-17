@@ -40,11 +40,11 @@ just once (at startup) from /proc/net/route.
 EXAMPLES
 --------
 
-
      r : LinuxIPLookup(eth0, eth1)
      r[0] -> ... -> ToDevice(eth0)
      r[1] -> ... -> ToDevice(eth1)
      r[2] -> ICMPError(18.26.4.24, 3, 0) -> ...
+
 
 
 

@@ -32,8 +32,10 @@ EXAMPLES
 --------
 
 This is a typical IP6 input processing sequence:
+
      ... -> CheckIP6Header -> dt::DecIP6HLIM -> ...
      dt[1] -> ICMP6Error(...) -> ...
+
 
 
 

@@ -57,6 +57,7 @@ EXAMPLES
 --------
 
 For example,
+
      Classifier(12/0806 20/0001,
      12/0806 20/0002,
      12/0800,
@@ -65,6 +66,7 @@ creates an element with four outputs intended to process
 Ethernet packets.
 ARP requests are sent to output 0, ARP replies are sent to
 output 1, IP packets to output 2, and all others to output 3.
+
 
 
 
@@ -82,18 +84,15 @@ ELEMENT HANDLERS
     classifier pattern.
     
     The Classifier patterns above compile into the following program:
+
          0  12/08060000%ffff0000  yes->step 1  no->step 3
-    
          1  20/00010000%ffff0000  yes->[0]  no->step 2
-    
          2  20/00020000%ffff0000  yes->[1]  no->[3]
-    
          3  12/08000000%ffff0000  yes->[2]  no->[3]
-    
          safe length 22
-    
          alignment offset 0
     
+
 
 
 

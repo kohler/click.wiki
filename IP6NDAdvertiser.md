@@ -34,11 +34,13 @@ EXAMPLES
 Produce Neighborhood Advertisement for the local machine (3ffe:1ce1:2::5)
 as well as proxy ARP for all machines on net 3ffe:1ce1:2::/64)
 directing their packets to the local machine:
+
      c :: Classifier(12/86dd 54/87, ...);
      ndadv :: IP6NDAdvertiser(3ffe:1ce1:2::5/128 00:00:C0:AE:67:EF,
      3ffe:1ce1:2::/80 00:00:C0:AE:67:EF)
      c[0] -> ndadv;
      ndadv -> ToDevice(eth0);
+
 
 
 

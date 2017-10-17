@@ -43,6 +43,7 @@ of lat,lon in degrees.  lat is treated as x, and lon is treated as
 y.
 
 The loc read/write handler format is
+
      node-index latitude longitude
 
 

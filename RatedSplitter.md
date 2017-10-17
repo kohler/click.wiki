@@ -31,9 +31,9 @@ BURST&#95;DURATION and BURST&#95;SIZE keyword configuration parameters.
 EXAMPLES
 --------
 
-
      rs :: RatedSplitter(2000);
 Split packets on port 0 at 2000 packets per second.
+
      elementclass RatedSampler {
      input -> rs :: RatedSplitter(2000);
      rs [0] -> t :: Tee;
@@ -46,6 +46,7 @@ packets at 2000 packets per second. All traffic is emitted on output 0; a
 maximum of 2000 packets per second are emitted on output 1 as well.
 
 Keyword arguments are:
+
 
 
     

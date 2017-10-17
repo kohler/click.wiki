@@ -26,6 +26,7 @@ EXAMPLES
 --------
 
 RandomSource(20)
+
      -> SetIPAddress(1.2.3.4)
      -> StoreIPAddress(16)
      -> ForceIP() -> ...

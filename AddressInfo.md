@@ -21,6 +21,7 @@ Lets you use mnemonic names for IPv4 and IPv6 addresses, IPv4 and IPv6
 address prefixes, and Ethernet addresses. Each argument has the form &#96;NAME
 ADDRESS &#91;ADDRESS...&#93;', which associates the given ADDRESSes with NAME. For
 example, if a configuration contains this AddressInfo element,
+
        AddressInfo(mauer 10.0.0.1, mazu 10.0.0.10);
 then other configuration strings can use <code>mauer</code> and <code>mazu</code> as mnemonics
 for the IP addresses 10.0.0.1 and 10.0.0.10, respectively.
@@ -29,6 +30,7 @@ The mnemonic names introduced by AddressInfo elements are local with
 respect to compound elements. That is, names created inside a compound
 element apply only within that compound element and its subelements. For
 example:
+
        AddressInfo(mauer 10.0.0.1);
        compound :: {
          AddressInfo(mazu 10.0.0.10);
@@ -38,6 +40,7 @@ example:
 Any name can be simultaneously associated with an IP address, an IP network
 address, and an Ethernet address. The kind of address that is returned is
 generally determined from context. For example:
+
        AddressInfo(mauer 10.0.0.1 00-50-BA-85-84-A9);
        ... -> IPEncap(6, mauer, ...)                  // as IP address
            -> EtherEncap(0x0800, mauer, ...) -> ...   // as Ethernet address
@@ -50,6 +53,7 @@ network address, and <code>NAME:eth</code> is always an Ethernet address.
 
 Names with both address and prefix definitions are preferentially parsed as
 addresses.  For example:
+
        AddressInfo(boojum 10.0.0.1/24);         // defines address and prefix
        a1 :: ARPResponder(boojum 00-01-02-03-04-05);
        // a1 will have the same configuration as:
@@ -64,6 +68,7 @@ obtained by setting all the host bits in the address prefix to 1.
 <code>NAME</code>. If <code>NAME</code> is a device, then <code>NAME:gw</code> can sometimes be
 looked up explicitly; otherwise, <code>NAME:gw</code> is calculated from
 <code>NAME:ipnet</code> by setting the lowest-order bit in the network address.
+
 
 
 

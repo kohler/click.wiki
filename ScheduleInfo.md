@@ -33,6 +33,7 @@ can specify a &#96;&#96;scheduling parameter'' for the compound
 element as a whole. This &#96;&#96;scheduling parameter'' is really a scaling
 factor affecting the compound's components. For example, consider this
 configuration,
+
        elementclass Compound {
          i :: InfiniteSource -> output;
          ScheduleInfo(i 0.5);
@@ -41,6 +42,7 @@ configuration,
        ScheduleInfo(c 4);
 which is the same as the following configuration, after compound elements
 are expanded.
+
        c/i :: InfiniteSource -> Discard@3 :: Discard;
        c/ScheduleInfo@2 :: ScheduleInfo(i 0.5);
        ScheduleInfo@4 :: ScheduleInfo(c 4);
@@ -55,8 +57,10 @@ the scaling factor 4 times the local scheduling parameter 0.5.
 
 An outer ScheduleInfo element can override local scheduling parameters.
 For example, if the second ScheduleInfo element above was
+
        ScheduleInfo@4 :: ScheduleInfo(c 4, c/i 10.5)
 then the InfiniteSource's final scaling parameter would be 10.5.
+
 
 
 

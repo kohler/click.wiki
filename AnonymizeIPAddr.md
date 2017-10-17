@@ -59,26 +59,19 @@ one bits; higher CLASSes, up to 32, preserve more one bits. Default CLASS is 0
     because of prefix preservation, net 19 must map to itself. Other nearby
     networks are permuted: nets 16 and 17, for example, must map to themselves or
     to each other. Here is the complete list:
+
             Input nets  map to  Output nets
-    
                0-15      ...       0-15
-    
               16-17      ...      16-17
-    
                18        ...       18
-    
                19        ...       19
-    
               20-23      ...      20-23
-    
               24-31      ...      24-31
-    
               32-63      ...      32-63
-    
               64-127     ...      64-127
-    
              128-255     ...     128-255
     
+
 
 
 

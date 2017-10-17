@@ -38,8 +38,10 @@ EXAMPLES
 
 This configuration fragment drops the input stream when it is generating
 more than 20,000 bytes per second.
+
      ... -> m :: BandwidthMeter(20kBps) -> ...;
      m[1] -> Discard;
+
 
 
 

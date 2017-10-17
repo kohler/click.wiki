@@ -25,6 +25,7 @@ Normally, a Bypass element emits received packets on its first output, like
 output port 1. An active pull Bypass forwards pull requests to input port 1.
 
 Here's a typical use of a push Bypass:
+
       ... source -> print_bypass :: Bypass -> sink ...;
       print_bypass [1] -> Print(Debug) -> sink;
 To turn on the Print, write print&#95;bypass.active to true.
@@ -34,6 +35,7 @@ You could implement this functionality multiple ways, for instance by using
 Bypass has <em>zero overhead</em>. Bypass modifies its neighboring elements so that
 packets skip over the Bypass itself. In other words, the above configuration
 behaves like one of the following two lines:
+
       ... source -> sink ...;
       ... source -> Print(Debug) -> sink ...;
 Bypass can have two inputs and outputs. The additional push input (pull
@@ -42,14 +44,17 @@ use Bypass in agnostic contexts. On a push Bypass, packets received on input
 port 1 are forwarded to output port 0; on a pull Bypass, pull requests
 received on output port 1 are forwarded to input port 0. The above
 configuration could also be written this way:
+
       source :: TimedSource -> print_bypass :: Bypass -> sink ...;
       print_bypass [1] -> Print(Debug) -> [1] print_bypass;
 And here is a pull version of Bypass in a related configuration:
+
       source :: Queue -> print_bypass :: Bypass -> sink ...;
       print_bypass [1] -> Print(Debug) -> [1] print_bypass;
 Note that the bypass path is exactly the same in both cases.
 
 Keyword arguments are:
+
 
 
     

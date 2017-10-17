@@ -47,7 +47,9 @@ EXAMPLES
 --------
 
 
+
       TimedSource(INTERVAL 0.333) -> ...
+
 
 
 

@@ -44,11 +44,13 @@ EXAMPLES
 --------
 
 This configuration filters out a couple aggregates from the output of [AggregateIPFlows](AggregateIPFlows).
+
       require(aggregates)
       FromDump(~/work/traces/2x10^5.dmp, STOP true, FORCE_IP true)
             -> AggregateIPFlows(ICMP true)
             -> AggregateFilter(allow 1093 3500 972 865 1765 988 1972 1225)
             -> ...
+
 
 
 

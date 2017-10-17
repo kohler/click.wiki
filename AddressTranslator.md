@@ -11,6 +11,7 @@ SYNOPSIS
 --------
 
 AddressTranslator(number&#95;of&#95;static&#95;Mapping,<br />
+
      StaticPortMapping,N<>
      StaticMapping1,...N<>
      StaticMappingm,N<>
@@ -18,6 +19,7 @@ AddressTranslator(number&#95;of&#95;static&#95;Mapping,<br />
      DynamicPortMapping,N<>
      AddressAllocationDirection,N<>
      Mapped_IP6Address Port_start Port_end)
+
 
 
 <strong>Ports</strong>: 2 inputs, 2 outputs<br />

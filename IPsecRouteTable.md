@@ -36,6 +36,7 @@ Click.  [RangeIPsecLookup](RangeIPsecLookup) has two lookup tables, the larger o
 at update time.  The "warm cache" numbers perform the same lookup several
 times in a loop to populate the cache; only the last lookup's performance is
 reported.
+
                   ICSI BGP dump, 150700 routes, 2 next-hops
      
              Element      | cycles  | lookups | setup | lookup
@@ -60,6 +61,7 @@ for implementing large tables.  We also provide the LinearIPLookup,
 StaticIPLookup, and SortedIPLookup elements; they are simple, but their O(N)
 lookup speed is orders of magnitude slower.  [RadixIPLookup](RadixIPLookup) or DirectIPsecLookup
 should be preferred for almost all purposes.
+
                1500-entry fraction of the ICSI BGP dump
      
              Method     | cycles  | lookups | setup | lookup
@@ -68,6 +70,7 @@ should be preferred for almost all purposes.
          LinearIPLookup |  12000  |  233K   |  10s  |   29 KB
          StaticIPLookup |  12000  |  233K   |  10s  |   29 KB
          SortedIPLookup |  12500  |  224K   |  38s  |   29 KB
+
 
 
 
@@ -158,12 +161,15 @@ IPSEC ESP SUPPORT
 -----------------
 
 
+
      Ports 0 and 1 must be connected to the proper IPSEC modules that handle incoming tunneled traffic and outgoing
 tunneled traffic accordingly. All the routing table entries that refer to an IPSEC tunnel must use these ports respectively. Routing table entries that refer to an IPSEC ESP tunnel must have the following entries:
 |SPI| |128-BIT ENCRYPTION&#95;KEY| |128-BIT AUTHENTICATION&#95;KEY| |REPLAY PROTECTION COUNTER| |OUT-OF-ORDER REPLAY WINDOW|
 The encryption and authentication keys will generally be specified using
 syntax such as <code>\\xFF0183 A947 1ABE 01FF FA04 103B B102<gt</code>>.
+
      This module uses 4 and 5 annotation space integers to pass Security Association Data between IPsec modules.
+
 
 
 

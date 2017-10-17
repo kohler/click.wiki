@@ -35,12 +35,14 @@ EXAMPLES
 
 This diagram shows the state of a MixedQueue after 5 pushes, of packets A
 through E. The queue's head is on the left.
+
          initial state        empty
          push(0, A)           [A]
          push(0, B)           [A B]
          push(1, C)           [C A B]
          push(0, D)           [C A B D]
          push(1, E)           [E C A B D]
+
 
 
 

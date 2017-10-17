@@ -49,6 +49,7 @@ EXAMPLES
 --------
 
 
+
      Rate limited printing in pull context:
      ..
      -> Shaper(10)
@@ -56,6 +57,7 @@ EXAMPLES
      [1] -> [1] )
      => RoundRobinSched
      -> ..
+
 
 
 

@@ -27,6 +27,7 @@ EXAMPLES
 --------
 
 FromDevice(eth1, 0)
+
      -> Strip(14)
      -> CheckIPHeader()
      -> IPFilter(allow tcp && dst host 1.0.0.77 && dst port 99 && not src port 99, deny all)

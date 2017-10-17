@@ -45,12 +45,14 @@ EXAMPLES
 --------
 
 
+
       FromDevice(ath0)
       -> Prism2Decap()
       -> ExtraDecap()
       -> Classifier(0/80%f0)  // only beacon packets
       -> bs :: BeaconScanner()
       -> Discard;
+
 
 
 

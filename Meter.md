@@ -45,8 +45,10 @@ EXAMPLES
 
 This configuration fragment drops the input stream when it is generating
 more than 10,000 packets per second.
+
      ... -> m :: Meter(10000) -> ...;
      m[1] -> Discard;
+
 
 
 

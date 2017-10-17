@@ -161,6 +161,7 @@ The command succeeded.
 The command failed.
 
 Here are some of the particular error messages:
+
       200 OK.
       220 OK, but the handler reported some warnings.
       500 Syntax error.
@@ -174,11 +175,14 @@ ControlSocket is only available in user-level processes.
 
 
 
+
 EXAMPLES
 --------
 
 
+
       ControlSocket(unix, /tmp/clicksocket);
+
 
 
 

@@ -35,6 +35,7 @@ Click.  [RangeIPLookup](RangeIPLookup) has two lookup tables, the larger of whic
 at update time.  The "warm cache" numbers perform the same lookup several
 times in a loop to populate the cache; only the last lookup's performance is
 reported.
+
                   ICSI BGP dump, 150700 routes, 2 next-hops
      
              Element      | cycles  | lookups | setup | lookup
@@ -59,6 +60,7 @@ for implementing large tables.  We also provide the [LinearIPLookup](LinearIPLoo
 [StaticIPLookup](StaticIPLookup), and [SortedIPLookup](SortedIPLookup) elements; they are simple, but their O(N)
 lookup speed is orders of magnitude slower.  [RadixIPLookup](RadixIPLookup) or [DirectIPLookup](DirectIPLookup)
 should be preferred for almost all purposes.
+
                1500-entry fraction of the ICSI BGP dump
      
              Method     | cycles  | lookups | setup | lookup
@@ -69,6 +71,7 @@ should be preferred for almost all purposes.
          SortedIPLookup |  12500  |  224K   |  38s  |   29 KB
 A Click script containing the 167000-route dump is available at
 http://www.read.cs.ucla.edu/click/routetabletest-167k.click.gz
+
 
 
 

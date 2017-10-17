@@ -40,6 +40,7 @@ number. it is expected that this packet will be either a SYN or a SYN ACK
 packet.
 
 TODO
+
      prevent packets with bad seq number range from corrupting queue;
      should reject packets with overlaping seq number range
 

@@ -71,11 +71,11 @@ seconds, any level below 18.26.4 may be reached again.
 EXAMPLES
 --------
 
-
      IPRateMonitor(PACKETS, 0.5, 256, 600);
 Monitors packet rates. The memory usage is limited to 600K. When rate for a
 network address (e.g. 18.26.&#42;.&#42;) exceeds 256 packets per second, start
 monitor subnet or host addresses (e.g. 18.26.4.&#42;).
+
 
 
 

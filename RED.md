@@ -59,6 +59,7 @@ router context.
     parameter is w&#95;q; STABILITY equals -log&#95;2(w&#95;q).
     
     STABILITY should equal
+
            -log_2 (1 - e^(-1/K)),
     where K is the link bandwidth in packets per second. Default STABILITY is 4.
     This is very low (unstable) for most purposes; it corresponds to a link
@@ -66,6 +67,7 @@ router context.
     setting for w&#95;q is 0.002, corresponding to a STABILITY of roughly 9.
     
     A STABILITY of 0 means always use the instantaneous queue length.
+
 
 
 * GENTLE —
@@ -83,7 +85,9 @@ EXAMPLES
 --------
 
 
+
       ... -> RED(5, 50, 0.02) -> Queue(200) -> ...
+
 
 
 

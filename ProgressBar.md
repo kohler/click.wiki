@@ -61,13 +61,16 @@ EXAMPLES
 --------
 
 This ProgressBar shows how far into the file [FromDump](FromDump) has gotten:
+
       fd :: FromDump(~/largedump.gz) -> ...
       ProgressBar(fd.filepos, fd.filesize);
 Here are some example progress bars. The first form occurs when the file size
 is known; the second, when it is not known.
+
        74% |**************     | 23315KB    00:01 ETA
      
       |           ***          |  5184KB    --:-- ETA
+
 
 
 

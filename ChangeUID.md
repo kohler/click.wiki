@@ -28,12 +28,14 @@ NOTES
 ChangeUID's configure phase is set so that it runs immediately after the
 "privileged" elements FromDevice.u and ToDevice.u, but before most other
 elements.  Thus, this configuration:
+
        f1 :: FromDevice(eth0) -> ...
        f2 :: FromDump(/tmp/x) -> ...
        ChangeUID()
 should fail to initialize if the user cannot read file <em>/tmp/x</em>.  However,
 your mileage may vary.  Set-uid-root programs are a bad idea, and Click is no
 exception.
+
 
 
 
