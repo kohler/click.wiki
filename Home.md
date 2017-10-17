@@ -1,3 +1,5 @@
 Welcome to the click wiki.
 
 * [Element documentation](Elements)
+
+Element documentation is generated automatically (by `click-elem2man --dokuwiki`) from the source. If there are bugs, please report them in Click Issues above.
