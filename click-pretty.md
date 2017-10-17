@@ -325,7 +325,7 @@ instantiated once per element.
 
 * <b>&lt;&#126;if test</b>=<i>text</i> <b>&#91;then</b>=<i>text</i><b>&#93; &#91;else</b>=<i>text</i><b>&#93; &#91;eq</b>=<i>text</i><b>&#93;</b>
 
-* <b><tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt>&#91;ne</b>=<i>text</i><b>&#93; &#91;gt</b>=<i>text</i><b>&#93; &#91;lt</b>=<i>text</i><b>&#93; &#91;ge</b>=<i>text</i><b>&#93; &#91;le</b>=<i>text</i><b>&#93;&gt;</b>
+* <b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&#91;ne</b>=<i>text</i><b>&#93; &#91;gt</b>=<i>text</i><b>&#93; &#91;lt</b>=<i>text</i><b>&#93; &#91;ge</b>=<i>text</i><b>&#93; &#91;le</b>=<i>text</i><b>&#93;&gt;</b>
 
     Silently expands the
     **test**

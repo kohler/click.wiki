@@ -288,8 +288,8 @@ expands to
 Here is a more complicated example, with multiple ports&#58;
 
 > compound &#58;&#58; {  
-> <tt>&nbsp;&nbsp;</tt>input -&gt; X -&gt; output;  
-> <tt>&nbsp;&nbsp;</tt>input &#91;1&#93; -&gt; Y -&gt; &#91;1&#93; output;  
+> &nbsp;&nbsp;input -&gt; X -&gt; output;  
+> &nbsp;&nbsp;input &#91;1&#93; -&gt; Y -&gt; &#91;1&#93; output;  
 > };  
 > a -&gt; compound -&gt; b;  
 > c -&gt; &#91;1&#93; compound &#91;1&#93; -&gt; d;
@@ -350,7 +350,7 @@ _compoundelement_.
 For example, this code, with an ‘elementclass’&#58;
 
 > elementclass MyQueue {  
-> <tt>&nbsp;&nbsp;</tt>input -&gt; Queue -&gt; Shaper(1000) -&gt; output;  
+> &nbsp;&nbsp;input -&gt; Queue -&gt; Shaper(1000) -&gt; output;  
 > }  
 > q &#58;&#58; MyQueue;  
 > a -&gt; q -&gt; b;
@@ -369,7 +369,7 @@ The user can declare element classes that have the names of previously
 existing element classes&#58;
 
 > elementclass Queue {  
-> <tt>&nbsp;&nbsp;</tt>input -&gt; Queue -&gt; Shaper(1000) -&gt; output;  
+> &nbsp;&nbsp;input -&gt; Queue -&gt; Shaper(1000) -&gt; output;  
 > }
 
 Element classes are nonrecursive and lexically scoped, so the ‘Queue’
@@ -410,7 +410,7 @@ The special keyword ‘&#95;&#95;REST&#95;&#95;’ matches any additional argume
 the compound element. For example&#58;
 
 > { $a, COUNT $count, &#95;&#95;REST&#95;&#95; $rest | ... }  
-> <tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt>(1, 2, COUNT 3, FOO 4)
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(1, 2, COUNT 3, FOO 4)
 
 This compound element will be expanded with ‘$a’ set to ‘1’, ‘$count’ set
 to ‘3’, and ‘$rest’ set to ‘2, FOO 4’.
@@ -424,7 +424,7 @@ searched for references to the parameters. Any such references are replaced
 with the supplied arguments. For example, this code&#58;
 
 > ... -&gt; { $a | input -&gt;  
-> <tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt>A(1, $a, 3) -&gt; output } (100) -&gt; ...
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A(1, $a, 3) -&gt; output } (100) -&gt; ...
 
 expands to this&#58;
 
@@ -447,10 +447,10 @@ this extended MyQueue compound element takes an optional capacity argument,
 just like Queue itself&#58;
 
 > elementclass MyQueue {  
-> <tt>&nbsp;&nbsp;</tt>input -&gt; Queue -&gt; Shaper(1000) -&gt; output;  
+> &nbsp;&nbsp;input -&gt; Queue -&gt; Shaper(1000) -&gt; output;  
 > ||  
-> <tt>&nbsp;&nbsp;</tt>$cap | input -&gt; Queue($cap)  
-> <tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt>-&gt; Shaper(1000) -&gt; output;  
+> &nbsp;&nbsp;$cap | input -&gt; Queue($cap)  
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&gt; Shaper(1000) -&gt; output;  
 > }
 
 For each use of an overloaded compound element, Click will choose the first
@@ -463,8 +463,8 @@ definitions with "<tt>...</tt>". For example, this definition introduces a
 two-argument version of Queue&#58;
 
 > elementclass Queue {  
-> <tt>&nbsp;&nbsp;</tt>$cap, $rate | input -&gt; Queue($cap)  
-> <tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt>-&gt; Shaper($rate) -&gt; output;  
+> &nbsp;&nbsp;$cap, $rate | input -&gt; Queue($cap)  
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&gt; Shaper($rate) -&gt; output;  
 > || ...  
 > }
 
@@ -673,7 +673,7 @@ themselves).
 > C2(&#35;string with (balanced parens)&#35;)  
 > C3(&#35;string with ")quoted" paren&#35;)  
 > C4(&#35;// end-of-line comment)  
-> <tt>&nbsp;&nbsp;&nbsp;</tt>still going!&#35;)  
+> &nbsp;&nbsp;&nbsp;still going!&#35;)  
 > C5(&#35;/&#42; slash-star comment) &#42;/ and backslash &#92;&#35;)
 
 
@@ -706,8 +706,8 @@ Bnf Grammar
 
 _stmts_ &#58;&#58;= _stmts_ _stmt_ | _empty_  
 _stmt_ &#58;&#58;= _connection_  
-<tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| _elementclassstmt_ | _requirestmt_  
-<tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| _definestmt_ | ";"  
+&nbsp;&nbsp;&nbsp;&nbsp;| _elementclassstmt_ | _requirestmt_  
+&nbsp;&nbsp;&nbsp;&nbsp;| _definestmt_ | ";"  
 _connection_ &#58;&#58;= _elements_ _opt-conntail_ | _conntail_  
 _opt-conntail_ &#58;&#58;= _conntail_ | _empty_  
 _conntail_ &#58;&#58;= _arrow_ _elements_ _opt-conntail_ | _arrow_  
@@ -715,15 +715,15 @@ _arrow_ &#58;&#58;= "-&gt;" | "=&gt;"
 _elements_ &#58;&#58;= _element_ | _elements_ "," _element_  
 _element_ &#58;&#58;= _opt-port_ _element-reference_ _opt-port_  
 _element-reference_ &#58;&#58;= _element-name_  
-<tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| _element-name_ "&#58;&#58;" _class_ _opt-config_  
-<tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| _class_ _opt-config_  
-<tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| _group_  
+&nbsp;&nbsp;&nbsp;&nbsp;| _element-name_ "&#58;&#58;" _class_ _opt-config_  
+&nbsp;&nbsp;&nbsp;&nbsp;| _class_ _opt-config_  
+&nbsp;&nbsp;&nbsp;&nbsp;| _group_  
 _element-name_ &#58;&#58;= identifier  
 _opt-port_ &#58;&#58;= "&#91;" _ports_ "&#93;" | _empty_  
 _ports_ &#58;&#58;= portnumber | _ports_ "," portnumber  
 _opt-config_ &#58;&#58;= "(" configstring ")" | _empty_  
 _class_ &#58;&#58;= identifier | "{" _compounds_ "}"  
-<tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| "{" _compounds_ "||" "..." "}"  
+&nbsp;&nbsp;&nbsp;&nbsp;| "{" _compounds_ "||" "..." "}"  
 _compounds_ &#58;&#58;= _compound_ | _compounds_ "||" _compound_  
 _compound_ &#58;&#58;= _stmts_ | _opt-formals_ "|" _stmts_  
 _opt-formals_ &#58;&#58;= _formals_ | _empty_  
