@@ -45,14 +45,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>start&#95;log</strong> (write-only)
-
-    When a filename is written, starts logging to that file.  Any existing logfile is closed.
-
-* <strong>stop&#95;log</strong> (write-only)
-
-    Stop logging and close any open logfile.
-
+* <strong>start&#95;log</strong> (write-only) —
+When a filename is written, starts logging to that file.  Any existing logfile is closed.
+* <strong>stop&#95;log</strong> (write-only) —
+Stop logging and close any open logfile.
 * <strong>logfile</strong> (read-only) —
 Return the filename of the current logfile, if any.  May return the empty string.
 

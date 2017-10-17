@@ -40,9 +40,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>tickets0...tickets<em>N-1</em></strong> (read/write)
-
-    Returns or sets the number of tickets for each input port.
+* <strong>tickets0...tickets<em>N-1</em></strong> (read/write) —
+Returns or sets the number of tickets for each input port.
 
 
 

@@ -119,15 +119,11 @@ ELEMENT HANDLERS
 * <strong>header</strong> (read-only) —
 Returns the header type AggregateIP is using: either "ip", "transp", or
 "payload".
-* <strong>bit&#95;offset</strong> (read-only)
-
-    Returns the offset into the header of the start of the aggregated field, in
-    bits.
-
-* <strong>bit&#95;length</strong> (read-only)
-
-    Returns the length of the aggregated field, in bits.
-
+* <strong>bit&#95;offset</strong> (read-only) —
+Returns the offset into the header of the start of the aggregated field, in
+bits.
+* <strong>bit&#95;length</strong> (read-only) —
+Returns the length of the aggregated field, in bits.
 
 
 

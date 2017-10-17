@@ -94,29 +94,23 @@ ELEMENT HANDLERS
 
     
 
-* <strong>write&#95;file</strong> (write-only)
-
-    Argument is a filename, or '<code>-</code>', meaning standard out. Write a packed binary
-    file containing all current data to the specified filename. The format is a
-    couple text lines, followed by a line containing '<code>!packed&#95;le</code>' or
-    '<code>!packed&#95;be</code>', followed by N 8-byte records. In each record, bytes 1-4 are
-    the aggregate, and bytes 5-8 are the count. Both values are 32-bit integers.
-    The byte order is indicated by the '<code>!packed</code>' line: '<code>!packed&#95;le</code>' means
-    little-endian, '<code>!packed&#95;be</code>' means big-endian.
-
-* <strong>write&#95;text&#95;file</strong> (write-only)
-
-    Argument is a filename, or '<code>-</code>', meaning standard out. Write a text file
-    containing all current data to the specified filename. The format is a couple
-    text lines, followed by N data lines, each containing the aggregate ID in
-    decimal, a space, then the count in decimal.
-
-* <strong>write&#95;ip&#95;file</strong> (write-only)
-
-    Argument is a filename, or '<code>-</code>', meaning standard out. Write a text file
-    containing all current data to the specified filename. The format is as in
-    <code>write&#95;text&#95;file</code>, except that aggregate IDs are printed as IP addresses.
-
+* <strong>write&#95;file</strong> (write-only) —
+Argument is a filename, or '<code>-</code>', meaning standard out. Write a packed binary
+file containing all current data to the specified filename. The format is a
+couple text lines, followed by a line containing '<code>!packed&#95;le</code>' or
+'<code>!packed&#95;be</code>', followed by N 8-byte records. In each record, bytes 1-4 are
+the aggregate, and bytes 5-8 are the count. Both values are 32-bit integers.
+The byte order is indicated by the '<code>!packed</code>' line: '<code>!packed&#95;le</code>' means
+little-endian, '<code>!packed&#95;be</code>' means big-endian.
+* <strong>write&#95;text&#95;file</strong> (write-only) —
+Argument is a filename, or '<code>-</code>', meaning standard out. Write a text file
+containing all current data to the specified filename. The format is a couple
+text lines, followed by N data lines, each containing the aggregate ID in
+decimal, a space, then the count in decimal.
+* <strong>write&#95;ip&#95;file</strong> (write-only) —
+Argument is a filename, or '<code>-</code>', meaning standard out. Write a text file
+containing all current data to the specified filename. The format is as in
+<code>write&#95;text&#95;file</code>, except that aggregate IDs are printed as IP addresses.
 * <strong>freeze</strong> (read/write) —
 Returns or sets the AggregateCounter's frozen state, which is 'true' or
 'false'. AggregateCounter starts off unfrozen.
@@ -127,25 +121,19 @@ pass. It starts out active.
 * <strong>stop</strong> (write-only) —
 When any value is written to this handler, AggregateCounter sets 'active' to
 false and additionally stops the driver.
-* <strong>counts&#95;pdf</strong> (write-only)
-
-    When any value is written to this handler, AggregateCounter will recalculate
-    its counters. The new aggregate identifiers equal the old counts; the new
-    counts represent how many times each old count appeared. The old aggregate
-    identifiers are thrown away. To put it another way, AggregateCounter creates a
-    multiset containing all aggregate counts, then stores each count as an
-    aggregate, with its number of occurrences in the multiset as its count.
-
+* <strong>counts&#95;pdf</strong> (write-only) —
+When any value is written to this handler, AggregateCounter will recalculate
+its counters. The new aggregate identifiers equal the old counts; the new
+counts represent how many times each old count appeared. The old aggregate
+identifiers are thrown away. To put it another way, AggregateCounter creates a
+multiset containing all aggregate counts, then stores each count as an
+aggregate, with its number of occurrences in the multiset as its count.
 * <strong>banner</strong> (read/write) —
 Returns or sets the BANNER setting.
-* <strong>aggregate&#95;call</strong> (read/write)
-
-    Returns or sets the AGGREGATE&#95;CALL setting.
-
-* <strong>count&#95;call</strong> (read/write)
-
-    Returns or sets the COUNT&#95;CALL setting.
-
+* <strong>aggregate&#95;call</strong> (read/write) —
+Returns or sets the AGGREGATE&#95;CALL setting.
+* <strong>count&#95;call</strong> (read/write) —
+Returns or sets the COUNT&#95;CALL setting.
 * <strong>nagg</strong> (read-only) —
 Returns the number of aggregates that have been seen so far.
 

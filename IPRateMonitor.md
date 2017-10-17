@@ -58,14 +58,12 @@ There are 100 jiffies in one second.
 Returns THRESH.
 * <strong>reset</strong> ((write)) —
 When written, resets all rates.
-* <strong>anno&#95;level</strong> ((write))
-
-    Expects "IPAddress level when". When written, makes IPRateMonitor stop
-    expanding at "level" (0-3) for the IPAddress, until "when" (seconds).  For
-    example, if "18.26.4.0 2 100" is specified, IPRateMonitor will stop
-    expanding when 18.26.4 is reached for the next 100 seconds. After 100
-    seconds, any level below 18.26.4 may be reached again.
-
+* <strong>anno&#95;level</strong> ((write)) —
+Expects "IPAddress level when". When written, makes IPRateMonitor stop
+expanding at "level" (0-3) for the IPAddress, until "when" (seconds).  For
+example, if "18.26.4.0 2 100" is specified, IPRateMonitor will stop
+expanding when 18.26.4 is reached for the next 100 seconds. After 100
+seconds, any level below 18.26.4 may be reached again.
 
 
 

@@ -30,17 +30,12 @@ ELEMENT HANDLERS
 
     
 
-* <strong>vlan&#95;tci</strong> (read/write)
-
-    Return or set the VLAN&#95;TCI parameter.
-
-* <strong>vlan&#95;id</strong> (read/write)
-
-    Return or set the VLAN&#95;ID parameter.
-
-* <strong>vlan&#95;pcp</strong> (read/write)
-
-    Return or set the VLAN&#95;PCP parameter.
+* <strong>vlan&#95;tci</strong> (read/write) —
+Return or set the VLAN&#95;TCI parameter.
+* <strong>vlan&#95;id</strong> (read/write) —
+Return or set the VLAN&#95;ID parameter.
+* <strong>vlan&#95;pcp</strong> (read/write) —
+Return or set the VLAN&#95;PCP parameter.
 
 
 

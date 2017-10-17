@@ -103,11 +103,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>CLICK&#95;LLRPC&#95;MAP&#95;IPADDRESS</strong> (llrpc)
-
-    Argument is a pointer to an IP address. An IP address is read from that
-    location; the corresponding anonymized IP address is then stored into that
-    location.
+* <strong>CLICK&#95;LLRPC&#95;MAP&#95;IPADDRESS</strong> (llrpc) —
+Argument is a pointer to an IP address. An IP address is read from that
+location; the corresponding anonymized IP address is then stored into that
+location.
 
 
 

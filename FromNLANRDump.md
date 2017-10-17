@@ -102,10 +102,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>sampling&#95;prob</strong> (read-only)
-
-    Returns the sampling probability (see the SAMPLE keyword argument).
-
+* <strong>sampling&#95;prob</strong> (read-only) —
+Returns the sampling probability (see the SAMPLE keyword argument).
 * <strong>active</strong> (read/write) —
 Value is a Boolean.
 * <strong>encap</strong> (read-only) —
@@ -117,19 +115,15 @@ Returns the length of the FromNLANRDump file, in bytes, or "-" if that length
 cannot be determined (because the file was compressed, for example).
 * <strong>filepos</strong> (read-only) —
 Returns FromNLANRDump's position in the (uncompressed) file, in bytes.
-* <strong>packet&#95;filepos</strong> (read-only)
-
-    Returns the (uncompressed) file position of the last packet emitted, in bytes.
-    This handler is useful for elements like AggregateIPFlows that can record
-    statistics about portions of a trace; with packet&#95;filepos, they can note
-    exactly where the relevant portion begins.
-
-* <strong>extend&#95;interval</strong> (write-only)
-
-    Text is a time interval. If END&#95;TIME or one of its cousins was specified, then
-    writing to this handler extends END&#95;TIME by that many seconds. Also, ACTIVE is
-    set to true.
-
+* <strong>packet&#95;filepos</strong> (read-only) —
+Returns the (uncompressed) file position of the last packet emitted, in bytes.
+This handler is useful for elements like AggregateIPFlows that can record
+statistics about portions of a trace; with packet&#95;filepos, they can note
+exactly where the relevant portion begins.
+* <strong>extend&#95;interval</strong> (write-only) —
+Text is a time interval. If END&#95;TIME or one of its cousins was specified, then
+writing to this handler extends END&#95;TIME by that many seconds. Also, ACTIVE is
+set to true.
 
 
 

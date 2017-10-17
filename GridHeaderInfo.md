@@ -39,89 +39,47 @@ ELEMENT HANDLERS
 
     
 
-* <strong>grid&#95;hdr&#95;version</strong> (read-only)
+* <strong>grid&#95;hdr&#95;version</strong> (read-only) —
+Return the Grid header version as a hexadecimal number (no preceding 0x)
+* <strong>grid&#95;ether&#95;proto</strong> (read-only) —
+Return the Grid ethernet protocol number as four hexadecimal digits (no preceding 0x)
+* <strong>grid&#95;proto&#95;hello</strong> (read-only) —
+Each grid&#95;proto&#95;foo returns the the <code>GRID&#95;FOO</code> protocol number as two hexadecimal digits (no preceding 0x)
+* <strong>grid&#95;proto&#95;lr&#95;hello</strong> (read-only) —
 
-    Return the Grid header version as a hexadecimal number (no preceding 0x)
+* <strong>grid&#95;proto&#95;nbr&#95;encap</strong> (read-only) —
 
-* <strong>grid&#95;ether&#95;proto</strong> (read-only)
+* <strong>grid&#95;proto&#95;loc&#95;query</strong> (read-only) —
 
-    Return the Grid ethernet protocol number as four hexadecimal digits (no preceding 0x)
+* <strong>grid&#95;proto&#95;loc&#95;reply</strong> (read-only) —
 
-* <strong>grid&#95;proto&#95;hello</strong> (read-only)
+* <strong>grid&#95;proto&#95;route&#95;probe</strong> (read-only) —
 
-    Each grid&#95;proto&#95;foo returns the the <code>GRID&#95;FOO</code> protocol number as two hexadecimal digits (no preceding 0x)
+* <strong>grid&#95;proto&#95;route&#95;reply</strong> (read-only) —
 
-* <strong>grid&#95;proto&#95;lr&#95;hello</strong> (read-only)
+* <strong>grid&#95;proto&#95;geocast</strong> (read-only) —
 
-    
+* <strong>grid&#95;proto&#95;link&#95;probe</strong> (read-only) —
 
-* <strong>grid&#95;proto&#95;nbr&#95;encap</strong> (read-only)
+* <strong>sizeof&#95;grid&#95;location</strong> (read-only) —
+Each sizeof&#95;foo handler returns <code>sizeof(foo)</code>.
+* <strong>sizeof&#95;grid&#95;hdr</strong> (read-only) —
 
-    
+* <strong>sizeof&#95;grid&#95;nbr&#95;entry</strong> (read-only) —
 
-* <strong>grid&#95;proto&#95;loc&#95;query</strong> (read-only)
+* <strong>sizeof&#95;grid&#95;hello</strong> (read-only) —
 
-    
+* <strong>sizeof&#95;grid&#95;nbr&#95;encap</strong> (read-only) —
 
-* <strong>grid&#95;proto&#95;loc&#95;reply</strong> (read-only)
+* <strong>sizeof&#95;grid&#95;loc&#95;query</strong> (read-only) —
 
-    
+* <strong>sizeof&#95;grid&#95;route&#95;probe</strong> (read-only) —
 
-* <strong>grid&#95;proto&#95;route&#95;probe</strong> (read-only)
+* <strong>sizeof&#95;grid&#95;route&#95;reply</strong> (read-only) —
 
-    
+* <strong>sizeof&#95;grid&#95;link&#95;probe</strong> (read-only) —
 
-* <strong>grid&#95;proto&#95;route&#95;reply</strong> (read-only)
-
-    
-
-* <strong>grid&#95;proto&#95;geocast</strong> (read-only)
-
-    
-
-* <strong>grid&#95;proto&#95;link&#95;probe</strong> (read-only)
-
-    
-
-* <strong>sizeof&#95;grid&#95;location</strong> (read-only)
-
-    Each sizeof&#95;foo handler returns <code>sizeof(foo)</code>.
-
-* <strong>sizeof&#95;grid&#95;hdr</strong> (read-only)
-
-    
-
-* <strong>sizeof&#95;grid&#95;nbr&#95;entry</strong> (read-only)
-
-    
-
-* <strong>sizeof&#95;grid&#95;hello</strong> (read-only)
-
-    
-
-* <strong>sizeof&#95;grid&#95;nbr&#95;encap</strong> (read-only)
-
-    
-
-* <strong>sizeof&#95;grid&#95;loc&#95;query</strong> (read-only)
-
-    
-
-* <strong>sizeof&#95;grid&#95;route&#95;probe</strong> (read-only)
-
-    
-
-* <strong>sizeof&#95;grid&#95;route&#95;reply</strong> (read-only)
-
-    
-
-* <strong>sizeof&#95;grid&#95;link&#95;probe</strong> (read-only)
-
-    
-
-* <strong>sizeof&#95;grid&#95;link&#95;entry</strong> (read-only)
-
-    
+* <strong>sizeof&#95;grid&#95;link&#95;entry</strong> (read-only) —
 
 * <strong>sizeof&#95;linkstat&#95;link&#95;probe</strong> (read&#95;only)
 
@@ -131,21 +89,13 @@ ELEMENT HANDLERS
 
     
 
-* <strong>offsetof&#95;grid&#95;hdr&#95;version</strong> (read-only)
+* <strong>offsetof&#95;grid&#95;hdr&#95;version</strong> (read-only) —
+Each offsetof&#95;grid&#95;hdr&#95;foo handler returns <code>offsetof(grid&#95;hdr, foo)</code>
+* <strong>offsetof&#95;grid&#95;hdr&#95;type</strong> (read-only) —
 
-    Each offsetof&#95;grid&#95;hdr&#95;foo handler returns <code>offsetof(grid&#95;hdr, foo)</code>
+* <strong>offsetof&#95;grid&#95;hdr&#95;ip</strong> (read-only) —
 
-* <strong>offsetof&#95;grid&#95;hdr&#95;type</strong> (read-only)
-
-    
-
-* <strong>offsetof&#95;grid&#95;hdr&#95;ip</strong> (read-only)
-
-    
-
-* <strong>offsetof&#95;grid&#95;hdr&#95;tx&#95;ip</strong> (read-only)
-
-    
+* <strong>offsetof&#95;grid&#95;hdr&#95;tx&#95;ip</strong> (read-only) —
 
 * <strong>offsetof&#95;grid&#95;hdr&#95;total&#95;len</strong> (read-only)
 
@@ -158,6 +108,7 @@ ELEMENT HANDLERS
 * <strong>offsetof&#95;grid&#95;loc&#95;query&#95;dst&#95;ip</strong> (read-only)
 
     Returns <code>offsetof(grid&#95;loc&#95;query, dst&#95;ip)</code>
+
 
 
 

@@ -49,12 +49,10 @@ ELEMENT HANDLERS
 
 * <strong>drops</strong> (read-only) —
 Returns the number of incorrect packets CheckTCPHeader has seen.
-* <strong>drop&#95;details</strong> (read-only)
-
-    Returns a text file showing how many erroneous packets CheckTCPHeader has
-    seen, subdivided by error. Only available if the DETAILS keyword argument was
-    true.
-
+* <strong>drop&#95;details</strong> (read-only) —
+Returns a text file showing how many erroneous packets CheckTCPHeader has
+seen, subdivided by error. Only available if the DETAILS keyword argument was
+true.
 
 
 

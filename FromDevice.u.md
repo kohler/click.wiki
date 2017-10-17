@@ -110,17 +110,13 @@ ELEMENT HANDLERS
 
 * <strong>count</strong> (read-only) —
 Returns the number of packets read by the device.
-* <strong>reset&#95;counts</strong> (write-only)
-
-    Resets "count" to zero.
-
-* <strong>kernel&#95;drops</strong> (read-only)
-
-    Returns the number of packets dropped by the kernel, probably due to memory
-    constraints, before [FromDevice](FromDevice) could get them. This may be an integer; the
-    notation <code>"<<em>d</em>"</code>, meaning at most <code><em>d</em></code> drops; or <code>"??"</code>, meaning the
-    number of drops is not known.
-
+* <strong>reset&#95;counts</strong> (write-only) —
+Resets "count" to zero.
+* <strong>kernel&#95;drops</strong> (read-only) —
+Returns the number of packets dropped by the kernel, probably due to memory
+constraints, before [FromDevice](FromDevice) could get them. This may be an integer; the
+notation <code>"<<em>d</em>"</code>, meaning at most <code><em>d</em></code> drops; or <code>"??"</code>, meaning the
+number of drops is not known.
 * <strong>encap</strong> (read-only) —
 Returns a string indicating the encapsulation type on this link. Can be
 &#96;<code>IP</code>', &#96;<code>ETHER</code>', or &#96;<code>FDDI</code>', for example.

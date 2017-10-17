@@ -48,10 +48,8 @@ Returns or sets the ACTIVE parameter.  Only present if Discard is in pull
 context.
 * <strong>count</strong> (read-only) —
 Returns the number of packets discarded.
-* <strong>reset&#95;counts</strong> (write-only)
-
-    Resets "count" to 0.
-
+* <strong>reset&#95;counts</strong> (write-only) —
+Resets "count" to 0.
 
 
 

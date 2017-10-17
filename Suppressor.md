@@ -32,11 +32,9 @@ ELEMENT HANDLERS
 
     
 
-* <strong>active0...active<em>N-1</em></strong> (read/write)
-
-    Returns or sets whether each port is active (that is, not suppressed).
-    Every port starts out active.
-
+* <strong>active0...active<em>N-1</em></strong> (read/write) —
+Returns or sets whether each port is active (that is, not suppressed).
+Every port starts out active.
 * <strong>reset</strong> (write-only) —
 Resets every port to active.
 

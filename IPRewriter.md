@@ -60,8 +60,8 @@ Sends input packets to output port OUTPUT.  No mappings are installed.
     packets from the reply flow are emitted on output port ROUTPUT unchanged.
 
 
-* 'pattern SADDR SPORT DADDR DPORT FOUTPUT ROUTPUT'
 
+* 'pattern SADDR SPORT DADDR DPORT FOUTPUT ROUTPUT' —
     Creates a mapping according to the given pattern, 'SADDR SPORT DADDR DPORT'.
     Any pattern field may be a dash '-', in which case the packet's corresponding
     field is left unchanged.  For instance, the pattern '1.0.0.1 20 - -' will
@@ -123,13 +123,11 @@ successfully processed packet. Defaults to 5 seconds. Incoming flows are
 dropped if an IPRewriter's mapping table is full of guaranteed flows.
 * UDP&#95;TIMEOUT <em>time</em> —
 Time out UDP connections every <em>time</em> seconds. Default is 5 minutes.
-* UDP&#95;STREAMING&#95;TIMEOUT <em>time</em>
-
-    Timeout UDP streaming connections every <em>time</em> seconds. A "streaming"
-    connection, in contrast to an "RPC-like" connection, comprises at least 3
-    packets and at least one packet in each direction. Default is the UDP&#95;TIMEOUT
-    setting.
-
+* UDP&#95;STREAMING&#95;TIMEOUT <em>time</em> —
+Timeout UDP streaming connections every <em>time</em> seconds. A "streaming"
+connection, in contrast to an "RPC-like" connection, comprises at least 3
+packets and at least one packet in each direction. Default is the UDP&#95;TIMEOUT
+setting.
 * UDP&#95;GUARANTEE <em>time</em> —
 UDP connection mappings are guaranteed to exist for <em>time</em> seconds after each successfully processed packet. Defaults to 5 seconds.
 * REAP&#95;INTERVAL <em>time</em> —
@@ -152,16 +150,12 @@ ELEMENT HANDLERS
 
     
 
-* <strong>table&#95;size</strong> (read-only)
-
-    Returns the number of mappings in this IPRewriter's tables.
-
-* <strong>mapping&#95;failures</strong> (read-only)
-
-    Returns the number of mapping failures, which can occur, for example, when the
-    IPRewriter runs out of source ports, or when a new flow is dropped because the
-    IPRewriter is full.
-
+* <strong>table&#95;size</strong> (read-only) —
+Returns the number of mappings in this IPRewriter's tables.
+* <strong>mapping&#95;failures</strong> (read-only) —
+Returns the number of mapping failures, which can occur, for example, when the
+IPRewriter runs out of source ports, or when a new flow is dropped because the
+IPRewriter is full.
 * <strong>size</strong> (read-only) —
 Returns the number of flows in the flow set.  This is generally the same as
 'table&#95;size', but can be more when several rewriters share a flow set.
@@ -170,17 +164,13 @@ Return or set the capacity of the flow set.  The returned value is two
 space-separated numbers, where the first is the capacity and the second is the
 short-term flow reservation.  When writing, the short-term reservation can be
 omitted; it is then set to the minimum of 50 and one-eighth the capacity.
-* <strong>tcp&#95;table</strong> (read-only)
-
-    Returns a human-readable description of the IPRewriter's current TCP mapping
-    table. An unparsed mapping includes both directions' output ports; the
-    relevant output port is starred.
-
-* <strong>udp&#95;table</strong> (read-only)
-
-    Returns a human-readable description of the IPRewriter's current UDP mapping
-    table.
-
+* <strong>tcp&#95;table</strong> (read-only) —
+Returns a human-readable description of the IPRewriter's current TCP mapping
+table. An unparsed mapping includes both directions' output ports; the
+relevant output port is starred.
+* <strong>udp&#95;table</strong> (read-only) —
+Returns a human-readable description of the IPRewriter's current UDP mapping
+table.
 
 * <strong>tcp&#95;lookup</strong> (read) —
     Takes a TCP flow as a space-separated

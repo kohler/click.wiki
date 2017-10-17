@@ -38,10 +38,9 @@ ELEMENT HANDLERS
 
     
 
-* <strong>is&#95;gateway</strong> (read/write)
-
-    Returns or sets boolean value of whether or not this node is a
-    gateway.
+* <strong>is&#95;gateway</strong> (read/write) —
+Returns or sets boolean value of whether or not this node is a
+gateway.
 
 
 

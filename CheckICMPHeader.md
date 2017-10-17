@@ -49,11 +49,9 @@ ELEMENT HANDLERS
 
 * <strong>drops</strong> (read-only) —
 Returns the number of incorrect packets CheckICMPHeader has seen.
-* <strong>drop&#95;details</strong> (read-only)
-
-    Returns a text file showing how many erroneous packets CheckICMPHeader has seen,
-    subdivided by error. Only available if the DETAILS keyword argument was true.
-
+* <strong>drop&#95;details</strong> (read-only) —
+Returns a text file showing how many erroneous packets CheckICMPHeader has seen,
+subdivided by error. Only available if the DETAILS keyword argument was true.
 
 
 

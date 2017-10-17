@@ -34,10 +34,8 @@ The bssid to associate to
 The station's ethernet address
 * <strong>ssid</strong> (read/write) —
 The ssid to associate to
-* <strong>listen&#95;interval</strong> (read/write)
-
-    The listen interval for the station, in milliseconds
-
+* <strong>listen&#95;interval</strong> (read/write) —
+The listen interval for the station, in milliseconds
 * <strong>associated read</strong> (only) —
 If a association response was received and its status equals 0, this will
 be true.

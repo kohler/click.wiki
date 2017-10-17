@@ -86,16 +86,12 @@ ELEMENT HANDLERS
 
     
 
-* <strong>mark&#95;stopped</strong> (write-only)
-
-    When written, the progress bar changes to indicate that the transfer has
-    stopped, possibly prematurely.
-
-* <strong>mark&#95;done</strong> (write-only)
-
-    When written, the progress bar changes to indicate that the transfer has
-    successfully completed.
-
+* <strong>mark&#95;stopped</strong> (write-only) —
+When written, the progress bar changes to indicate that the transfer has
+stopped, possibly prematurely.
+* <strong>mark&#95;done</strong> (write-only) —
+When written, the progress bar changes to indicate that the transfer has
+successfully completed.
 * <strong>pos</strong> (read-only) —
 Returns the progress bar's current position.
 * <strong>size</strong> (read/write) —
@@ -109,11 +105,9 @@ Returns or sets the BANNER string.
 * <strong>poshandler</strong> (read/write) —
 Returns or sets the read handlers used to read the position, as a
 space-separated list.
-* <strong>sizehandler</strong> (read/write)
-
-    Returns or sets the read handlers used to read the size, as a space-separated
-    list.
-
+* <strong>sizehandler</strong> (read/write) —
+Returns or sets the read handlers used to read the size, as a space-separated
+list.
 * <strong>reset</strong> (write-only) —
 When written, resets the progress bar to its initial state: the size is read
 again, for example. Also sets ACTIVE to true.

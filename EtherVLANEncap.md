@@ -68,22 +68,14 @@ Return or set the SRC parameter.
 Return or set the DST parameter.
 * <strong>ethertype</strong> (read/write) —
 Return or set the ETHERTYPE parameter.
-* <strong>vlan&#95;tci</strong> (read/write)
-
-    Return or set the VLAN&#95;TCI parameter.
-
-* <strong>vlan&#95;id</strong> (read/write)
-
-    Return or set the VLAN&#95;ID parameter.
-
-* <strong>vlan&#95;pcp</strong> (read/write)
-
-    Return or set the VLAN&#95;PCP parameter.
-
-* <strong>native&#95;vlan</strong> (read/write)
-
-    Return or set the NATIVE&#95;VLAN parameter.
-
+* <strong>vlan&#95;tci</strong> (read/write) —
+Return or set the VLAN&#95;TCI parameter.
+* <strong>vlan&#95;id</strong> (read/write) —
+Return or set the VLAN&#95;ID parameter.
+* <strong>vlan&#95;pcp</strong> (read/write) —
+Return or set the VLAN&#95;PCP parameter.
+* <strong>native&#95;vlan</strong> (read/write) —
+Return or set the NATIVE&#95;VLAN parameter.
 
 
 

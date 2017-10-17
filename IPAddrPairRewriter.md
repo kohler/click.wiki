@@ -34,12 +34,10 @@ handle input packets as follows:
 
     
 
-* 'drop', 'pass OUTPUT', 'keep FOUTPUT ROUTPUT', 'ELEMENTNAME'
+* 'drop', 'pass OUTPUT', 'keep FOUTPUT ROUTPUT', 'ELEMENTNAME' —
+These INPUTSPECs behave like those in [IPRewriter](IPRewriter).
 
-    These INPUTSPECs behave like those in [IPRewriter](IPRewriter).
-
-* 'pattern SADDR&#91;-SADDR2&#93; DADDR FOUTPUT ROUTPUT'
-
+* 'pattern SADDR&#91;-SADDR2&#93; DADDR FOUTPUT ROUTPUT' —
     Creates a mapping according to the given pattern, 'SADDR DADDR'.  Either
     pattern field may be a dash '-', in which case the corresponding field is left
     unchanged.  For instance, the pattern '1.0.0.1 -' will rewrite input packets'
@@ -97,10 +95,8 @@ ELEMENT HANDLERS
 * <strong>table</strong> (read-only) —
 Returns a human-readable description of the [IPAddrRewriter](IPAddrRewriter)'s current mapping
 table.
-* <strong>table&#95;size</strong> (read-only)
-
-    Returns the number of mappings in the table.
-
+* <strong>table&#95;size</strong> (read-only) —
+Returns the number of mappings in the table.
 * <strong>patterns</strong> (read-only) —
 Returns a human-readable description of the patterns associated with this
 [IPAddrRewriter](IPAddrRewriter).

@@ -48,23 +48,19 @@ example, assuming the 'c.count' read handler returns 0:
 
     
 
-* '<code>set</code> VAR TEXT', '<code>setq</code> VAR TEXT'
-
-    Sets the script variable $VAR to TEXT.
-
-* '<code>init</code> VAR TEXT', '<code>initq</code> VAR TEXT'
-
-    Initializes the script variable $VAR to TEXT.  The assignment happens exactly
-    once, when the Script element is initialized.  Later the instruction has no
-    effect.
-
+* '<code>set</code> VAR TEXT', '<code>setq</code> VAR TEXT' —
+Sets the script variable $VAR to TEXT.
+* '<code>init</code> VAR TEXT', '<code>initq</code> VAR TEXT' —
+Initializes the script variable $VAR to TEXT.  The assignment happens exactly
+once, when the Script element is initialized.  Later the instruction has no
+effect.
 * '<code>export</code> VAR &#91;TEXT&#93;', '<code>exportq</code> VAR &#91;TEXT&#93;'
 
     Like <code>init</code>, but also makes the value of script variable VAR available via a
     read handler named VAR.
 
-* '<code>print</code> &#91;>FILE | >>FILE&#93; &#91;TEXT | HANDLER&#93;'
 
+* '<code>print</code> &#91;>FILE | >>FILE&#93; &#91;TEXT | HANDLER&#93;' —
     Prints text, or the result of calling a read handler, followed by a newline.
     At user level, the text is written to the standard output, except that if the
     argument begins with > or >>, then the text is written or appended to the
@@ -118,6 +114,7 @@ example, assuming the 'c.count' read handler returns 0:
 
 
 
+
 ### Blocking Instructions
 
 
@@ -142,8 +139,8 @@ next instruction.  TIME has microsecond precision.
 
 * '<code>label</code> LABEL' —
 Defines a label named LABEL.
-* '<code>goto</code> LABEL &#91;CONDITION&#93;'
 
+* '<code>goto</code> LABEL &#91;CONDITION&#93;' —
     Transfers control to the named label.  Script elements detect loops; if an
     element's script appears to be looping (it executes 1000 goto instructions
     without blocking), the script is disabled.  If CONDITION is supplied, then the
@@ -307,127 +304,83 @@ Move the instruction pointer to the specified label.
 * <strong>run</strong> (read/write) —
 Run the script.  If the script ends with a '<code>return</code>' instruction, then the
 handler returns with that value.
-* <strong>add</strong> (read with parameters)
-
-    Useful for arithmetic.  Adds a space-separated list of integers; for example,
-    '<code>add 10 5 2</code>' returns "<code>17</code>".  (At user level, the arithmetic and
-    comparison operators can parse floating-point numbers as well as integers.)
-
-* <strong>sub</strong> (read with parameters)
-
-    Subtracts a space-separated list of
-    numbers; for example, '<code>sub 10 5 2</code>' returns
-    "<code>3</code>".
-
-* <strong>min, max</strong> (read with parameters)
-
-    Finds the minimum or maximum of a space-separated list of
-    numbers; for example, '<code>max 5 10 2</code>' returns "<code>10</code>".
-
-* <strong>mul, div, idiv</strong> (read with parameters)
-
-    Multiplies or divides a space-separated list of numbers and returns the
-    result.  At user level, the '<code>idiv</code>' handler truncates its result to an
-    integer and returns that, whereas the '<code>div</code>' handler returns a
-    floating-point number; in the kernel, '<code>idiv</code>' and '<code>div</code>' both perform
-    integer division.
-
-* <strong>mod, rem</strong> (read with parameters)
-
-    Returns the remainder of two space-separated numbers; for example, '<code>mod 7 3</code>'
-    returns "<code>1</code>".  '<code>mod</code>' expects integer operands and returns the integer
-    modulus.  At user level, '<code>rem</code>' implements floating-point remainder; in the
-    kernel, it is the same as '<code>mod</code>'.
-
-* <strong>neg</strong> (read with parameters)
-
-    Returns the negative of its numeric parameter.
-
-* <strong>abs</strong> (read with parameters)
-
-    Returns the absolute value of its numeric parameter.
-
-* <strong>eq, ne, lt, gt, le, ge</strong> (read with parameters)
-
-    Compares two parameters and returns the result.  For example, '<code>eq 10 0xA</code>'
-    returns "<code>true</code>", and '<code>le 9 8</code>' returns "<code>false</code>".  If either parameter
-    cannot be interpreted as a number, performs a string comparison in bytewise
-    lexicographic order.  For example, '<code>eq 10x 10x</code>' returns "<code>true</code>".
-
-* <strong>not</strong> (read with parameters)
-
-    Useful for true/false operations.  Parses its parameter as a Boolean and
-    returns its negation.
-
-* <strong>and, or</strong> (read with parameters)
-
-    Useful for true/false operations.  Parses all parameters as Booleans and
-    returns their conjunction or disjunction, respectively.
-
-* <strong>nand, nor</strong> (read with parameters)
-
-    Like "not (and ...)" and "not (or ...)", respectively.
-
-* <strong>if</strong> (read with parameters)
-
-    Expects three space-separated parameters, the first a Boolean.  Returns the
-    second parameter if the Boolean is true, or the third parameter if the Boolean
-    is false.
-
-* <strong>in</strong> (read with parameters)
-
-    Returns true if the first space-separated argument equals any of the other
-    arguments, using string comparison.  For example, '<code>in foo bar foo</code>'
-    returns "<code>true</code>".
-
-* <strong>sprintf</strong> (read with parameters)
-
-    Parses its parameters as a space-separated list of arguments.  The first
-    argument is a format string; the remaining arguments are formatted
-    accordingly.  For example, '<code>sprintf "%05x" 127</code>' returns "<code>0007F</code>".
-
-* <strong>random</strong> (read with parameters)
-
-    Given zero arguments, returns a random integer between 0 and RAND&#95;MAX.  Given
-    one argument N, returns a random integer between 0 and N-1.  Given two
-    arguments N1 and N2, returns a random integer between N1 and N2.
-
-* <strong>length</strong> (read with parameters)
-
-    Returns the length of its parameter string as a decimal number.  For
-    example, '<code>read abcdef</code>' returns "<code>5</code>".
-
-* <strong>unquote</strong> (read with parameters)
-
-    Returns its parameter string with one layer of quotes removed.
-
-* <strong>readable, writable</strong> (read with parameters)
-
-    Parses its parameters as a space-separated list of handler names.  Returns
-    true if all the named handlers exist and are readable (or writable).
-
+* <strong>add</strong> (read with parameters) —
+Useful for arithmetic.  Adds a space-separated list of integers; for example,
+'<code>add 10 5 2</code>' returns "<code>17</code>".  (At user level, the arithmetic and
+comparison operators can parse floating-point numbers as well as integers.)
+* <strong>sub</strong> (read with parameters) —
+Subtracts a space-separated list of
+numbers; for example, '<code>sub 10 5 2</code>' returns
+"<code>3</code>".
+* <strong>min, max</strong> (read with parameters) —
+Finds the minimum or maximum of a space-separated list of
+numbers; for example, '<code>max 5 10 2</code>' returns "<code>10</code>".
+* <strong>mul, div, idiv</strong> (read with parameters) —
+Multiplies or divides a space-separated list of numbers and returns the
+result.  At user level, the '<code>idiv</code>' handler truncates its result to an
+integer and returns that, whereas the '<code>div</code>' handler returns a
+floating-point number; in the kernel, '<code>idiv</code>' and '<code>div</code>' both perform
+integer division.
+* <strong>mod, rem</strong> (read with parameters) —
+Returns the remainder of two space-separated numbers; for example, '<code>mod 7 3</code>'
+returns "<code>1</code>".  '<code>mod</code>' expects integer operands and returns the integer
+modulus.  At user level, '<code>rem</code>' implements floating-point remainder; in the
+kernel, it is the same as '<code>mod</code>'.
+* <strong>neg</strong> (read with parameters) —
+Returns the negative of its numeric parameter.
+* <strong>abs</strong> (read with parameters) —
+Returns the absolute value of its numeric parameter.
+* <strong>eq, ne, lt, gt, le, ge</strong> (read with parameters) —
+Compares two parameters and returns the result.  For example, '<code>eq 10 0xA</code>'
+returns "<code>true</code>", and '<code>le 9 8</code>' returns "<code>false</code>".  If either parameter
+cannot be interpreted as a number, performs a string comparison in bytewise
+lexicographic order.  For example, '<code>eq 10x 10x</code>' returns "<code>true</code>".
+* <strong>not</strong> (read with parameters) —
+Useful for true/false operations.  Parses its parameter as a Boolean and
+returns its negation.
+* <strong>and, or</strong> (read with parameters) —
+Useful for true/false operations.  Parses all parameters as Booleans and
+returns their conjunction or disjunction, respectively.
+* <strong>nand, nor</strong> (read with parameters) —
+Like "not (and ...)" and "not (or ...)", respectively.
+* <strong>if</strong> (read with parameters) —
+Expects three space-separated parameters, the first a Boolean.  Returns the
+second parameter if the Boolean is true, or the third parameter if the Boolean
+is false.
+* <strong>in</strong> (read with parameters) —
+Returns true if the first space-separated argument equals any of the other
+arguments, using string comparison.  For example, '<code>in foo bar foo</code>'
+returns "<code>true</code>".
+* <strong>sprintf</strong> (read with parameters) —
+Parses its parameters as a space-separated list of arguments.  The first
+argument is a format string; the remaining arguments are formatted
+accordingly.  For example, '<code>sprintf "%05x" 127</code>' returns "<code>0007F</code>".
+* <strong>random</strong> (read with parameters) —
+Given zero arguments, returns a random integer between 0 and RAND&#95;MAX.  Given
+one argument N, returns a random integer between 0 and N-1.  Given two
+arguments N1 and N2, returns a random integer between N1 and N2.
+* <strong>length</strong> (read with parameters) —
+Returns the length of its parameter string as a decimal number.  For
+example, '<code>read abcdef</code>' returns "<code>5</code>".
+* <strong>unquote</strong> (read with parameters) —
+Returns its parameter string with one layer of quotes removed.
+* <strong>readable, writable</strong> (read with parameters) —
+Parses its parameters as a space-separated list of handler names.  Returns
+true if all the named handlers exist and are readable (or writable).
 * <strong>now</strong> (read-only) —
 Returns the current timestamp.
-* <strong>cat</strong> (read with parameters)
-
-    User-level only.  Argument is a filename; reads and returns the file's
-    contents.  This handler is not accessible via ControlSocket.
-
-* <strong>catq</strong> (read with parameters)
-
-    User-level only.  Like cat, but returns a quoted version of the file.
-
-* <strong>kill</strong> (read with parameters)
-
-    User-level only.  Argument is a signal ID followed by one or more process
-    IDs.  Those processes are killed by that signal.  This handler is not
-    accessible via ControlSocket.  The "$$" variable may be useful when calling
-    <code>kill</code>; it expands to the driver's process ID.
-
-* <strong>get</strong> (read with parameters)
-
-    The argument is a variable name.  Returns the value of that script variable.
-
+* <strong>cat</strong> (read with parameters) —
+User-level only.  Argument is a filename; reads and returns the file's
+contents.  This handler is not accessible via ControlSocket.
+* <strong>catq</strong> (read with parameters) —
+User-level only.  Like cat, but returns a quoted version of the file.
+* <strong>kill</strong> (read with parameters) —
+User-level only.  Argument is a signal ID followed by one or more process
+IDs.  Those processes are killed by that signal.  This handler is not
+accessible via ControlSocket.  The "$$" variable may be useful when calling
+<code>kill</code>; it expands to the driver's process ID.
+* <strong>get</strong> (read with parameters) —
+The argument is a variable name.  Returns the value of that script variable.
 * <strong>set</strong> (write-only) —
 The argument is a variable name, followed by a value.  Sets the named variable
 to that value.

@@ -109,10 +109,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>sampling&#95;prob</strong> (read-only)
-
-    Returns the sampling probability (see the SAMPLE keyword argument).
-
+* <strong>sampling&#95;prob</strong> (read-only) —
+Returns the sampling probability (see the SAMPLE keyword argument).
 * <strong>active</strong> (read/write) —
 Value is a Boolean.
 * <strong>encap</strong> (read-only) —

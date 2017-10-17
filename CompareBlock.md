@@ -43,14 +43,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>fwd&#95;weight</strong> (read/write)
-
-    value of FWD&#95;WEIGHT
-
-* <strong>rev&#95;weight</strong> (read/write)
-
-    value of REV&#95;WEIGHT
-
+* <strong>fwd&#95;weight</strong> (read/write) —
+value of FWD&#95;WEIGHT
+* <strong>rev&#95;weight</strong> (read/write) —
+value of REV&#95;WEIGHT
 * <strong>thresh</strong> (read/write) —
 value of THRESH
 

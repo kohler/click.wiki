@@ -34,14 +34,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>p&#95;bit&#95;error</strong> (read/write)
-
-    Returns or sets the P probability parameter.
-
-* <strong>error&#95;kind</strong> (read/write)
-
-    Returns or sets the KIND parameter.
-
+* <strong>p&#95;bit&#95;error</strong> (read/write) —
+Returns or sets the P probability parameter.
+* <strong>error&#95;kind</strong> (read/write) —
+Returns or sets the KIND parameter.
 * <strong>active</strong> (read/write) —
 Makes the element active or inactive.
 

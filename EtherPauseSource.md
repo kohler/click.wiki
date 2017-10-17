@@ -67,11 +67,9 @@ Returns or sets the Ethernet destination address.
 Returns or sets the pause time value.
 * <strong>limit</strong> (read/write) —
 Returns or sets the LIMIT parameter.
-* <strong>reset&#95;counts</strong> (write)
-
-    Resets the packet count.  This may cause EtherPauseSource to generate LIMIT
-    more packets.
-
+* <strong>reset&#95;counts</strong> (write) —
+Resets the packet count.  This may cause EtherPauseSource to generate LIMIT
+more packets.
 * <strong>active</strong> (read/write) —
 Returns or sets the ACTIVE parameter.
 

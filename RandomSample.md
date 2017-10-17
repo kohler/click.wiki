@@ -48,15 +48,11 @@ ELEMENT HANDLERS
 
     
 
-* <strong>sampling&#95;prob</strong> (read/write)
-
-    Returns or sets the sampling probability.
-
-* <strong>drop&#95;prob</strong> (read/write)
-
-    Returns or sets the drop probability, which is 1 minus the sampling
-    probability.
-
+* <strong>sampling&#95;prob</strong> (read/write) —
+Returns or sets the sampling probability.
+* <strong>drop&#95;prob</strong> (read/write) —
+Returns or sets the drop probability, which is 1 minus the sampling
+probability.
 * <strong>active</strong> (read/write) —
 Makes the element active or inactive.
 * <strong>drops</strong> (read-only) —

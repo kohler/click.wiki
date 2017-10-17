@@ -47,10 +47,8 @@ ELEMENT HANDLERS
 
 * <strong>table</strong> (read-only) —
 Outputs a human-readable version of the current routing table.
-* <strong>lookup read-only, requires</strong> (parameters)
-
-    Reports the OUTput port and GW corresponding to an address.
-
+* <strong>lookup read-only, requires</strong> (parameters) —
+Reports the OUTput port and GW corresponding to an address.
 * <strong>add</strong> (write-only) —
 Adds a route to the table. Format should be &#96;<code>ADDR/MASK &#91;GW&#93; OUT</code>'.
 Fails if a route for <code>ADDR/MASK</code> already exists.

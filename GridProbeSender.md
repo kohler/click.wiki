@@ -33,9 +33,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>send&#95;probe</strong> (write-only)
-
-    arguments are the destination IP followed by a nonce, e.g: &#96;&#96;18.26.7.111 3242435''
+* <strong>send&#95;probe</strong> (write-only) —
+arguments are the destination IP followed by a nonce, e.g: &#96;&#96;18.26.7.111 3242435''
 
 
 

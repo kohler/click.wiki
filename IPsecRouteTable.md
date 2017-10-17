@@ -108,10 +108,9 @@ particular routing table elements.
     the resulting gateway and return the relevant output port (or negative if
     there is no route). The default implementation returns -1.
 
-* <code>String <strong>dump&#95;routes</strong>()</code>
-
-    Returns a textual description of the current routing table. The default
-    implementation returns an empty string.
+* <code>String <strong>dump&#95;routes</strong>()</code> —
+Returns a textual description of the current routing table. The default
+implementation returns an empty string.
 
 The following functions, overridden by IPsecRouteTable, are available for use by
 subclasses.
@@ -124,12 +123,10 @@ subclasses.
     where each route is the space-separated list &#96;<code>address/mask &#91;gateway&#93;
     output</code>'. The routes are successively added to the element with <strong>add&#95;route</strong>.
 
-* <code>void <strong>push</strong>(int port, Packet &#42;p)</code>
-
-    The default implementation of <strong>push</strong> uses <strong>lookup&#95;route</strong> to perform IP
-    routing lookup. Normally, subclasses implement their own <strong>push</strong> methods,
-    avoiding virtual function call overhead.
-
+* <code>void <strong>push</strong>(int port, Packet &#42;p)</code> —
+The default implementation of <strong>push</strong> uses <strong>lookup&#95;route</strong> to perform IP
+routing lookup. Normally, subclasses implement their own <strong>push</strong> methods,
+avoiding virtual function call overhead.
 * <code>static int <strong>add&#95;route&#95;handler</strong>(const String &#38;, Element &#42;, void &#42;, ErrorHandler &#42;)</code>
 
     This write handler callback parses its input as an add-route request
@@ -152,6 +149,7 @@ subclasses.
 
     This read handler callback function returns the element's routing table via
     the <strong>dump&#95;routes</strong> function. Normally hooked up to the &#96;<code>table</code>' handler.
+
 
 
 

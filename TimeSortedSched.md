@@ -73,11 +73,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>well&#95;ordered</strong> (read-only)
-
-    Returns a Boolean string. If "false", then TimeSortedSched's output was not
-    properly sorted by increasing timestamp, because one or more of its input
-    streams was not so sorted.
+* <strong>well&#95;ordered</strong> (read-only) —
+Returns a Boolean string. If "false", then TimeSortedSched's output was not
+properly sorted by increasing timestamp, because one or more of its input
+streams was not so sorted.
 
 
 

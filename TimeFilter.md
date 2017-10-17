@@ -74,11 +74,9 @@ this handler returns garbage until a packet has passed.
 * <strong>interval</strong> (read/write) —
 Returns or sets the INTERVAL.  Setting INTERVAL leaves the current START as is
 and adjusts END.
-* <strong>extend&#95;interval</strong> (write-only)
-
-    Takes a timestamp.  Extends the LAST time by that amount.  If extend&#95;interval
-    is called from an END&#95;CALL handler, then the triggering packet is not dropped.
-
+* <strong>extend&#95;interval</strong> (write-only) —
+Takes a timestamp.  Extends the LAST time by that amount.  If extend&#95;interval
+is called from an END&#95;CALL handler, then the triggering packet is not dropped.
 
 
 

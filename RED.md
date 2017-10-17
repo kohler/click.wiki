@@ -94,24 +94,18 @@ ELEMENT HANDLERS
 
     
 
-* <strong>min&#95;thresh</strong> (read/write)
-
-    Returns or sets the MIN&#95;THRESH configuration parameter.
-
-* <strong>max&#95;thresh</strong> (read/write)
-
-    Returns or sets the MAX&#95;THRESH configuration parameter.
-
+* <strong>min&#95;thresh</strong> (read/write) —
+Returns or sets the MIN&#95;THRESH configuration parameter.
+* <strong>max&#95;thresh</strong> (read/write) —
+Returns or sets the MAX&#95;THRESH configuration parameter.
 * <strong>max&#95;p</strong> (read/write) —
 Returns or sets the MAX&#95;P configuration parameter.
 * <strong>drops</strong> (read-only) —
 Returns the number of packets dropped so far.
 * <strong>queues</strong> (read-only) —
 Returns the Queues associated with this RED element, listed one per line.
-* <strong>avg&#95;queue&#95;size</strong> (read-only)
-
-    Returns the current average queue size.
-
+* <strong>avg&#95;queue&#95;size</strong> (read-only) —
+Returns the current average queue size.
 * <strong>stats</strong> (read-only) —
 Returns some human-readable statistics.
 

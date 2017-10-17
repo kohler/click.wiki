@@ -50,17 +50,13 @@ ELEMENT HANDLERS
 
 * <strong>count</strong> (read-only) —
 Returns the total number of packets seen.
-* <strong>received <em>AGG</em></strong> (read-only)
-
-    Returns a newline-separated list of packet numbers in aggregate <em>AGG</em> that
-    were received on any input.
-
-* <strong>undelivered <em>AGG</em></strong> (read-only)
-
-    Returns a newline-separated list of packet numbers in aggregate <em>AGG</em> that
-    were received on input 0, but not received on input 1.  Only available if the
-    element has at least two inputs.
-
+* <strong>received <em>AGG</em></strong> (read-only) —
+Returns a newline-separated list of packet numbers in aggregate <em>AGG</em> that
+were received on any input.
+* <strong>undelivered <em>AGG</em></strong> (read-only) —
+Returns a newline-separated list of packet numbers in aggregate <em>AGG</em> that
+were received on input 0, but not received on input 1.  Only available if the
+element has at least two inputs.
 * <strong>clear</strong> (write-only) —
 Resets all counts to zero.
 

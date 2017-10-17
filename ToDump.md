@@ -78,10 +78,8 @@ ELEMENT HANDLERS
 
 * <strong>count</strong> (read-only) —
 Returns the number of packets emitted so far.
-* <strong>reset&#95;counts</strong> (write-only)
-
-    Resets "count" to 0.
-
+* <strong>reset&#95;counts</strong> (write-only) —
+Resets "count" to 0.
 * <strong>filename</strong> (read-only) —
 Returns the filename.
 

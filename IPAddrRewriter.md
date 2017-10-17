@@ -38,12 +38,10 @@ forms of INPUTSPEC handle input packets as follows:
 
     
 
-* 'drop', 'pass OUTPUT', 'keep FOUTPUT ROUTPUT', 'ELEMENTNAME'
+* 'drop', 'pass OUTPUT', 'keep FOUTPUT ROUTPUT', 'ELEMENTNAME' —
+These INPUTSPECs behave like those in [IPRewriter](IPRewriter).
 
-    These INPUTSPECs behave like those in [IPRewriter](IPRewriter).
-
-* 'pattern SADDR&#91;-SADDR2&#93; - FOUTPUT ROUTPUT'
-
+* 'pattern SADDR&#91;-SADDR2&#93; - FOUTPUT ROUTPUT' —
     Creates a mapping according to the given pattern.  The destination
     address must be a dash '-', since IPAddrRewriter only changes outgoing
     packets' source addresses.  (If you want to rewrite destination addresses,
@@ -96,10 +94,8 @@ ELEMENT HANDLERS
 * <strong>table</strong> (read-only) —
 Returns a human-readable description of the IPAddrRewriter's current mapping
 table.
-* <strong>table&#95;size</strong> (read-only)
-
-    Returns the number of mappings in the table.
-
+* <strong>table&#95;size</strong> (read-only) —
+Returns the number of mappings in the table.
 * <strong>patterns</strong> (read-only) —
 Returns a human-readable description of the patterns associated with this
 IPAddrRewriter.

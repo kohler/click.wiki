@@ -71,10 +71,8 @@ Reports the number of packets sent so far.
 Sets the LIMIT argument.
 * <strong>interval</strong> (write-only) —
 Sets the INTERVAL argument.
-* <strong>reset&#95;counts</strong> (write-only)
-
-    Resets all counters to zero.
-
+* <strong>reset&#95;counts</strong> (write-only) —
+Resets all counters to zero.
 * <strong>src</strong> (read/write) —
 Returns or sets the SRC argument.
 * <strong>dst</strong> (read/write) —

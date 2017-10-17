@@ -63,8 +63,8 @@ Sends input packets to output port OUTPUT.  No mappings are installed.
     packets from the reply flow are emitted on output port ROUTPUT unchanged.
 
 
-* 'pattern SADDR SPORT DADDR DPORT FOUTPUT ROUTPUT'
 
+* 'pattern SADDR SPORT DADDR DPORT FOUTPUT ROUTPUT' —
     Creates a mapping according to the given pattern, 'SADDR SPORT DADDR DPORT'.
     Any pattern field may be a dash '-', in which case the packet's corresponding
     field is left unchanged.  For instance, the pattern '1.0.0.1 20 - -' will
