@@ -7,13 +7,13 @@ Synopsis
 --------
 
 **click-pretty**
-[<i>options</i>, <i>param</i>=<i>value</i> ...]
-[<i>routerfile</i>]
+&#46;<i>options</i>, <i>param</i>=<i>value</i> ...&#46;
+&#46;<i>routerfile</i>&#46;
 &gt; _output_.html  
 **click-pretty**
 **--dot**
-[...]
-[<i>routerfile</i>\]
+&#46;...&#46;
+&#46;<i>routerfile</i>\&#46;
 | **dot** -Tpng
 &gt; _output_.png
 
@@ -36,7 +36,7 @@ Html Templates
 
 **Click-pretty**’s
 output is based on a template file that contains special HTML-like tags
-that start with a tilde "~".  You can specify your own template or rely on
+that start with a tilde "&#46;".  You can specify your own template or rely on
 a built-in default.  HTML output is created simply by expanding the
 template.  In
 **--dot**
@@ -46,7 +46,7 @@ element.
 ### The config Tag
 
 The
-<b>&lt;~config&gt;</b>
+<b>&lt;&#46;config&gt;</b>
 tag expands to a pretty-printed version of the router configuration.
 Various features in the configuration are highlighted with HTML
 <b>&lt;span class=xxx&gt;</b>
@@ -107,24 +107,24 @@ option, below.
 ### The elements Tag
 
 The
-<b>&lt;~elements&gt;</b>
+<b>&lt;&#46;elements&gt;</b>
 tag expands to an alphabetical list of the elements and/or element classes
 used in the router configuration. The
 **entry**
 attribute determines how elements are rendered;
 **typeentry**
 does the same for classes. Inside these attributes, subtags like
-<b>&lt;~name&gt;</b>,
-<b>&lt;~type&gt;</b>,
+<b>&lt;&#46;name&gt;</b>,
+<b>&lt;&#46;type&gt;</b>,
 and
-<b>&lt;~inputs&gt;</b>
+<b>&lt;&#46;inputs&gt;</b>
 expand to information about the relevant element or type. For example, this
-<b>&lt;~elements&gt;</b>
+<b>&lt;&#46;elements&gt;</b>
 tag expands to a comma-separated list of the configuration’s elements:
 <br>
 
 > 
-> <pre>&lt;~elements entry="&lt;~name&gt;" sep=", "&gt;
+> <pre>&lt;&#46;elements entry="&lt;&#46;name&gt;" sep=", "&gt;
 > </pre>
 
 
@@ -134,7 +134,7 @@ and type names linked to relevant declarations in the configuration:
 
 > 
 > <pre>&lt;ul&gt;
-> &lt;~elements entry="&lt;li&gt;&lt;~name link&gt; :: &lt;~type link&gt;&lt;/li&gt;"&gt;
+> &lt;&#46;elements entry="&lt;li&gt;&lt;&#46;name link&gt; :: &lt;&#46;type link&gt;&lt;/li&gt;"&gt;
 > &lt;/ul&gt;
 > </pre>
 
@@ -146,14 +146,14 @@ and type names linked to relevant declarations in the configuration:
 
     Sets the text used for each element in the configuration. If this attribute
     is absent, the
-    <b>&lt;~element&gt;</b>
+    <b>&lt;&#46;element&gt;</b>
     tag’s expansion will not mention elements.
 
 * <b>typeentry</b>=<i>text</i>
 
     Sets the text used for each element type used by the configuration. If this
     attribute is absent, the
-    <b>&lt;~element&gt;</b>
+    <b>&lt;&#46;element&gt;</b>
     tag’s expansion will not mention element types.
 
 * <b>sep</b>=<i>text</i>
@@ -169,7 +169,7 @@ and type names linked to relevant declarations in the configuration:
     should be between 1 and
     _count_.
     The
-    <b>&lt;~element&gt;</b>
+    <b>&lt;&#46;element&gt;</b>
     tag is expanded, then broken into
     _count_
     columns at entry boundaries. Only the
@@ -179,50 +179,50 @@ and type names linked to relevant declarations in the configuration:
 * <b>configlink</b>=<i>text</i>
 
     See the
-    <b>&lt;~configlink&gt;</b>
+    <b>&lt;&#46;configlink&gt;</b>
     subtag below.
 
 * <b>typeref</b>=<i>text</i>
 
     See the
-    <b>&lt;~typerefs&gt;</b>
+    <b>&lt;&#46;typerefs&gt;</b>
     subtag below.
 
 * <b>inputentry</b>=<i>text</i>, <b>noinputentry</b>=<i>text</i>
 
     See the
-    <b>&lt;~inputs&gt;</b>
+    <b>&lt;&#46;inputs&gt;</b>
     subtag below.
 
 * <b>outputentry</b>=<i>text</i>, <b>nooutputentry</b>=<i>text</i>
 
     See the
-    <b>&lt;~outputs&gt;</b>
+    <b>&lt;&#46;outputs&gt;</b>
     subtag below.
 
 * <b>inputconnection</b>=<i>text</i>, <b>noinputconnection</b>=<i>text</i>
 
     See the
-    <b>&lt;~inputconnections&gt;</b>
+    <b>&lt;&#46;inputconnections&gt;</b>
     subtag below.
 
 * <b>outputconnection</b>=<i>text</i>, <b>nooutputconnection</b>=<i>text</i>
 
     See the
-    <b>&lt;~outputconnections&gt;</b>
+    <b>&lt;&#46;outputconnections&gt;</b>
     subtag below.
 
 
 ### Element-Specific Tags
 
 In HTML mode, these tags apply within
-<b>&lt;~elements&gt;</b>
+<b>&lt;&#46;elements&gt;</b>
 entries and type entries.  In
 **--dot**
 mode, only element-specific tags are meaningful, since the template is
 instantiated once per element.
 
-* <b>&lt;~name [link</b>=<i>link</i><b>]&gt;</b>
+* <b>&lt;&#46;name &#46;link</b>=<i>link</i><b>&#46;&gt;</b>
 
     Expands to the current element’s name. When the
     **link**
@@ -231,15 +231,15 @@ instantiated once per element.
     _link_
     equals "type", the element class’s Web documentation.
 
-* <b>&lt;~anonymous&gt;</b>
+* <b>&lt;&#46;anonymous&gt;</b>
 
     Expands to "yes" if the current element was originally anonymous, and to
     nothing if it was not.  Generally useful as a
     **test**
     attribute in
-    <b>&lt;~if&gt;</b>.
+    <b>&lt;&#46;if&gt;</b>.
 
-* <b>&lt;~type [link]&gt;</b>
+* <b>&lt;&#46;type &#46;link&#46;&gt;</b>
 
     Expands to the current element type’s name, or the current element’s
     type-name. When the
@@ -247,7 +247,7 @@ instantiated once per element.
     attribute is present, the name is contained in a link pointing at the
     the element class’s Web documentation.
 
-* <b>&lt;~config [limit</b>=<i>limit</i><b>] [parens]&gt;</b>
+* <b>&lt;&#46;config &#46;limit</b>=<i>limit</i><b>&#46; &#46;parens&#46;&gt;</b>
 
     Elements only. Expands to the current element’s configuration string. The
     result contains at most _limit_ characters; if the configuration string
@@ -257,75 +257,75 @@ instantiated once per element.
     **parens**
     was supplied, non-empty configuration strings are enclosed in parentheses.
 
-* <b>&lt;~configlink [text</b>=<i>text</i><b>]&gt;</b>
+* <b>&lt;&#46;configlink &#46;text</b>=<i>text</i><b>&#46;&gt;</b>
 
     Elements only. Expands to a link to the element’s declaration in the router
     configuration. The
     **text**
     attribute gives the link text; it defaults to the
-    <b>&lt;~elements&gt;</b>
+    <b>&lt;&#46;elements&gt;</b>
     tag’s
     **configlink**
     attribute.
 
-* <b>&lt;~typerefs [entry</b>=<i>text</i><b>] [sep</b>=<i>sep</i><b>]&gt;</b>
+* <b>&lt;&#46;typerefs &#46;entry</b>=<i>text</i><b>&#46; &#46;sep</b>=<i>sep</i><b>&#46;&gt;</b>
 
     Expands to an alphabetical list of elements in the configuration that have
     the current element type, separated by _sep_. The
     **entry**
     attribute specifies how to render each element; it defaults to the
-    <b>&lt;~elements&gt;</b>
+    <b>&lt;&#46;elements&gt;</b>
     tag’s
     **typeref**
     attribute.
 
-* <b>&lt;~ninputs [english]&gt;</b>
+* <b>&lt;&#46;ninputs &#46;english&#46;&gt;</b>
 
     Elements only. Expands to the current element’s number of input ports. If
     **english**
     was supplied, either "input" or "inputs" follows the number.
 
-* <b>&lt;~outputs [english]&gt;</b>
+* <b>&lt;&#46;outputs &#46;english&#46;&gt;</b>
 
     Elements only. Expands to the current element’s number of output ports. If
     **english**
     was supplied, either "input" or "inputs" follows the number.
 
-* <b>&lt;~inputs [entry</b>=<i>text</i><b>] [noentry</b>=<i>text</i><b>] [sep</b>=<i>sep</i><b>]&gt;</b>
+* <b>&lt;&#46;inputs &#46;entry</b>=<i>text</i><b>&#46; &#46;noentry</b>=<i>text</i><b>&#46; &#46;sep</b>=<i>sep</i><b>&#46;&gt;</b>
 
     Elements only. Expands to a list of the element’s input ports. The
     **entry**
     attribute specifies how to render each port; it defaults to the
-    <b>&lt;~elements&gt;</b>
+    <b>&lt;&#46;elements&gt;</b>
     tag’s
     **inputentry**
     attribute. If the element has no input ports, the
     **noentry**
     attribute is used instead, which defaults to the
-    <b>&lt;~elements&gt;</b>
+    <b>&lt;&#46;elements&gt;</b>
     tag’s
     **noinputentry**
     attribute.
 
-* <b>&lt;~outputs [entry</b>=<i>text</i><b>] [noentry</b>=<i>text</i><b>] [sep</b>=<i>sep</i><b>]&gt;</b>
+* <b>&lt;&#46;outputs &#46;entry</b>=<i>text</i><b>&#46; &#46;noentry</b>=<i>text</i><b>&#46; &#46;sep</b>=<i>sep</i><b>&#46;&gt;</b>
 
     Elements only. Expands to a list of the element’s output ports. The
     **entry**
     attribute specifies how to render each port; it defaults to the
-    <b>&lt;~elements&gt;</b>
+    <b>&lt;&#46;elements&gt;</b>
     tag’s
     **outputentry**
     attribute. If the element has no output ports, the
     **noentry**
     attribute is used instead, which defaults to the
-    <b>&lt;~elements&gt;</b>
+    <b>&lt;&#46;elements&gt;</b>
     tag’s
     **nooutputentry**
     attribute.
 
-* <b>&lt;~if test</b>=<i>text</i> <b>[then</b>=<i>text</i><b>] [else</b>=<i>text</i><b>] [eq</b>=<i>text</i><b>]</b>
+* <b>&lt;&#46;if test</b>=<i>text</i> <b>&#46;then</b>=<i>text</i><b>&#46; &#46;else</b>=<i>text</i><b>&#46; &#46;eq</b>=<i>text</i><b>&#46;</b>
 
-* <b><tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt>[ne</b>=<i>text</i><b>] [gt</b>=<i>text</i><b>] [lt</b>=<i>text</i><b>] [ge</b>=<i>text</i><b>] [le</b>=<i>text</i><b>]&gt;</b>
+* <b><tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt>&#46;ne</b>=<i>text</i><b>&#46; &#46;gt</b>=<i>text</i><b>&#46; &#46;lt</b>=<i>text</i><b>&#46; &#46;ge</b>=<i>text</i><b>&#46; &#46;le</b>=<i>text</i><b>&#46;&gt;</b>
 
     Silently expands the
     **test**
@@ -371,50 +371,50 @@ instantiated once per element.
 ### Port-Specific Subtags
 
 These subtags apply only within
-<b>&lt;~inputs&gt;</b>
+<b>&lt;&#46;inputs&gt;</b>
 and
-<b>&lt;~outputs&gt;</b>
+<b>&lt;&#46;outputs&gt;</b>
 entries.
 
-* <b>&lt;~port&gt;</b>
+* <b>&lt;&#46;port&gt;</b>
 
     Expands to the current port number.
 
-* <b>&lt;~processing&gt;</b>
+* <b>&lt;&#46;processing&gt;</b>
 
     Expands to the current port’s processing value: either "push", "pull", or
     (rarely) "agnostic".
 
-* <b>&lt;~inputconnections [entry</b>=<i>text</i><b>] [noentry</b>=<i>text</i><b>] [sep</b>=<i>sep</i><b>]&gt;</b>
+* <b>&lt;&#46;inputconnections &#46;entry</b>=<i>text</i><b>&#46; &#46;noentry</b>=<i>text</i><b>&#46; &#46;sep</b>=<i>sep</i><b>&#46;&gt;</b>
 
     Expands to a list of the output ports to which this input port is
     connected. List entries are separated by _sep_. The
     **entry**
     attribute specifies how to render each port; it defaults to the
-    <b>&lt;~elements&gt;</b>
+    <b>&lt;&#46;elements&gt;</b>
     tag’s
     **inputconnection**
     attribute. If the port is not connected to anything, the
     **noentry**
     attribute is used instead, which defaults to the
-    <b>&lt;~elements&gt;</b>
+    <b>&lt;&#46;elements&gt;</b>
     tag’s
     **noinputconnection**
     attribute.
 
-* <b>&lt;~outputconnections [entry</b>=<i>text</i><b>] [noentry</b>=<i>text</i><b>] [sep</b>=<i>sep</i><b>]&gt;</b>
+* <b>&lt;&#46;outputconnections &#46;entry</b>=<i>text</i><b>&#46; &#46;noentry</b>=<i>text</i><b>&#46; &#46;sep</b>=<i>sep</i><b>&#46;&gt;</b>
 
     Expands to a list of the input ports to which this output port is
     connected. List entries are separated by _sep_. The
     **entry**
     attribute specifies how to render each port; it defaults to the
-    <b>&lt;~elements&gt;</b>
+    <b>&lt;&#46;elements&gt;</b>
     tag’s
     **outputconnection**
     attribute. If the port is not connected to anything, the
     **noentry**
     attribute is used instead, which defaults to the
-    <b>&lt;~elements&gt;</b>
+    <b>&lt;&#46;elements&gt;</b>
     tag’s
     **nooutputconnection**
     attribute.
@@ -427,27 +427,27 @@ The default
 template is the following, which produces a string like "NAME :: TYPE" for
 named elements and a string like "TYPE" for anonymous elements:
 
-<pre>    &lt;~if test="&lt;~anonymous&gt;" then="&lt;~type&gt;" else="&lt;~name&gt; :: &lt;~type&gt;"&gt;
+<pre>    &lt;&#46;if test="&lt;&#46;anonymous&gt;" then="&lt;&#46;type&gt;" else="&lt;&#46;name&gt; :: &lt;&#46;type&gt;"&gt;
 </pre>
 
 To produce the name unconditionally, try the following template:
 
-<pre>    &lt;~name&gt; :: &lt;~type&gt;
+<pre>    &lt;&#46;name&gt; :: &lt;&#46;type&gt;
 </pre>which you might specify using a
 **--template-text**
 option, as follows:
 
-<pre>    **click-pretty** **--dot** **-T** "&lt;~name&gt; :: &lt;~type&gt;" ...
+<pre>    **click-pretty** **--dot** **-T** "&lt;&#46;name&gt; :: &lt;&#46;type&gt;" ...
 </pre>
 
 To produce just the name:
 
-<pre>    **click-pretty** **--dot** **-T** "&lt;~name&gt;" ...
+<pre>    **click-pretty** **--dot** **-T** "&lt;&#46;name&gt;" ...
 </pre>
 
 To produce just the type:
 
-<pre>    **click-pretty** **--dot** **-T** "&lt;~type&gt;" ...
+<pre>    **click-pretty** **--dot** **-T** "&lt;&#46;type&gt;" ...
 </pre>
 
 Options
@@ -508,7 +508,7 @@ will use the standard input or output instead, as appropriate.
     Defines a new tag named
     _name_.
     Occurrences of
-    <b>&lt;~</b><i>name</i><b>&gt;</b>
+    <b>&lt;&#46;</b><i>name</i><b>&gt;</b>
     in the template will be replaced with the expansion of
     _text_.
 

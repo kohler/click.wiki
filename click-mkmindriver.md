@@ -8,9 +8,9 @@ Synopsis
 
 **click-mkmindriver**
 -p _packagename_
-[<i>options</i>] \
-[<i>param</i>=<i>value</i> ...]  
-<tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt>[<i>router-files...</i>]
+&#46;<i>options</i>&#46; \
+&#46;<i>param</i>=<i>value</i> ...&#46;  
+<tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt>&#46;<i>router-files...</i>&#46;
 
 Description
 -----------
@@ -98,7 +98,7 @@ will use the standard input or output instead, as appropriate.
 
 * **--directory** _dir_
 
-    Write output file ‘elements_<i>packagename</i>.conf’ to the directory
+    Write output file ‘elements&#46;<i>packagename</i>.conf’ to the directory
     _dir_.
     This directory must already contain a normal build environment for the
     Click Linux module or user-level driver. (The driver required depends on

@@ -29,7 +29,7 @@ _config_.
 
 A connection looks like this:
 
-> _name1_ [<i>port1</i>] -&gt; [<i>port2</i>] _name2_;
+> _name1_ &#46;<i>port1</i>&#46; -&gt; &#46;<i>port2</i>&#46; _name2_;
 
 This connects
 _name1_’s output port _port1_
@@ -103,40 +103,40 @@ character in their element names.
 You can string together several connections into a single statement if the
 output element of one is the same as the input element of the other:
 
-> _a_ [1] -&gt; [2] _x_
-> [3] -&gt; [4] _b_;
+> _a_ &#46;1&#46; -&gt; &#46;2&#46; _x_
+> &#46;3&#46; -&gt; &#46;4&#46; _b_;
 
 means
 
-> _a_ [1] -&gt; [2] _x_;  
-> _x_ [3] -&gt; [4] _b_;
+> _a_ &#46;1&#46; -&gt; &#46;2&#46; _x_;  
+> _x_ &#46;3&#46; -&gt; &#46;4&#46; _b_;
 
-A missing port number implies port [0]. These two lines mean the same thing:
+A missing port number implies port &#46;0&#46;. These two lines mean the same thing:
 
-> _n1_ [0] -&gt; [0] _n2_;  
+> _n1_ &#46;0&#46; -&gt; &#46;0&#46; _n2_;  
 > _n1_ -&gt; _n2_;
 
 
 Elements may also be declared inside connections, either with names or
 anonymously.  For instance,
 
-> ... -&gt; [<i>p1</i>] _name_ ::
-> _class_(<i>config</i>) [<i>p2</i>] -&gt; ...;
+> ... -&gt; &#46;<i>p1</i>&#46; _name_ ::
+> _class_(<i>config</i>) &#46;<i>p2</i>&#46; -&gt; ...;
 
 means
 
 > _name_ :: _class_(<i>config</i>);  
-> ... -&gt; [<i>p1</i>] _name_ [<i>p2</i>] -&gt; ...;
+> ... -&gt; &#46;<i>p1</i>&#46; _name_ &#46;<i>p2</i>&#46; -&gt; ...;
 
 Similarly,
 
-> ... -&gt; [<i>p1</i>] _class_(<i>config</i>)
-> [<i>p2</i>] -&gt; ...;
+> ... -&gt; &#46;<i>p1</i>&#46; _class_(<i>config</i>)
+> &#46;<i>p2</i>&#46; -&gt; ...;
 
 means
 
 > _generatedname_ :: _class_(<i>config</i>);  
-> ... -&gt; [<i>p1</i>] _generatedname_ [<i>p2</i>] -&gt; ...;
+> ... -&gt; &#46;<i>p1</i>&#46; _generatedname_ &#46;<i>p2</i>&#46; -&gt; ...;
 
 
 ### Many-to-one connections
@@ -153,12 +153,12 @@ means
 
 Port numbers are supported:
 
-> _n1_ [<i>p1</i>], _n2_ [<i>p2</i>] -&gt; [<i>p3</i>] _x_;
+> _n1_ &#46;<i>p1</i>&#46;, _n2_ &#46;<i>p2</i>&#46; -&gt; &#46;<i>p3</i>&#46; _x_;
 
 means
 
-> _n1_ [<i>p1</i>] -&gt; [<i>p3</i>] _x_;  
-> _n2_ [<i>p2</i>] -&gt; [<i>p3</i>] _x_;
+> _n1_ &#46;<i>p1</i>&#46; -&gt; &#46;<i>p3</i>&#46; _x_;  
+> _n2_ &#46;<i>p2</i>&#46; -&gt; &#46;<i>p3</i>&#46; _x_;
 
 One-to-many connections are also allowed; put the comma-separated
 list on the right.
@@ -186,18 +186,18 @@ inputs. For example, consider a simple Classifier. This code:
 > _c_ :: Classifier(00/01, 00/02, 00/03);  
 > _next_ :: _class_;
 > <br><br>  
-> _c_ [0] -&gt; Paint(0) -&gt; _next_;  
-> _c_ [1] -&gt; Paint(1) -&gt; _next_;  
-> _c_ [2] -&gt; Paint(2) -&gt; _next_;
+> _c_ &#46;0&#46; -&gt; Paint(0) -&gt; _next_;  
+> _c_ &#46;1&#46; -&gt; Paint(1) -&gt; _next_;  
+> _c_ &#46;2&#46; -&gt; Paint(2) -&gt; _next_;
 
 can more concisely be written like this, using the ‘=&gt;’ many-to-many connector:
 
-> _c_ [0], _c_ [1], _c_ [2] =&gt; Paint(0), Paint(1), Paint(2) -&gt; _next_;
+> _c_ &#46;0&#46;, _c_ &#46;1&#46;, _c_ &#46;2&#46; =&gt; Paint(0), Paint(1), Paint(2) -&gt; _next_;
 
 or, even more concisely, any of the following:
 
-> _c_ [0,1,2] =&gt; Paint(0), Paint(1), Paint(2) -&gt; _next_;  
-> _c_ [0-2] =&gt; Paint(0), Paint(1), Paint(2) -&gt; _next_;  
+> _c_ &#46;0,1,2&#46; =&gt; Paint(0), Paint(1), Paint(2) -&gt; _next_;  
+> _c_ &#46;0-2&#46; =&gt; Paint(0), Paint(1), Paint(2) -&gt; _next_;  
 > _c_ =&gt; Paint(0), Paint(1), Paint(2) -&gt; _next_;
 
 Each many-to-many connection must list the same number of output ports (on the left) as input ports (on the right).
@@ -211,14 +211,14 @@ For example, consider:
 
 > _c_ :: Classifier(00/01);  
 > _x_ -&gt; _c_ -&gt; _y_;  
-> _c_ [1] -&gt; Paint(1) -&gt; _y_;
+> _c_ &#46;1&#46; -&gt; Paint(1) -&gt; _y_;
 
 Expressing the detour with an element group preserves the
 configuration’s overall linear flow:
 
 > _x_ -&gt; _c_ :: Classifier(00/01) =&gt; (  
-> &nbsp;&nbsp;&nbsp;&nbsp;input [0] -&gt; output;  
-> &nbsp;&nbsp;&nbsp;&nbsp;input [1] -&gt; Paint(1) -&gt; output  
+> &nbsp;&nbsp;&nbsp;&nbsp;input &#46;0&#46; -&gt; output;  
+> &nbsp;&nbsp;&nbsp;&nbsp;input &#46;1&#46; -&gt; Paint(1) -&gt; output  
 > ) -&gt; _y_;
 
 An element group is one or more Click statements enclosed in parentheses.
@@ -229,9 +229,9 @@ have no run-time overhead.  The following five lines are equivalent:
 
 > _x_ -&gt; _y_;  
 > _x_ -&gt; ( input -&gt; output ) -&gt; _y_;  
-> _x_ -&gt; ( [0] -&gt; [0] ) -&gt; _y_;  
+> _x_ -&gt; ( &#46;0&#46; -&gt; &#46;0&#46; ) -&gt; _y_;  
 > _x_ -&gt; (-&gt;) -&gt; _y_;  
-> _x_ -&gt; ( [0]-&gt;[0]; [1]-&gt;[1] ) =&gt; ( [0]-&gt;[0]; [1]-&gt;[1] ) -&gt; _y_;
+> _x_ -&gt; ( &#46;0&#46;-&gt;&#46;0&#46;; &#46;1&#46;-&gt;&#46;1&#46; ) =&gt; ( &#46;0&#46;-&gt;&#46;0&#46;; &#46;1&#46;-&gt;&#46;1&#46; ) -&gt; _y_;
 
 Lines three through five use the fact that Click infers "input" at the
 beginning of a connection, and "output" at the end of a connection,
@@ -246,15 +246,15 @@ Element groups have implicit, overridable port specifications that
 list all their ports in sequential order.  For example, these three
 lines are equivalent:
 
-> _x_ =&gt; ( [0]-&gt;[0]; [1]-&gt;[1] ) -&gt; _y_;  
-> _x_ =&gt; [0,1] ( [0]-&gt;[0]; [1]-&gt;[1] ) [0,1] -&gt; _y_;  
-> _x_ -&gt; _y_; _x_ [1] -&gt; _y_;
+> _x_ =&gt; ( &#46;0&#46;-&gt;&#46;0&#46;; &#46;1&#46;-&gt;&#46;1&#46; ) -&gt; _y_;  
+> _x_ =&gt; &#46;0,1&#46; ( &#46;0&#46;-&gt;&#46;0&#46;; &#46;1&#46;-&gt;&#46;1&#46; ) &#46;0,1&#46; -&gt; _y_;  
+> _x_ -&gt; _y_; _x_ &#46;1&#46; -&gt; _y_;
 
 It is an error to define an element group with nonsequential ports, or
 to leave one or more of its ports unconnected:
 
-> _x_ =&gt; [0] ( [0]-&gt;[0]; [1]-&gt;Idle ) -&gt; _y_; /* Error! */  
-> _x_ =&gt; ( [0]-&gt;[0]; [2]-&gt;Idle ) -&gt; _y_; /* Error! */
+> _x_ =&gt; &#46;0&#46; ( &#46;0&#46;-&gt;&#46;0&#46;; &#46;1&#46;-&gt;Idle ) -&gt; _y_; /&#46; Error! &#46;/  
+> _x_ =&gt; ( &#46;0&#46;-&gt;&#46;0&#46;; &#46;2&#46;-&gt;Idle ) -&gt; _y_; /&#46; Error! &#46;/
 
 
 An element group does not define a new scope.  Its contents may refer
@@ -289,10 +289,10 @@ Here is a more complicated example, with multiple ports:
 
 > compound :: {  
 > <tt>&nbsp;&nbsp;</tt>input -&gt; X -&gt; output;  
-> <tt>&nbsp;&nbsp;</tt>input [1] -&gt; Y -&gt; [1] output;  
+> <tt>&nbsp;&nbsp;</tt>input &#46;1&#46; -&gt; Y -&gt; &#46;1&#46; output;  
 > };  
 > a -&gt; compound -&gt; b;  
-> c -&gt; [1] compound [1] -&gt; d;
+> c -&gt; &#46;1&#46; compound &#46;1&#46; -&gt; d;
 
 expands to
 
@@ -329,8 +329,8 @@ character in their element names.
 
 It is an error to use an "input" pseudoelement’s input ports or an
 "output" pseudoelement’s output ports. It is also an error to leave an
-intermediate port unused—for example, to use "input [0]" and "input [2]"
-but not "input [1]".
+intermediate port unused—for example, to use "input &#46;0&#46;" and "input &#46;2&#46;"
+but not "input &#46;1&#46;".
 
 ### The ‘elementclass’ statement
 
@@ -406,17 +406,17 @@ errors; for example:
 > { $a, $b | ... } (1, 2, 3)   // Error: too many arguments  
 > { COUNT $count | ... } (1)   // Error: missing ’COUNT’ parameter
 
-The special keyword ‘__REST__’ matches any additional arguments supplied to
+The special keyword ‘&#46;&#46;REST&#46;&#46;’ matches any additional arguments supplied to
 the compound element. For example:
 
-> { $a, COUNT $count, __REST__ $rest | ... }  
+> { $a, COUNT $count, &#46;&#46;REST&#46;&#46; $rest | ... }  
 > <tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt>(1, 2, COUNT 3, FOO 4)
 
 This compound element will be expanded with ‘$a’ set to ‘1’, ‘$count’ set
 to ‘3’, and ‘$rest’ set to ‘2, FOO 4’.
 
 In a compound element definition, all positional parameters must precede
-any keyword parameters, and ‘__REST__’, if present, must appear last of
+any keyword parameters, and ‘&#46;&#46;REST&#46;&#46;’, if present, must appear last of
 all.
 
 As the compound is expanded, its components’ configuration strings are
@@ -474,9 +474,9 @@ declaration. For example, the following example is an error since the
 two-argument version of Test is not visible at the declaration where it is
 required:
 
-> elementclass Test { $a | /* nothing */ }  
+> elementclass Test { $a | /&#46; nothing &#46;/ }  
 > test :: Test(1, 2);  
-> elementclass Test { $a, $b | /* nothing */ || ... }
+> elementclass Test { $a, $b | /&#46; nothing &#46;/ || ... }
 
 
 Configuration Strings
@@ -487,7 +487,7 @@ each argument is a space-separated list of objects. This section describes
 some common object types. See the element documentation for argument types
 expected by a particular element.
 
-Configuration strings may contain comments (‘// ... EOL’ and ‘/* ... */’),
+Configuration strings may contain comments (‘// ... EOL’ and ‘/&#46; ... &#46;/’),
 which are replaced with single space characters. Inside single- or
 double-quoted strings, commas, spaces, and comment-starting sequences lose
 their regular meaning and are treated as normal characters.
@@ -544,7 +544,7 @@ documentation for details.
 
 If the last argument in a configuration string is empty (containing only
 whitespace and comments), then it is ignored.  Thus, ‘Element(1, )’,
-‘Element(1, /* comment */)’, and ‘Element(1)’ behave exactly alike.
+‘Element(1, /&#46; comment &#46;/)’, and ‘Element(1)’ behave exactly alike.
 
 Configuration strings may also contain parameter references, such as
 ‘$interface’. The parameter values are substituted in. Parameters may be
@@ -559,17 +559,17 @@ Additionally, as a special case, a bare data substitution sequence ‘\&lt;
 quotes, ‘\&lt; ... &gt;’ is not special.)
 
 * C-like substitutions. Specifically, ‘\a’, ‘\b’, ‘\t’, ‘\n’, ‘\v’,
-‘\f’, ‘\r’, ‘\\’, and ‘\[1, 2, or 3 octal digits]’ have their C
-meanings.  ‘\x[any number of hex digits]’ is replaced with the byte
+‘\f’, ‘\r’, ‘\\’, and ‘\&#46;1, 2, or 3 octal digits&#46;’ have their C
+meanings.  ‘\x&#46;any number of hex digits&#46;’ is replaced with the byte
 defined by the last 2 hex digits.    
 
 * Data substitutions. An escape sequence ‘\&lt; ... hex digits and spaces ...
 &gt;’ is replaced with the data represented by the hex digits. For example,
 the sequence ‘\&lt; 48 45 4c 4C 4f &gt;’ is replaced with ‘HELLO’.    
 
-* Backlash-newline sequences (‘\[LF]’, ‘\[CR]’, or ‘\[CR][LF]’) are removed.    
+* Backlash-newline sequences (‘\&#46;LF&#46;’, ‘\&#46;CR&#46;’, or ‘\&#46;CR&#46;&#46;LF&#46;’) are removed.    
 
-* Any other ‘\[CHAR]’ sequence is replaced with ‘[CHAR]’.
+* Any other ‘\&#46;CHAR&#46;’ sequence is replaced with ‘&#46;CHAR&#46;’.
 
 
 Requirements
@@ -630,7 +630,7 @@ Lexical Issues
 --------------
 
 Click identifiers are nonempty sequences of letters, numbers, underscores
-‘_’, at-signs ‘@’, and slashes ‘/’ that do not begin or end with a slash.
+‘&#46;’, at-signs ‘@’, and slashes ‘/’ that do not begin or end with a slash.
 The system uses ‘@’ and ‘/’ for special purposes: ‘@’ in constructed names
 for anonymous elements and prefixes, and ‘/’ in names for components of
 compound elements. Users are discouraged from using these characters in
@@ -645,12 +645,12 @@ have special meaning inside compound element definitions.
 The following characters and multi-character sequences are single Click
 tokens:
 
-> -&gt;&nbsp;&nbsp;=&gt;&nbsp;&nbsp;::&nbsp;&nbsp;;&nbsp;&nbsp;,&nbsp;&nbsp;(&nbsp;&nbsp;)&nbsp;&nbsp;[&nbsp;&nbsp;]&nbsp;&nbsp;{&nbsp;&nbsp;}&nbsp;&nbsp;|&nbsp;&nbsp;||&nbsp;&nbsp;...
+> -&gt;&nbsp;&nbsp;=&gt;&nbsp;&nbsp;::&nbsp;&nbsp;;&nbsp;&nbsp;,&nbsp;&nbsp;(&nbsp;&nbsp;)&nbsp;&nbsp;&#46;&nbsp;&nbsp;&#46;&nbsp;&nbsp;{&nbsp;&nbsp;}&nbsp;&nbsp;|&nbsp;&nbsp;||&nbsp;&nbsp;...
 
 
 Whitespace (using the C definition) and comments separate Click tokens.
 Click uses C++-style comments: from ‘//’ to the end of the line, or from
-‘/*’ to the next ‘*/’. Either form of comment terminates an identifier, so
+‘/&#46;’ to the next ‘&#46;/’. Either form of comment terminates an identifier, so
 this Click fragment
 
 > an/identifier/with/slashes//too/many
@@ -666,20 +666,20 @@ A configuration string starts immediately following a left parenthesis ‘(’,
 and continues up to the next unbalanced right parenthesis ‘)’. However,
 parentheses inside single or double quotes or comments do not affect
 balancing. Here are several examples; in each case, the configuration
-string consists of the text between the ‘#’ marks (including the ‘#’ marks
+string consists of the text between the ‘&#46;’ marks (including the ‘&#46;’ marks
 themselves).
 
-> C1(#simple string#)  
-> C2(#string with (balanced parens)#)  
-> C3(#string with ")quoted" paren#)  
-> C4(#// end-of-line comment)  
-> <tt>&nbsp;&nbsp;&nbsp;</tt>still going!#)  
-> C5(#/* slash-star comment) */ and backslash \#)
+> C1(&#46;simple string&#46;)  
+> C2(&#46;string with (balanced parens)&#46;)  
+> C3(&#46;string with ")quoted" paren&#46;)  
+> C4(&#46;// end-of-line comment)  
+> <tt>&nbsp;&nbsp;&nbsp;</tt>still going!&#46;)  
+> C5(&#46;/&#46; slash-star comment) &#46;/ and backslash \&#46;)
 
 
 A Click program may contain C preprocessor-style line directives. These
-lines start with ‘#’ and have the form ‘# _linenumber_
-"<i>filename</i>"’ or ‘#line _linenumber_ "<i>filename</i>"’; they change
+lines start with ‘&#46;’ and have the form ‘&#46; _linenumber_
+"<i>filename</i>"’ or ‘&#46;line _linenumber_ "<i>filename</i>"’; they change
 the filenames and line numbers used for error messages. The filename
 portion is optional. Line directives are not recognized inside
 configuration strings.
@@ -719,7 +719,7 @@ _element-reference_ ::= _element-name_
 <tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| _class_ _opt-config_  
 <tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| _group_  
 _element-name_ ::= identifier  
-_opt-port_ ::= "[" _ports_ "]" | _empty_  
+_opt-port_ ::= "&#46;" _ports_ "&#46;" | _empty_  
 _ports_ ::= portnumber | _ports_ "," portnumber  
 _opt-config_ ::= "(" configstring ")" | _empty_  
 _class_ ::= identifier | "{" _compounds_ "}"  

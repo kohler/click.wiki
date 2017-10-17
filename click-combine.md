@@ -7,7 +7,7 @@ Synopsis
 --------
 
 **click-combine**
-[<i>options</i>]
+&#46;<i>options</i>&#46;
 <i>name</i>=<i>file</i> ... \  
 <tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt><i>name1</i>.<i>element1</i>=<i>name2</i>.<i>element2</i> ...
 

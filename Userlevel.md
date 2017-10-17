@@ -7,9 +7,9 @@ Synopsis
 --------
 
 **click**
-[<i>options</i>]
-[<i>param</i>=<i>value</i> ...]
-[<i>router-file</i>]
+&#46;<i>options</i>&#46;
+&#46;<i>param</i>=<i>value</i> ...&#46;
+&#46;<i>router-file</i>&#46;
 
 Description
 -----------
@@ -79,8 +79,8 @@ will use the standard input or output instead, as appropriate.
     _port_.
     ControlSockets allow users to connect to the router and call its read and
     write handlers remotely.  The names of added ControlSocket elements will be
-    "click_driver@@ControlSocket", "click_driver@@ControlSocket@1",
-    "click_driver@@ControlSocket@2", and so forth.
+    "click&#46;driver@@ControlSocket", "click&#46;driver@@ControlSocket@1",
+    "click&#46;driver@@ControlSocket@2", and so forth.
 
 * **-u** _file_
 
@@ -119,9 +119,9 @@ will use the standard input or output instead, as appropriate.
     scheduled Timer event whenever a real-time Click process would block. This
     mode is particularly useful for tests.
 
-* **-h** [<i>element</i>.]<i>handler</i>
+* **-h** &#46;<i>element</i>.&#46;<i>handler</i>
 
-* **--handler** [<i>element</i>.]<i>handler</i>
+* **--handler** &#46;<i>element</i>.&#46;<i>handler</i>
 
     After running the driver, call
     _element_’s
@@ -144,8 +144,8 @@ will use the standard input or output instead, as appropriate.
     for more information on generic handlers, and the element documentation for
     more information on element-specific handlers.
     <br><br><i>element</i>
-    may be a pattern that uses the shell’s globbing syntax (*, ?, and
-    [...]).  In this case,
+    may be a pattern that uses the shell’s globbing syntax (&#46;, ?, and
+    &#46;...&#46;).  In this case,
     **click**
     will run each
     _handler_
@@ -157,9 +157,9 @@ will use the standard input or output instead, as appropriate.
     _handler_
     whose element has that class or interface.
 
-* **-x** [<i>element</i>.]<i>handler</i>
+* **-x** &#46;<i>element</i>.&#46;<i>handler</i>
 
-* **--exit-handler** [<i>element</i>.]<i>handler</i>
+* **--exit-handler** &#46;<i>element</i>.&#46;<i>handler</i>
 
     After running the driver, call
     _element_’s
@@ -215,8 +215,8 @@ will use the standard input or output instead, as appropriate.
 Environment
 -----------
 
-The CLICK_BACKTRACE environment variable controls Click’s printing of stack
-backtraces.  Set CLICK_BACKTRACE to 1 and Click will print a stack
+The CLICK&#46;BACKTRACE environment variable controls Click’s printing of stack
+backtraces.  Set CLICK&#46;BACKTRACE to 1 and Click will print a stack
 backtrace immediately before crashing.
 
 Bugs

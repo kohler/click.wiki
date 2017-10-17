@@ -7,9 +7,9 @@ Synopsis
 --------
 
 **click-uncombine**
-[<i>param</i>=<i>value</i> ...]
-[<i>options</i>]
-[<i>router-file</i> [<i>component</i>]]
+&#46;<i>param</i>=<i>value</i> ...&#46;
+&#46;<i>options</i>&#46;
+&#46;<i>router-file</i> &#46;<i>component</i>&#46;&#46;
 
 Description
 -----------

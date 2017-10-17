@@ -297,26 +297,26 @@ Comment Syntax
 --------------
 
 Each piece of documentation is stored in a single block comment
-‘<tt>/*...*/</tt>’. Two kinds of block comment are recognized:
+‘<tt>/&#46;...&#46;/</tt>’. Two kinds of block comment are recognized:
 
 
-<pre>    /*
+<pre>    /&#46;
     =c
     ElementName(...)
     ... and so on ...
-    */
+    &#46;/
 
-    /*
-     * =c
-     * ElementName(...)
-     * ... and so on ...
-     */
+    /&#46;
+     &#46; =c
+     &#46; ElementName(...)
+     &#46; ... and so on ...
+     &#46;/
 </pre>
 
 In the first form, commands and normal text MUST begin in the first column
 of each line. In the second form, commands and normal text MUST begin in
 the fourth column of each line, immediately following the initial star and
-spaces ‘<tt>&nbsp;*&nbsp;</tt>’. Indented lines are treated as verbatim text, as in
+spaces ‘<tt>&nbsp;&#46;&nbsp;</tt>’. Indented lines are treated as verbatim text, as in
 POD.
 
 Commands
@@ -331,7 +331,7 @@ text; they are described in the next section.
 ### Section Commands
 
 
-* <tt>=s</tt> [<i>category</i>]
+* <tt>=s</tt> &#46;<i>category</i>&#46;
 
     Begin the summary section. This should contain a very short,
     one-line summary of the element’s function. For example, for a
@@ -367,7 +367,7 @@ Configuration arguments should be specified as all-upper-case words. The
     arguments. Use brackets to show that an argument is optional:
     
     <pre>   =c
-       UDPIPEncap(SADDR, SPORT, DADDR, DPORT [, CHECKSUM?])
+       UDPIPEncap(SADDR, SPORT, DADDR, DPORT &#46;, CHECKSUM?&#46;)
     </pre>
 
 Do not use anything more complicated than brackets. If an element has
@@ -375,8 +375,8 @@ Do not use anything more complicated than brackets. If an element has
     in the description section, or give multiple lines:
     
     <pre>   =c
-       ControlSocket(tcp, PORTNUMBER [, READONLY?])
-       ControlSocket(unix, PORTNUMBER [, READONLY?])
+       ControlSocket(tcp, PORTNUMBER &#46;, READONLY?&#46;)
+       ControlSocket(unix, PORTNUMBER &#46;, READONLY?&#46;)
     </pre>(‘tcp’ and ‘unix’ are lowercase because they should be typed verbatim.)
 
 * <tt>=io</tt>
@@ -428,7 +428,7 @@ Do not use anything more complicated than brackets. If an element has
        Returns or sets the queue's capacity.
     </pre>
 
-* <tt>=a</tt> [<i>text</i>]
+* <tt>=a</tt> &#46;<i>text</i>&#46;
 
     Begin the "see also" section. Use this section to mention other relevant
     elements and programs, when appropriate. The more references, the better.
@@ -474,7 +474,7 @@ If one of these references occurs in some other section, it will be
 
     Add an item to the latest list opened by <tt>=over</tt>. It is illegal to
     use <tt>=item</tt> outside of any <tt>=over</tt> list. The text of the item
-    is _text_. If you are creating a bulleted list, use ‘<tt>*</tt>’ as the
+    is _text_. If you are creating a bulleted list, use ‘<tt>&#46;</tt>’ as the
     text; if you are creating a numbered list, use ‘<tt>1.</tt>’, ‘<tt>2.</tt>’,
     and so forth.
 
@@ -553,7 +553,7 @@ commands are:
 
     Print the HTML-style entity named _name_. There are six entities:
     <tt>E&lt;lt&gt;</tt> is ‘&lt;’, <tt>E&lt;gt&gt;</tt> is ‘&gt;’, <tt>E&lt;amp&gt;</tt> is ‘&amp;’,
-    <tt>E&lt;solid&gt;</tt> is ‘/’, <tt>E&lt;verbar&gt;</tt> is ‘|’, <tt>E&lt;star&gt;</tt> is ‘*’,
+    <tt>E&lt;solid&gt;</tt> is ‘/’, <tt>E&lt;verbar&gt;</tt> is ‘|’, <tt>E&lt;star&gt;</tt> is ‘&#46;’,
     and <tt>E&lt;eq&gt;</tt> is ‘=’. This is useful for typing one of these characters
     in a context that would seem like a command or formatting command.
 
@@ -582,42 +582,42 @@ Examples
 --------
 
 
-<pre>/* =c
- * Align(MODULUS, OFFSET)
- * =s modification
- * aligns packet data
- * =d
- * Aligns packet data. Each input packet is aligned so that
- * its first byte is OFFSET bytes off from a MODULUS-byte
- * boundary. This may involve a packet copy.
- *
- * MODULUS I&lt;must&gt; be 2, 4, or 8.
- * =n
- * The click-align(1) tool will insert this element
- * automatically wherever it is required.
- * =e
- *   ... -&gt; Align(4, 0) -&gt; ...
- * =a AlignmentInfo, click-align(1) */
+<pre>/&#46; =c
+ &#46; Align(MODULUS, OFFSET)
+ &#46; =s modification
+ &#46; aligns packet data
+ &#46; =d
+ &#46; Aligns packet data. Each input packet is aligned so that
+ &#46; its first byte is OFFSET bytes off from a MODULUS-byte
+ &#46; boundary. This may involve a packet copy.
+ &#46;
+ &#46; MODULUS I&lt;must&gt; be 2, 4, or 8.
+ &#46; =n
+ &#46; The click-align(1) tool will insert this element
+ &#46; automatically wherever it is required.
+ &#46; =e
+ &#46;   ... -&gt; Align(4, 0) -&gt; ...
+ &#46; =a AlignmentInfo, click-align(1) &#46;/
 </pre>
 
 
-<pre>/* =c
- * Counter([TYPE])
- * =s measurement
- * measures packet count and rate
- * =d
- * Passes packets unchanged from its input to its output,
- * maintaining statistics information about packet count and
- * rate if TYPE is "packets", or byte count and byte rate if
- * TYPE is "bytes". The default TYPE is "packets".
- * =h count read-only
- * Returns the number of packets/bytes that have passed through.
- * =h rate read-only
- * Returns the recent arrival rate (measured by exponential
- * weighted moving average) in packets/bytes per second.
- * =h reset write-only
- * Resets the count and rate to zero.
- */
+<pre>/&#46; =c
+ &#46; Counter(&#46;TYPE&#46;)
+ &#46; =s measurement
+ &#46; measures packet count and rate
+ &#46; =d
+ &#46; Passes packets unchanged from its input to its output,
+ &#46; maintaining statistics information about packet count and
+ &#46; rate if TYPE is "packets", or byte count and byte rate if
+ &#46; TYPE is "bytes". The default TYPE is "packets".
+ &#46; =h count read-only
+ &#46; Returns the number of packets/bytes that have passed through.
+ &#46; =h rate read-only
+ &#46; Returns the recent arrival rate (measured by exponential
+ &#46; weighted moving average) in packets/bytes per second.
+ &#46; =h reset write-only
+ &#46; Resets the count and rate to zero.
+ &#46;/
 </pre>
 
 See Also

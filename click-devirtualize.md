@@ -7,9 +7,9 @@ Synopsis
 --------
 
 **click-devirtualize**
-[<i>options</i>]
-[<i>param</i>=<i>value</i> ...]
-[<i>router-file</i>]
+&#46;<i>options</i>&#46;
+&#46;<i>param</i>=<i>value</i> ...&#46;
+&#46;<i>router-file</i>&#46;
 
 Description
 -----------
@@ -116,7 +116,7 @@ will use the standard input or output instead, as appropriate.
 
     Read devirtualization instructions from
     _file_.
-    This file can contain any number of lines. Comments start with ‘#’;
+    This file can contain any number of lines. Comments start with ‘&#46;’;
     non-blank, non-comment lines should have devirtualization directives. There
     is currently one directive: "noclass
     _class1 class2_..."
