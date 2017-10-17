@@ -20,8 +20,7 @@ driver executes a Click modular router specification in a user-level
 program. It reads a router configuration file, sets up the router according
 to that file, and generally continues until interrupted. The router
 configuration is written in the Click language (see
-**click**(5)),
-and can contain dynamically loadable code, which
+[<b>click</b>](Language)), and can contain dynamically loadable code, which
 **click**
 will link against before installing the configuration.
 
@@ -29,17 +28,11 @@ The
 **click**
 program can read and write packets from the network using Berkeley Packet
 Filters—see
-**FromDevice.u**(n)
-and
-**ToDevice.u**(n).
-It can also read and write BPF dump files, such as those created by
-**tcpdump**(1)—see
-**FromDump**(n)
-and
-**ToDump**(n).
-The
-**InfiniteSource**(n)
-element, and others like it, may be useful for testing configurations
+[<b>FromDevice.u</b>](FromDevice.u) and
+[<b>ToDevice.u</b>](ToDevice.u). It can also read and write BPF dump files, such as those created by
+**tcpdump**(1)—see [<b>FromDump</b>](FromDump) and
+[<b>ToDump</b>](ToDump). The
+[<b>InfiniteSource</b>](InfiniteSource) element, and others like it, may be useful for testing configurations
 without affecting the network.
 
 Options
@@ -74,8 +67,7 @@ will use the standard input or output instead, as appropriate.
 * **--port** _port_
 
     Open a
-    **ControlSocket**(n)
-    connection listening on TCP port
+    [<b>ControlSocket</b>](ControlSocket) connection listening on TCP port
     _port_.
     ControlSockets allow users to connect to the router and call its read and
     write handlers remotely.  The names of added ControlSocket elements will be
@@ -87,18 +79,15 @@ will use the standard input or output instead, as appropriate.
 * **--unix-socket** _file_
 
     Open a
-    **ControlSocket**(n)
-    connection listening on a Unix socket, on file
+    [<b>ControlSocket</b>](ControlSocket) connection listening on a Unix socket, on file
     _file_.
 
 * **-R**, **--allow-reconfigure**
 
     Provide a "hotconfig" handler, which allows remote
-    **ControlSocket**(n)
-    users, and elements within the router, to reconfigure the router
+    [<b>ControlSocket</b>](ControlSocket) users, and elements within the router, to reconfigure the router
     dynamically. See
-    **click.o**(8)’s
-    "/click/hotconfig" section for more information on hot-swapping.
+    [<b>click.o</b>](Linuxmodule)’s "/click/hotconfig" section for more information on hot-swapping.
 
 * **-j** _N_
 
@@ -135,13 +124,11 @@ will use the standard input or output instead, as appropriate.
     returns the element’s configuration string and
     **class**
     returns the element’s class name.  Some elements have additional handlers;
-    **Counter**(n),
-    for example, has
+    [<b>Counter</b>](Counter), for example, has
     **count** and **rate**
     handlers that return the number of packets arrived and the recent arrival
     rate in packets per second.  See
-    **click.o**(8)
-    for more information on generic handlers, and the element documentation for
+    [<b>click.o</b>](Linuxmodule) for more information on generic handlers, and the element documentation for
     more information on element-specific handlers.
     <br><br><i>element</i>
     may be a pattern that uses the shell’s globbing syntax (&#42;, ?, and
@@ -224,25 +211,15 @@ Bugs
 
 If you get an unaligned access error, try running your configuration
 through
-**click-align**(1)
-first.
+[<b>click-align</b>](click-align) first.
 
 See Also
 --------
 
-**click-align**(1),
-**click**(5),
-**click.o**(8),
-**ControlSocket**(n),
-**FromDevice.u**(n),
-**ToDevice.u**(n),
-**FromDump**(n),
-**ToDump**(n),
-**tcpdump**(1),
-**InfiniteSource**(n)
+[<b>click-align</b>](click-align), [<b>click</b>](Language), [<b>click.o</b>](Linuxmodule), [<b>ControlSocket</b>](ControlSocket), [<b>FromDevice.u</b>](FromDevice.u), [<b>ToDevice.u</b>](ToDevice.u), [<b>FromDump</b>](FromDump), [<b>ToDump</b>](ToDump), **tcpdump**(1), [<b>InfiniteSource</b>](InfiniteSource)
 
 Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>
+<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>

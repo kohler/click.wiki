@@ -25,8 +25,7 @@ The
 tool pretty-prints Click configurations into HTML files, including syntax
 highlighting and optional indexes; or, optionally, it can output a graph
 definition suitable for passing to
-**dot**(1).
-**Click-pretty**
+**dot**(1). **Click-pretty**
 reads a router configuration and, optionally, an HTML-like template file,
 replaces special tags in the template with HTML code derived from the
 configuration, and writes the result to the standard output.
@@ -51,7 +50,7 @@ tag expands to a pretty-printed version of the router configuration.
 Various features in the configuration are highlighted with HTML
 <b>&lt;span class=xxx&gt;</b>
 tags; the class differs from feature to feature, so you can affect the
-output with CSS. The classes are&#58;
+output with CSS. The classes are:
 
 
 * **c-cmt**
@@ -79,7 +78,7 @@ output with CSS. The classes are&#58;
     Configuration errors.
 
 
-Other features of the output include&#58;
+Other features of the output include:
 
 1. Anchors marking element declarations and element class declarations. For
 example, the tag
@@ -120,7 +119,7 @@ and
 <b>&lt;&#126;inputs&gt;</b>
 expand to information about the relevant element or type. For example, this
 <b>&lt;&#126;elements&gt;</b>
-tag expands to a comma-separated list of the configuration’s elements&#58;
+tag expands to a comma-separated list of the configuration’s elements:
 <br>
 
 > 
@@ -129,12 +128,12 @@ tag expands to a comma-separated list of the configuration’s elements&#58;
 
 
 This one expands to an unordered list of declarations, with element names
-and type names linked to relevant declarations in the configuration&#58;
+and type names linked to relevant declarations in the configuration:
 <br>
 
 > 
 > <pre>&lt;ul&gt;
-> &lt;&#126;elements entry="&lt;li&gt;&lt;&#126;name link&gt; &#58;&#58; &lt;&#126;type link&gt;&lt;/li&gt;"&gt;
+> &lt;&#126;elements entry="&lt;li&gt;&lt;&#126;name link&gt; :: &lt;&#126;type link&gt;&lt;/li&gt;"&gt;
 > &lt;/ul&gt;
 > </pre>
 
@@ -382,7 +381,7 @@ entries.
 
 * <b>&lt;&#126;processing&gt;</b>
 
-    Expands to the current port’s processing value&#58; either "push", "pull", or
+    Expands to the current port’s processing value: either "push", "pull", or
     (rarely) "agnostic".
 
 * <b>&lt;&#126;inputconnections &#91;entry</b>=<i>text</i><b>&#93; &#91;noentry</b>=<i>text</i><b>&#93; &#91;sep</b>=<i>sep</i><b>&#93;&gt;</b>
@@ -424,28 +423,28 @@ entries.
 
 The default
 **--dot**
-template is the following, which produces a string like "NAME &#58;&#58; TYPE" for
-named elements and a string like "TYPE" for anonymous elements&#58;
+template is the following, which produces a string like "NAME :: TYPE" for
+named elements and a string like "TYPE" for anonymous elements:
 
-<pre>    &lt;&#126;if test="&lt;&#126;anonymous&gt;" then="&lt;&#126;type&gt;" else="&lt;&#126;name&gt; &#58;&#58; &lt;&#126;type&gt;"&gt;
+<pre>    &lt;&#126;if test="&lt;&#126;anonymous&gt;" then="&lt;&#126;type&gt;" else="&lt;&#126;name&gt; :: &lt;&#126;type&gt;"&gt;
 </pre>
 
-To produce the name unconditionally, try the following template&#58;
+To produce the name unconditionally, try the following template:
 
-<pre>    &lt;&#126;name&gt; &#58;&#58; &lt;&#126;type&gt;
+<pre>    &lt;&#126;name&gt; :: &lt;&#126;type&gt;
 </pre>which you might specify using a
 **--template-text**
-option, as follows&#58;
+option, as follows:
 
-<pre>    **click-pretty** **--dot** **-T** "&lt;&#126;name&gt; &#58;&#58; &lt;&#126;type&gt;" ...
+<pre>    **click-pretty** **--dot** **-T** "&lt;&#126;name&gt; :: &lt;&#126;type&gt;" ...
 </pre>
 
-To produce just the name&#58;
+To produce just the name:
 
 <pre>    **click-pretty** **--dot** **-T** "&lt;&#126;name&gt;" ...
 </pre>
 
-To produce just the type&#58;
+To produce just the type:
 
 <pre>    **click-pretty** **--dot** **-T** "&lt;&#126;type&gt;" ...
 </pre>
@@ -560,8 +559,7 @@ will use the standard input or output instead, as appropriate.
 
     Rather than generating HTML, generate a graph definition suitable for input
     to the
-    **dot**(1)
-    program (part of the
+    **dot**(1) program (part of the
     **graphviz**
     suite originally from Bell Labs).  Using
     **--dot**,
@@ -607,4 +605,4 @@ Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>
+<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>

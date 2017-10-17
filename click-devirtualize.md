@@ -18,8 +18,7 @@ The
 **click-devirtualize**
 tool speeds up a Click configuration by removing virtual function calls
 from its elements. It reads a router configuration file in the
-**click**(5)
-language and creates specialized C++ source code for each element. The
+[<b>click</b>](Language) language and creates specialized C++ source code for each element. The
 virtual function calls in this specialized C++ code are replaced with
 direct function calls to other elements in the configuration.
 
@@ -30,14 +29,11 @@ in the input configuration are changed to use new, specially generated
 element classes, and the resulting configuration, plus source code and any
 compiled packages, are combined into an archive and written to the standard
 output. You can install such an archive into the
-**click.o**(8)
-Linux kernel module with
-**click-install**(1)&#58;
-<br>  
+[<b>click.o</b>](Linuxmodule) Linux kernel module with
+[<b>click-install</b>](click-install): <br>  
 <pre>  % click-devirtualize -k CONFIGURATION | click-install
 </pre>The
-**click**(1)
-user level driver can read the archives directly.
+[<b>click</b>](Userlevel) user level driver can read the archives directly.
 
 The
 **click-devirtualize**
@@ -79,14 +75,12 @@ will use the standard input or output instead, as appropriate.
 * **-l**, **--linuxmodule**
 
     Generate a dynamically loadable package for the
-    **click.o**(8)
-    Linux kernel module.
+    [<b>click.o</b>](Linuxmodule) Linux kernel module.
 
 * **-u**, **--userlevel**
 
     Generate a dynamically loadable package for the
-    **click**(1)
-    user-level driver.
+    [<b>click</b>](Userlevel) user-level driver.
 
 * **-s**, **--source**
 
@@ -118,7 +112,7 @@ will use the standard input or output instead, as appropriate.
     _file_.
     This file can contain any number of lines. Comments start with ‘&#35;’;
     non-blank, non-comment lines should have devirtualization directives. There
-    is currently one directive&#58; "noclass
+    is currently one directive: "noclass
     _class1 class2_..."
     is equivalent to several ‘--no-devirtualize
     <i>class</i>i’
@@ -136,13 +130,10 @@ will use the standard input or output instead, as appropriate.
 See Also
 --------
 
-**click**(1),
-**click-install**(1),
-**click**(5),
-**click.o**(8)
+[<b>click</b>](Userlevel), [<b>click-install</b>](click-install), [<b>click</b>](Language), [<b>click.o</b>](Linuxmodule)
 
 Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>
+<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>

@@ -22,15 +22,14 @@ file. Then it replaces pattern matches in the configuration until none
 remain and writes the new configuration to the standard output.
 
 Pattern files use the Click language (see
-**click**(5)).
-They contain pairs of ‘elementclass’ definitions, where each pair consists
+[<b>click</b>](Language)). They contain pairs of ‘elementclass’ definitions, where each pair consists
 of one pattern text and one replacement text. The replacement for a pattern
 named
 ‘<i>X</i>’
 must be named
 ‘<i>X</i>&#95;Replacement’.
 This example pattern file replaces all Queues with Queue-Shaper
-combinations&#58;
+combinations:
 
 > 
 > <pre>elementclass QueuePattern {
@@ -78,7 +77,7 @@ to this configuration
 > <pre>... -&gt; Meter(1000) -&gt; Shaper(2000) -&gt; ...
 > </pre>
 
-will create this result&#58;
+will create this result:
 
 > 
 > <pre>... -&gt; Meter(2000) -&gt; SlowShaper(1000) -&gt; ...
@@ -91,7 +90,7 @@ the pattern that generated it; a pattern will not match a configuration
 fragment if every element in that fragment came from that pattern. Thus, a
 pattern like the QueuePattern above won’t cause an infinite loop. You can
 still cause an infinite loop, if you’d like, by having two patterns that
-match the same text&#58;
+match the same text:
 
 > 
 > <pre>elementclass Evil1 {
@@ -177,7 +176,7 @@ A pattern
 _P_
 matches a subset
 _S_
-of the configuration’s elements if the following conditions hold&#58;
+of the configuration’s elements if the following conditions hold:
 
 1. There is a one-to-one mapping
 _map_
@@ -206,7 +205,7 @@ _S_.
 
 4. For every connection
 ‘<i>c1</i> &#91;<i>x</i>&#93; -&gt; &#91;<i>y</i>&#93; _c2_’
-in the configuration, one of four conditions hold&#58;    
+in the configuration, one of four conditions hold:    
 
 
 5. The connection is wholly outside the subset
@@ -261,10 +260,10 @@ there is a connection in the configuration
 See Also
 --------
 
-**click**(5)
+[<b>click</b>](Language)
 
 Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>
+<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>

@@ -69,7 +69,7 @@ EXAMPLES
 
 inf&#95;src :: InfiniteSource(DATA \<ffff>, LIMIT 1000, ACTIVE false)
 -> [EtherEncap](EtherEncap)(0x9000, ath0, ff:ff:ff:ff:ff:ff)
--> wifi&#95;encap :: WifiEncap(0x00, 0:0:0:0:0:0)
+-> wifi&#95;encap :: WifiEncap(0x00, 0\:0\:0\:0\:0:0)
 -> set&#95;rate :: SetTXRate(RATE 2)
 -> ExtraEncap()
 -> to&#95;dev :: ToDevice (ath0);

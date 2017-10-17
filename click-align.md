@@ -18,26 +18,20 @@ The
 **click-align**
 tool makes Click router configurations usable on machines that don’t
 support unaligned accesses. It reads a router configuration file in the
-**click**(5)
-language, adds any required
-**Align**(n)
-elements, and writes the new configuration to the standard output.
+[<b>click</b>](Language) language, adds any required
+[<b>Align</b>](Align) elements, and writes the new configuration to the standard output.
 
 Several Click elements, such as
-**CheckIPHeader**(n)
-and
-**ToLinux**(n),
-have alignment requirements. The CheckIPHeader element, for example,
+[<b>CheckIPHeader</b>](CheckIPHeader) and
+**ToLinux**(n), have alignment requirements. The CheckIPHeader element, for example,
 expects that the packet begins with an IP header, and that this IP header
-is four-byte-aligned. Normally, Click does not guarantee this&#58; elements
+is four-byte-aligned. Normally, Click does not guarantee this: elements
 cannot know how input packets will be aligned. The
 **click-align**
 tool first analyzes the router configuration, then inserts
-**Align**(n)
-elements as required to ensure that packets will be properly aligned. It
+[<b>Align</b>](Align) elements as required to ensure that packets will be properly aligned. It
 also adds an
-**AlignmentInfo**(n)
-element so elements can figure out what packet alignment they can expect.
+[<b>AlignmentInfo</b>](AlignmentInfo) element so elements can figure out what packet alignment they can expect.
 
 The list of alignment requirements is currently built in to the
 **click-align**
@@ -86,12 +80,10 @@ will use the standard input or output instead, as appropriate.
 See Also
 --------
 
-**click**(5),
-**Align**(n),
-**AlignmentInfo**(n)
+[<b>click</b>](Language), [<b>Align</b>](Align), [<b>AlignmentInfo</b>](AlignmentInfo)
 
 Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>
+<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>

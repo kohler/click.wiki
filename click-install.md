@@ -17,10 +17,8 @@ Description
 **Click-install**
 is a convenience program that installs a Click router configuration
 into the current Linux kernel. It reads a router configuration file in the
-**click**(5)
-language, installs the
-**click.o**(8)
-kernel module if necessary, compiles and/or installs any dynamically
+[<b>click</b>](Language) language, installs the
+[<b>click.o</b>](Linuxmodule) kernel module if necessary, compiles and/or installs any dynamically
 loadable packages required by the router configuration, installs the router
 configuration itself by writing it to /click/config, and uninstalls
 any unused packages. It reports any errors to standard error, including
@@ -61,13 +59,11 @@ will use the standard input or output instead, as appropriate.
     fails, the old configuration will continue to route packets without
     interruption. Furthermore, state from the old configuration—such as
     packets contained in
-    **Queue**(n)
-    elements—will be swapped into the new configuration under certain
+    [<b>Queue</b>](Queue) elements—will be swapped into the new configuration under certain
     conditions. See under
     <b>/click/hotconfig</b>
     in
-    **click.o**(8)
-    for details.
+    [<b>click.o</b>](Linuxmodule) for details.
 
 * **-u**, **--uninstall**
 
@@ -116,7 +112,7 @@ will use the standard input or output instead, as appropriate.
     Click kernel module; see
     **--uninstall**.
 
-* **-U**, <b>--user=</b><i>USER</i>&#91;&#58;<i>GROUP</i>&#93;
+* **-U**, <b>--user=</b><i>USER</i>&#91;:<i>GROUP</i>&#93;
 
     Set the user ID and group ID of the /click directory hierarchy to
     _USER_
@@ -167,7 +163,7 @@ Exit Status
 -----------
 
 **Click-install**
-exits with one of the following return values&#58;
+exits with one of the following return values:
 
 * **0**
 
@@ -190,12 +186,10 @@ exits with one of the following return values&#58;
 See Also
 --------
 
-**click-uninstall**(1),
-**click**(5),
-**click.o**(8)
+[<b>click-uninstall</b>](click-uninstall), [<b>click</b>](Language), [<b>click.o</b>](Linuxmodule)
 
 Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>
+<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>

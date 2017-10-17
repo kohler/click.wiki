@@ -17,43 +17,30 @@ Description
 The
 **click-undead**
 tool speeds up some Click configurations by removing dead code. This
-includes&#58;
+includes:
 
 1. Any
-**Null**(n),
-**StaticSwitch**(n),
-and
-**StaticPullSwitch**(n)
-elements.    
+[<b>Null</b>](Null), [<b>StaticSwitch</b>](StaticSwitch), and
+[<b>StaticPullSwitch</b>](StaticPullSwitch) elements.    
 
 2. Any elements not reachable from both a
 _source element_
 and a
 _sink element_.
 Click packet source elements include
-**FromDevice**(n)
-and
-**InfiniteSource**(n);
-packet sink elements include
-**ToDump**(n),
-**ToDevice**(n),
-and
-**Discard**(n)
-(when it is used as a pull element).    
+**FromDevice**(n) and
+[<b>InfiniteSource</b>](InfiniteSource); packet sink elements include
+[<b>ToDump</b>](ToDump), **ToDevice**(n), and
+[<b>Discard</b>](Discard) (when it is used as a pull element).    
 
 3. Dead ports on scheduler elements
-(<b>RoundRobinSched</b>(n),
-**PrioSched**(n),
-**StrideSched**(n),
-and so on) are removed. These are ports that no packet could ever enter.    
+([<b>RoundRobinSched</b>](RoundRobinSched), [<b>PrioSched</b>](PrioSched), [<b>StrideSched</b>](StrideSched), and so on) are removed. These are ports that no packet could ever enter.    
 
 4. Scheduler elements that have only one attached input are redundant, so they
 are removed.    
 
 5. Dead ports on tee elements
-(<b>Tee</b>(n),
-**PullTee**(n))
-are removed. These are ports with no packet sink downstream.    
+([<b>Tee</b>](Tee), [<b>PullTee</b>](PullTee)) are removed. These are ports with no packet sink downstream.    
 
 6. Tee elements that have only one attached output are redundant, so they are
 removed.
@@ -67,15 +54,15 @@ For example,
 **click-undead**
 will transform this configuration,
 <br>  
-<pre>   Idle -&gt; Counter -&gt; td1 &#58;&#58; ToDump(a);
-   InfiniteSource -&gt; ss &#58;&#58; StaticSwitch(1);
+<pre>   Idle -&gt; Counter -&gt; td1 :: ToDump(a);
+   InfiniteSource -&gt; ss :: StaticSwitch(1);
      ss&#91;0&#93; -&gt; ToDump(c);
-     ss&#91;1&#93; -&gt; Queue -&gt; rr &#58;&#58; RoundRobinSched;
+     ss&#91;1&#93; -&gt; Queue -&gt; rr :: RoundRobinSched;
      Idle -&gt; &#91;1&#93;rr;
-     rr -&gt; td2 &#58;&#58; ToDump(b);
-</pre>into this configuration&#58;
+     rr -&gt; td2 :: ToDump(b);
+</pre>into this configuration:
 <br>  
-<pre>   InfiniteSource -&gt; Queue -&gt; td2 &#58;&#58; ToDump(b);
+<pre>   InfiniteSource -&gt; Queue -&gt; td2 :: ToDump(b);
 </pre>Note that the resulting configuration is not guaranteed to have the same
 semantics as the input configuration. Here, for example, the result
 configuration does not truncate the files ‘a’ and ‘c’.
@@ -116,14 +103,12 @@ will use the standard input or output instead, as appropriate.
 * **-k**, **--kernel**
 
     Check the configuration only for the
-    **click.o**(8)
-    Linux kernel module driver.
+    [<b>click.o</b>](Linuxmodule) Linux kernel module driver.
 
 * **-u**, **--user**
 
     Check the configuration only for the
-    **click**(1)
-    user-level driver.
+    [<b>click</b>](Userlevel) user-level driver.
 
 * **-c**, **--config**
 
@@ -146,18 +131,10 @@ will use the standard input or output instead, as appropriate.
 See Also
 --------
 
-**click**(1),
-**click-install**(1),
-**click**(5),
-**click.o**(8),
-**Discard**(n),
-**FromDevice**(n),
-**InfiniteSource**(n),
-**ToDump**(n),
-**ToDevice**(n)
+[<b>click</b>](Userlevel), [<b>click-install</b>](click-install), [<b>click</b>](Language), [<b>click.o</b>](Linuxmodule), [<b>Discard</b>](Discard), **FromDevice**(n), [<b>InfiniteSource</b>](InfiniteSource), [<b>ToDump</b>](ToDump), **ToDevice**(n)
 
 Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>
+<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>

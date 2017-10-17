@@ -41,7 +41,7 @@ EXAMPLES
 --------
 
 Wraps packets in an IP6 header specifying IP protocol 4
-(IP6-in-IP4), with source 2000:10:1::2 and destination 2000:20:1::2,
+(IP6-in-IP4), with source 2000:10\:1::2 and destination 2000:20\:1::2,
 HLIM is set to 20 hops:
 
       IP6Encap(4, 2000:10:1::2, 2000:20:1::2, HLIM 20)

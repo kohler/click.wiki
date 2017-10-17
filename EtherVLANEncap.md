@@ -49,7 +49,7 @@ EXAMPLES
 --------
 
 Encapsulate packets in an 802.1Q Ethernet VLAN header with type ETHERTYPE&#95;IP
-(0x0800), source address 1:1:1:1:1:1, destination address 2:2:2:2:2:2, and
+(0x0800), source address 1\:1\:1\:1\:1:1, destination address 2\:2\:2\:2\:2:2, and
 VLAN ID 1:
 
       EtherVLANEncap(0x0800, 1:1:1:1:1:1, 2:2:2:2:2:2, 1)

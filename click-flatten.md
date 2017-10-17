@@ -86,12 +86,10 @@ will use the standard input or output instead, as appropriate.
 See Also
 --------
 
-**click**(5),
-**click-check**(1),
-**click-xform**(1)
+[<b>click</b>](Language), **click-check**(1), [<b>click-xform</b>](click-xform)
 
 Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>
+<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>

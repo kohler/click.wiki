@@ -17,10 +17,9 @@ Description
 The
 **click-uncombine**
 tool reads a combined router configuration created by
-**click-combine**(1)
-and outputs one of its components. The chosen component is specified by its
+[<b>click-combine</b>](click-combine) and outputs one of its components. The chosen component is specified by its
 name, as originally specified to
-**click-combine**(1).
+[<b>click-combine</b>](click-combine).
 
 Options
 -------
@@ -66,11 +65,10 @@ second, the component name.
 See Also
 --------
 
-**click-combine**(1),
-**click**(5)
+[<b>click-combine</b>](click-combine), [<b>click</b>](Language)
 
 Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>
+<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>

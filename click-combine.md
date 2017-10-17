@@ -29,7 +29,7 @@ RouterLink "element class" has no definition. If you want to execute a
 combined configuration, edit the configuration to replace the RouterLinks
 with real elements representing the relevant link properties. For example,
 this definition gives point-to-point links 10&nbsp;microsecond latency and
-1&nbsp;MBps bandwidth&#58;
+1&nbsp;MBps bandwidth:
 
 
 <pre>   elementclass RouterLink { $srcclass, $srcargs, $dstclass, $dstargs |
@@ -41,13 +41,11 @@ You can
 edit the combined configuration with tools, which are effectively able to
 consider the whole network. For example, they can check cross-router
 properties or perform cross-router optimizations. Use the
-**click-uncombine**(1)
-tool to extract a component router configuration from the combination.
+[<b>click-uncombine</b>](click-uncombine) tool to extract a component router configuration from the combination.
 
 Component routers are identified by name. This name must be a legal Click
 identifier (see
-**click**(5))
-that does not contain a slash. To add a router component named
+[<b>click</b>](Language)) that does not contain a slash. To add a router component named
 _N_
 whose configuration is in the file
 _f_,
@@ -71,18 +69,15 @@ supply the option
 If
 _e1_
 is a
-**ToDevice**(n)
-element, then you can use its device name argument instead of its name.
+**ToDevice**(n) element, then you can use its device name argument instead of its name.
 Similarly, if
 _e2_
 is a
-**PollDevice**(n)
-or
-**FromDevice**(n)
-element, you can use its device name argument instead of its name.
+**PollDevice**(n) or
+**FromDevice**(n) element, you can use its device name argument instead of its name.
 
 Link options are one-way, so if there is a duplex connection, you will need
-to give two arguments&#58; ‘A.eth0=B.eth1 B.eth1=A.eth0’, for example. You can
+to give two arguments: ‘A.eth0=B.eth1 B.eth1=A.eth0’, for example. You can
 also support more than two routers sharing a link; for example,
 ‘A.eth0=B.eth1 A.eth0=C.eth2’.
 
@@ -149,15 +144,10 @@ will use the standard input or output instead, as appropriate.
 See Also
 --------
 
-**click-uncombine**(1),
-**click-xform**(1),
-**click**(5),
-**PollDevice**(n),
-**FromDevice**(n),
-**ToDevice**(n)
+[<b>click-uncombine</b>](click-uncombine), [<b>click-xform</b>](click-xform), [<b>click</b>](Language), **PollDevice**(n), **FromDevice**(n), **ToDevice**(n)
 
 Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>
+<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>

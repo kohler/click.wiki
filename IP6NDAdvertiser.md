@@ -31,8 +31,8 @@ replies for a host's own address.
 EXAMPLES
 --------
 
-Produce Neighborhood Advertisement for the local machine (3ffe:1ce1:2::5)
-as well as proxy ARP for all machines on net 3ffe:1ce1:2::/64)
+Produce Neighborhood Advertisement for the local machine (3ffe:1ce1\:2::5)
+as well as proxy ARP for all machines on net 3ffe:1ce1\:2::/64)
 directing their packets to the local machine:
 
      c :: Classifier(12/86dd 54/87, ...);

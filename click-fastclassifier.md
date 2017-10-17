@@ -17,23 +17,19 @@ Description
 The
 **click-fastclassifier**
 tool speeds up a Click configuration by creating fast versions of all its
-**Classifier**(n),
-**IPClassifier**(n),
-and
-**IPFilter**(n)
-elements. It reads a router configuration file in the
-**click**(5)
-language and creates specialized C++ source code for each Classifier-like
+[<b>Classifier</b>](Classifier), [<b>IPClassifier</b>](IPClassifier), and
+[<b>IPFilter</b>](IPFilter) elements. It reads a router configuration file in the
+[<b>click</b>](Language) language and creates specialized C++ source code for each Classifier-like
 element. A Classifier is expanded into a series of if statements; for
 example, the expansion of ‘Classifier(0/80, -)’ contains something like
-this function&#58;
+this function:
 
 
 <pre>inline void
-FastClassifier&#95;a&#95;ac&#58;&#58;length&#95;unchecked&#95;push(Packet &#42;p)
+FastClassifier&#95;a&#95;ac::length&#95;unchecked&#95;push(Packet &#42;p)
 {
   const unsigned &#42;data = (const unsigned &#42;)(p-&gt;data() - 0);
- step&#95;0&#58;
+ step&#95;0:
   if ((data&#91;0&#93; &amp; 255U) == 128U) {
     output(0).push(p);
     return;
@@ -50,14 +46,11 @@ Classifier elements in the input configuration are changed to use new
 FastClassifier elements, and the resulting configuration, plus source code
 and any compiled packages, are combined into an archive and written to the
 standard output. You can install such an archive into the
-**click.o**(8)
-Linux kernel module with
-**click-install**(1)&#58;
-<br>  
+[<b>click.o</b>](Linuxmodule) Linux kernel module with
+[<b>click-install</b>](click-install): <br>  
 <pre>  % click-fastclassifier -k CONFIGURATION | click-install
 </pre>The
-**click**(1)
-user level driver can read the archives directly.
+[<b>click</b>](Userlevel) user level driver can read the archives directly.
 
 The
 **click-fastclassifier**
@@ -99,14 +92,12 @@ will use the standard input or output instead, as appropriate.
 * **-k**, **--kernel**
 
     Generate a dynamically loadable package for the
-    **click.o**(8)
-    Linux kernel module.
+    [<b>click.o</b>](Linuxmodule) Linux kernel module.
 
 * **-u**, **--user**
 
     Generate a dynamically loadable package for the
-    **click**(1)
-    user-level driver.
+    [<b>click</b>](Userlevel) user-level driver.
 
 * **-s**, **--source**
 
@@ -137,17 +128,10 @@ will use the standard input or output instead, as appropriate.
 See Also
 --------
 
-**click**(1),
-**click-devirtualize**(1),
-**click-install**(1),
-**click**(5),
-**click.o**(8),
-**Classifier**(n),
-**IPClassifier**(n),
-**IPFilter**(n)
+[<b>click</b>](Userlevel), [<b>click-devirtualize</b>](click-devirtualize), [<b>click-install</b>](click-install), [<b>click</b>](Language), [<b>click.o</b>](Linuxmodule), [<b>Classifier</b>](Classifier), [<b>IPClassifier</b>](IPClassifier), [<b>IPFilter</b>](IPFilter)
 
 Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>
+<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>

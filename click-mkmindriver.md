@@ -37,10 +37,8 @@ option.
 
 Sometimes one element depends weakly on another, especially for parsing.
 For instance, the
-**IPEncap**(n)
-element can take advantage of protocol names supplied by the
-**IPNameInfo**(n)
-class; if IPNameInfo is not available, IPEncap will still work, it just
+[<b>IPEncap</b>](IPEncap) element can take advantage of protocol names supplied by the
+[<b>IPNameInfo</b>](IPNameInfo) class; if IPNameInfo is not available, IPEncap will still work, it just
 won’t be able to parse protocol names.
 **Click-mkmindriver**
 does not include weakly dependent elements automatically, so you must
@@ -83,8 +81,7 @@ will use the standard input or output instead, as appropriate.
     Include every primitive element class, even those in compound elements that
     are not themselves used, in the following router configurations. This is
     useful to add support for
-    **click-xform**(1),
-    for example.
+    [<b>click-xform</b>](click-xform), for example.
 
 * **-l**, **--linuxmodule**
 
@@ -124,10 +121,8 @@ will use the standard input or output instead, as appropriate.
 
     Do not add optional, but useful, element classes by default.  Currently,
     these classes are
-    **Align**(n)
-    and
-    **IPNameInfo**(n).
-    If a configuration or option explicitly requires one of these classes, it
+    [<b>Align</b>](Align) and
+    [<b>IPNameInfo</b>](IPNameInfo).  If a configuration or option explicitly requires one of these classes, it
     will of course be included.
 
 * **-V**, **--verbose**
@@ -146,11 +141,10 @@ will use the standard input or output instead, as appropriate.
 See Also
 --------
 
-**click**(1),
-**click.o**(8)
+[<b>click</b>](Userlevel), [<b>click.o</b>](Linuxmodule)
 
 Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http&#58;//www.read.seas.harvard.edu">http&#58;//www.read.seas.harvard.edu</a>
+<a href="http://www.read.seas.harvard.edu">http://www.read.seas.harvard.edu</a>

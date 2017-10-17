@@ -30,8 +30,8 @@ EXAMPLES
 --------
 
 Encapsulate packets without an Ethernet header with type
-ETHERTYPE&#95;IP (0x0800), source address 1:1:1:1:1:1, and
-destination address 2:2:2:2:2:2:
+ETHERTYPE&#95;IP (0x0800), source address 1\:1\:1\:1\:1:1, and
+destination address 2\:2\:2\:2\:2\:2:
 
       EnsureEther(0x0800, 1:1:1:1:1:1, 2:2:2:2:2:2)
 
