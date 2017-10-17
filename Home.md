@@ -7,3 +7,7 @@ Element documentation is generated automatically (by `click-elem2man --dokuwiki`
 * [FAQs about Click](FAQs-about-click)
 
 Frequently asked questions about Click
+
+* [Click Configuration Language](Click-Configuration-Language)
+
+The Click language is used to describe Click router configurations.
