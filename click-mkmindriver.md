@@ -8,7 +8,7 @@ Synopsis
 
 **click-mkmindriver**
 -p _packagename_
-&#91;<i>options</i>&#93; \
+&#91;<i>options</i>&#93; &#92;
 &#91;<i>param</i>=<i>value</i> ...&#93;  
 <tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt>&#91;<i>router-files...</i>&#93;
 

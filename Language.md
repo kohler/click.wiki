@@ -554,22 +554,22 @@ statements, or on the command line.
 ### Backslash Substitutions
 
 The following backslash substitutions are performed inside double quotes.
-Additionally, as a special case, a bare data substitution sequence ‘\&lt;
+Additionally, as a special case, a bare data substitution sequence ‘&#92;&lt;
 ... &gt;’ acts as if it were enclosed in double quotes.  (Inside single
-quotes, ‘\&lt; ... &gt;’ is not special.)
+quotes, ‘&#92;&lt; ... &gt;’ is not special.)
 
-* C-like substitutions. Specifically, ‘\a’, ‘\b’, ‘\t’, ‘\n’, ‘\v’,
-‘\f’, ‘\r’, ‘\\’, and ‘\&#91;1, 2, or 3 octal digits&#93;’ have their C
-meanings.  ‘\x&#91;any number of hex digits&#93;’ is replaced with the byte
+* C-like substitutions. Specifically, ‘&#92;a’, ‘&#92;b’, ‘&#92;t’, ‘&#92;n’, ‘&#92;v’,
+‘&#92;f’, ‘&#92;r’, ‘&#92;&#92;’, and ‘&#92;&#91;1, 2, or 3 octal digits&#93;’ have their C
+meanings.  ‘&#92;x&#91;any number of hex digits&#93;’ is replaced with the byte
 defined by the last 2 hex digits.    
 
-* Data substitutions. An escape sequence ‘\&lt; ... hex digits and spaces ...
+* Data substitutions. An escape sequence ‘&#92;&lt; ... hex digits and spaces ...
 &gt;’ is replaced with the data represented by the hex digits. For example,
-the sequence ‘\&lt; 48 45 4c 4C 4f &gt;’ is replaced with ‘HELLO’.    
+the sequence ‘&#92;&lt; 48 45 4c 4C 4f &gt;’ is replaced with ‘HELLO’.    
 
-* Backlash-newline sequences (‘\&#91;LF&#93;’, ‘\&#91;CR&#93;’, or ‘\&#91;CR&#93;&#91;LF&#93;’) are removed.    
+* Backlash-newline sequences (‘&#92;&#91;LF&#93;’, ‘&#92;&#91;CR&#93;’, or ‘&#92;&#91;CR&#93;&#91;LF&#93;’) are removed.    
 
-* Any other ‘\&#91;CHAR&#93;’ sequence is replaced with ‘&#91;CHAR&#93;’.
+* Any other ‘&#92;&#91;CHAR&#93;’ sequence is replaced with ‘&#91;CHAR&#93;’.
 
 
 Requirements
@@ -674,7 +674,7 @@ themselves).
 > C3(&#35;string with ")quoted" paren&#35;)  
 > C4(&#35;// end-of-line comment)  
 > <tt>&nbsp;&nbsp;&nbsp;</tt>still going!&#35;)  
-> C5(&#35;/&#42; slash-star comment) &#42;/ and backslash \&#35;)
+> C5(&#35;/&#42; slash-star comment) &#42;/ and backslash &#92;&#35;)
 
 
 A Click program may contain C preprocessor-style line directives. These

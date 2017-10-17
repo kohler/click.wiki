@@ -13,7 +13,7 @@ Synopsis
 **click-pretty**
 **--dot**
 &#91;...&#93;
-&#91;<i>routerfile</i>\&#93;
+&#91;<i>routerfile</i>&#92;&#93;
 | **dot** -Tpng
 &gt; _output_.png
 
