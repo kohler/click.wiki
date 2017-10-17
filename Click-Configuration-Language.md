@@ -389,7 +389,7 @@ The most common object types are:
 
 *   <div class="li">**IPv6 addresses** in any of the conventional forms (for example, '::', '1080::8:800:200C:417A', or '::18.26.4.15').</div>
 
-*   <div class="li">**Ethernet addresses** in the standard 'x-x-x-x-x-x' form (for example, '0-a0-c9-9c-fd-9c'), or the more conventional 'x:x:x:x:x:x' form.</div>
+*   <div class="li">**Ethernet addresses** in the standard 'x-x-x-x-x-x' form (for example, '0-a0-c9-9c-fd-9c'), or the more conventional '0:a0:c9:9c:fd:9c' form.</div>
 
 *   <div class="li">**Element names.**</div>
 
