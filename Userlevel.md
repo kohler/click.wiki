@@ -3,7 +3,7 @@ click
 
 Click user-level driver
 
-Synopsis
+SYNOPSIS
 --------
 
 **click**
@@ -11,7 +11,7 @@ Synopsis
 &#91;<i>param</i>=<i>value</i> ...&#93;
 &#91;<i>router-file</i>&#93;
 
-Description
+DESCRIPTION
 -----------
 
 The
@@ -42,7 +42,7 @@ The
 element, and others like it, may be useful for testing configurations
 without affecting the network.
 
-Options
+OPTIONS
 -------
 
 Arguments such as "NAME=value" set configuration parameters, overriding any
@@ -212,14 +212,14 @@ will use the standard input or output instead, as appropriate.
     Print the version number and some quickie warranty information and exit.
 
 
-Environment
+ENVIRONMENT
 -----------
 
 The CLICK&#95;BACKTRACE environment variable controls Click’s printing of stack
 backtraces.  Set CLICK&#95;BACKTRACE to 1 and Click will print a stack
 backtrace immediately before crashing.
 
-Bugs
+BUGS
 ----
 
 If you get an unaligned access error, try running your configuration
@@ -227,7 +227,7 @@ through
 **click-align**(1)
 first.
 
-See Also
+SEE ALSO
 --------
 
 **click-align**(1),
@@ -241,7 +241,7 @@ See Also
 **tcpdump**(1),
 **InfiniteSource**(n)
 
-Author
+AUTHOR
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  

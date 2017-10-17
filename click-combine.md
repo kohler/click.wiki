@@ -3,7 +3,7 @@ click-combine
 
 combines two or more Click configurations into one
 
-Synopsis
+SYNOPSIS
 --------
 
 **click-combine**
@@ -11,7 +11,7 @@ Synopsis
 <i>name</i>=<i>file</i> ... &#92;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i>name1</i>.<i>element1</i>=<i>name2</i>.<i>element2</i> ...
 
-Description
+DESCRIPTION
 -----------
 
 The
@@ -86,7 +86,7 @@ to give two arguments&#58; ‘A.eth0=B.eth1 B.eth1=A.eth0’, for example. You c
 also support more than two routers sharing a link; for example,
 ‘A.eth0=B.eth1 A.eth0=C.eth2’.
 
-Options
+OPTIONS
 -------
 
 If any filename argument is a single dash "-",
@@ -146,7 +146,7 @@ will use the standard input or output instead, as appropriate.
     Print the version number and some quickie warranty information and exit.
 
 
-See Also
+SEE ALSO
 --------
 
 **click-uncombine**(1),
@@ -156,7 +156,7 @@ See Also
 **FromDevice**(n),
 **ToDevice**(n)
 
-Author
+AUTHOR
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  

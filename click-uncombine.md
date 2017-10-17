@@ -3,7 +3,7 @@ click-uncombine
 
 separates a component from a combined Click configuration
 
-Synopsis
+SYNOPSIS
 --------
 
 **click-uncombine**
@@ -11,7 +11,7 @@ Synopsis
 &#91;<i>options</i>&#93;
 &#91;<i>router-file</i> &#91;<i>component</i>&#93;&#93;
 
-Description
+DESCRIPTION
 -----------
 
 The
@@ -22,7 +22,7 @@ and outputs one of its components. The chosen component is specified by its
 name, as originally specified to
 **click-combine**(1).
 
-Options
+OPTIONS
 -------
 
 If any filename argument is a single dash "-",
@@ -63,13 +63,13 @@ second, the component name.
     Print the version number and some quickie warranty information and exit.
 
 
-See Also
+SEE ALSO
 --------
 
 **click-combine**(1),
 **click**(5)
 
-Author
+AUTHOR
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  

@@ -3,7 +3,7 @@ click
 
 Click configuration language
 
-Description
+DESCRIPTION
 -----------
 
 The Click language describes Click router configurations.
@@ -59,7 +59,7 @@ Any configuration can be completely defined with these statements.
 The rest of the Click language offers extensive shorthand and
 abstraction features that simplify router programming.
 
-Shorthand
+SHORTHAND
 ---------
 
 ### Declaration shorthand
@@ -263,7 +263,7 @@ group are visible after the group closes.  This differs from compound
 elements, described next, which have a related syntax but
 introduce a new scope.
 
-Compound Elements
+COMPOUND ELEMENTS
 -----------------
 
 A
@@ -479,7 +479,7 @@ required&#58;
 > elementclass Test { $a, $b | /&#42; nothing &#42;/ || ... }
 
 
-Configuration Strings
+CONFIGURATION STRINGS
 ---------------------
 
 Click configuration strings are comma-separated lists of arguments, where
@@ -572,7 +572,7 @@ the sequence ‘&#92;&lt; 48 45 4c 4C 4f &gt;’ is replaced with ‘HELLO’.
 * Any other ‘&#92;&#91;CHAR&#93;’ sequence is replaced with ‘&#91;CHAR&#93;’.
 
 
-Requirements
+REQUIREMENTS
 ------------
 
 The ‘require’ statement is used to link a configuration with optional
@@ -600,7 +600,7 @@ file. ‘require(library)’ can only be used at file scope, and a given
 library file is included at most once, no matter how many times it is
 mentioned in ‘require’ statements.
 
-Parameter Definitions
+PARAMETER DEFINITIONS
 ---------------------
 
 Parameters are defined using the ‘define’ statement. Its argument is a
@@ -626,7 +626,7 @@ and
 allow parameters to specified on the command line; these override any
 global parameters with the same names.
 
-Lexical Issues
+LEXICAL ISSUES
 --------------
 
 Click identifiers are nonempty sequences of letters, numbers, underscores
@@ -684,7 +684,7 @@ the filenames and line numbers used for error messages. The filename
 portion is optional. Line directives are not recognized inside
 configuration strings.
 
-Archives
+ARCHIVES
 --------
 
 Many Click programs also accept
@@ -701,7 +701,7 @@ installing the configuration itself. The
 kernel module will not accept archives; use
 **click-install**(1).
 
-Bnf Grammar
+BNF GRAMMAR
 -----------
 
 _stmts_ &#58;&#58;= _stmts_ _stmt_ | _empty_  
@@ -735,14 +735,14 @@ _requirestmt_ &#58;&#58;= "require" "(" configstring ")"
 _definestmt_ &#58;&#58;= "define" "(" configstring ")"  
 _empty_ &#58;&#58;=
 
-See Also
+SEE ALSO
 --------
 
 **click**(1),
 **click-install**(1),
 **click.o**(8)
 
-Author
+AUTHOR
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  

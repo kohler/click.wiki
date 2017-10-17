@@ -3,7 +3,7 @@ click-devirtualize
 
 removes virtual function calls from a Click configuration
 
-Synopsis
+SYNOPSIS
 --------
 
 **click-devirtualize**
@@ -11,7 +11,7 @@ Synopsis
 &#91;<i>param</i>=<i>value</i> ...&#93;
 &#91;<i>router-file</i>&#93;
 
-Description
+DESCRIPTION
 -----------
 
 The
@@ -45,7 +45,7 @@ transformation can be reversed with the
 **--reverse**
 option.
 
-Options
+OPTIONS
 -------
 
 If any filename argument is a single dash "-",
@@ -133,7 +133,7 @@ will use the standard input or output instead, as appropriate.
     Print the version number and some quickie warranty information and exit.
 
 
-See Also
+SEE ALSO
 --------
 
 **click**(1),
@@ -141,7 +141,7 @@ See Also
 **click**(5),
 **click.o**(8)
 
-Author
+AUTHOR
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  

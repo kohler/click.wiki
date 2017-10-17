@@ -3,13 +3,13 @@ click-uninstall
 
 uninstalls the Click kernel module
 
-Synopsis
+SYNOPSIS
 --------
 
 **click-uninstall**
 <i>&#91;options&#93;</i>
 
-Description
+DESCRIPTION
 -----------
 
 **Click-uninstall**
@@ -19,7 +19,7 @@ loadable Click packages, and the
 **click.o**(8)
 kernel module itself.
 
-Options
+OPTIONS
 -------
 
 
@@ -32,14 +32,14 @@ Options
     Print the version number and some quickie warranty information and exit.
 
 
-See Also
+SEE ALSO
 --------
 
 **click-install**(1),
 **click**(5),
 **click.o**(8)
 
-Author
+AUTHOR
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  

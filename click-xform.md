@@ -3,7 +3,7 @@ click-xform
 
 pattern-based Click configuration optimizer
 
-Synopsis
+SYNOPSIS
 --------
 
 **click-xform**
@@ -11,7 +11,7 @@ Synopsis
 &#91;<i>param</i>=<i>value</i> ...&#93;
 &#91;<i>router-file</i> &#91;<i>pattern-files</i>...&#93;&#93;
 
-Description
+DESCRIPTION
 -----------
 
 The
@@ -117,7 +117,7 @@ transformation can be reversed with the
 **--reverse**
 option.
 
-Options
+OPTIONS
 -------
 
 If any filename argument is a single dash "-",
@@ -170,7 +170,7 @@ will use the standard input or output instead, as appropriate.
     Print the version number and some quickie warranty information and exit.
 
 
-Formal Definition Of Matching
+FORMAL DEFINITION OF MATCHING
 -----------------------------
 
 A pattern
@@ -258,12 +258,12 @@ there is a connection in the configuration
 ‘map(<i>q</i>) &#91;<i>z</i>&#93; -&gt; &#91;<i>y</i>&#93; _c2_’.)    
 
 
-See Also
+SEE ALSO
 --------
 
 **click**(5)
 
-Author
+AUTHOR
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  

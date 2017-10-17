@@ -3,7 +3,7 @@ elementdoc
 
 how to write Click element documentation
 
-Description
+DESCRIPTION
 -----------
 
 Documentation for a Click element is automatically generated from formatted
@@ -16,7 +16,7 @@ for more information. However, not all POD constructs are usable in element
 documentation at the moment; and Click element documentation is
 line-oriented, not paragraph-oriented.
 
-Command Quick Reference
+COMMAND QUICK REFERENCE
 -----------------------
 
 These are the sectioning commands and the sections they correspond to,
@@ -293,7 +293,7 @@ categorize elements.
 >     Regression Tests
 
 
-Comment Syntax
+COMMENT SYNTAX
 --------------
 
 Each piece of documentation is stored in a single block comment
@@ -319,7 +319,7 @@ the fourth column of each line, immediately following the initial star and
 spaces ‘<tt>&nbsp;&#42;&nbsp;</tt>’. Indented lines are treated as verbatim text, as in
 POD.
 
-Commands
+COMMANDS
 --------
 
 Commands are lines that begin with ‘<tt>=</tt>’ and a lower-case letter.
@@ -509,7 +509,7 @@ If one of these references occurs in some other section, it will be
     _new-element_. It does not result in any output.
 
 
-Text
+TEXT
 ----
 
 Each line that doesn’t begin with ‘<tt>=</tt>’ and a lower-case letter is
@@ -562,7 +562,7 @@ commands are&#58;
     Do not print _text_.
 
 
-Verbatim Text
+VERBATIM TEXT
 -------------
 
 Lines that start with a space or tab character are printed out
@@ -578,7 +578,7 @@ example&#58;
   adds RED dropping to q.
 </pre>
 
-Examples
+EXAMPLES
 --------
 
 
@@ -620,14 +620,14 @@ Examples
  &#42;/
 </pre>
 
-See Also
+SEE ALSO
 --------
 
 _perlpod_(1),
 _click_(1),
 _click_(5)
 
-Author
+AUTHOR
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  

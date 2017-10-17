@@ -3,7 +3,7 @@ click-flatten
 
 removes compound elements from a Click configuration
 
-Synopsis
+SYNOPSIS
 --------
 
 **click-flatten**
@@ -11,7 +11,7 @@ Synopsis
 &#91;<i>param</i>=<i>value</i> ...&#93;
 &#91;<i>router-file</i>&#93;
 
-Description
+DESCRIPTION
 -----------
 
 The
@@ -20,7 +20,7 @@ tool flattens a Click router configuration, compiling all its compound
 elements away, and writes the resulting configuration to the standard
 output. It can also output information about the file.
 
-Options
+OPTIONS
 -------
 
 If any filename argument is a single dash "-",
@@ -83,14 +83,14 @@ will use the standard input or output instead, as appropriate.
     Print the version number and some quickie warranty information and exit.
 
 
-See Also
+SEE ALSO
 --------
 
 **click**(5),
 **click-check**(1),
 **click-xform**(1)
 
-Author
+AUTHOR
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
