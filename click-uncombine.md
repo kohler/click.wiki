@@ -1,0 +1,76 @@
+click-uncombine
+===============
+
+separates a component from a combined Click configuration
+
+Synopsis
+--------
+
+**click-uncombine**
+[<i>param</i>=<i>value</i> ...]
+[<i>options</i>]
+[<i>router-file</i> [<i>component</i>]]
+
+Description
+-----------
+
+The
+**click-uncombine**
+tool reads a combined router configuration created by
+**click-combine**(1)
+and outputs one of its components. The chosen component is specified by its
+name, as originally specified to
+**click-combine**(1).
+
+Options
+-------
+
+If any filename argument is a single dash "-",
+**click-uncombine**
+will use the standard input or output instead, as appropriate. You can give
+one or two non-option arguments; the first is the router file and the
+second, the component name.
+
+* **-f** _file_
+
+* **--file** _file_
+
+    Read the combined router configuration from
+    _file_.
+    The default is the standard input.
+
+* **-n** _name_
+
+* **--name** _name_
+
+    Output the router component named
+    _name_.
+
+* **-o** _file_
+
+* **--output** _file_
+
+    Write the output router configuration to
+    _file_.
+    The default is the standard output.
+
+* **--help**
+
+    Print usage information and exit.
+
+* **--version**
+
+    Print the version number and some quickie warranty information and exit.
+
+
+See Also
+--------
+
+**click-combine**(1),
+**click**(5)
+
+Author
+------
+
+Eddie Kohler, kohler@seas.harvard.edu  
+<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>
