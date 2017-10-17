@@ -3,7 +3,7 @@ click-undead
 
 removes dead code from a Click configuration
 
-SYNOPSIS
+Synopsis
 --------
 
 **click-undead**
@@ -11,7 +11,7 @@ SYNOPSIS
 &#91;<i>options</i>&#93;
 &#91;<i>router-file</i>&#93;
 
-DESCRIPTION
+Description
 -----------
 
 The
@@ -82,7 +82,7 @@ configuration does not truncate the files ‘a’ and ‘c’.
 
 The resulting configuration is written to the standard output.
 
-OPTIONS
+Options
 -------
 
 If any filename argument is a single dash "-",
@@ -143,7 +143,7 @@ will use the standard input or output instead, as appropriate.
     Print the version number and some quickie warranty information and exit.
 
 
-SEE ALSO
+See Also
 --------
 
 **click**(1),
@@ -156,7 +156,7 @@ SEE ALSO
 **ToDump**(n),
 **ToDevice**(n)
 
-AUTHOR
+Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  

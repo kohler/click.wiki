@@ -3,7 +3,7 @@ click-align
 
 adds required Align elements to a Click configuration
 
-SYNOPSIS
+Synopsis
 --------
 
 **click-align**
@@ -11,7 +11,7 @@ SYNOPSIS
 &#91;<i>param</i>=<i>value</i> ...&#93;
 &#91;<i>router-file</i>&#93;
 
-DESCRIPTION
+Description
 -----------
 
 The
@@ -43,7 +43,7 @@ The list of alignment requirements is currently built in to the
 **click-align**
 tool and cannot be changed except by recompilation.
 
-OPTIONS
+Options
 -------
 
 If any filename argument is a single dash "-",
@@ -83,14 +83,14 @@ will use the standard input or output instead, as appropriate.
     Print the version number and some quickie warranty information and exit.
 
 
-SEE ALSO
+See Also
 --------
 
 **click**(5),
 **Align**(n),
 **AlignmentInfo**(n)
 
-AUTHOR
+Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  

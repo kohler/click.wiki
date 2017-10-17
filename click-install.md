@@ -3,7 +3,7 @@ click-install
 
 installs a Click configuration into the kernel module driver
 
-SYNOPSIS
+Synopsis
 --------
 
 **click-install**
@@ -11,7 +11,7 @@ SYNOPSIS
 &#91;<i>param</i>=<i>value</i> ...&#93;
 &#91;<i>router-file</i>&#93;
 
-DESCRIPTION
+Description
 -----------
 
 **Click-install**
@@ -27,7 +27,7 @@ any unused packages. It reports any errors to standard error, including
 errors reported by the Click module, and returns a zero (true) exit status
 if and only if the configuration was successfully installed.
 
-OPTIONS
+Options
 -------
 
 Arguments such as "NAME=value" set configuration parameters, overriding any
@@ -163,7 +163,7 @@ will use the standard input or output instead, as appropriate.
     Print the version number and some quickie warranty information and exit.
 
 
-EXIT STATUS
+Exit Status
 -----------
 
 **Click-install**
@@ -187,14 +187,14 @@ exits with one of the following return values&#58;
     could not be initialized.
 
 
-SEE ALSO
+See Also
 --------
 
 **click-uninstall**(1),
 **click**(5),
 **click.o**(8)
 
-AUTHOR
+Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  

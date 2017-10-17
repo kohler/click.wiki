@@ -3,7 +3,7 @@ click-pretty
 
 pretty-prints a Click configuration in HTML
 
-SYNOPSIS
+Synopsis
 --------
 
 **click-pretty**
@@ -17,7 +17,7 @@ SYNOPSIS
 | **dot** -Tpng
 &gt; _output_.png
 
-DESCRIPTION
+Description
 -----------
 
 The
@@ -31,7 +31,7 @@ reads a router configuration and, optionally, an HTML-like template file,
 replaces special tags in the template with HTML code derived from the
 configuration, and writes the result to the standard output.
 
-HTML TEMPLATES
+HTML Templates
 --------------
 
 **Click-pretty**’s
@@ -450,7 +450,7 @@ To produce just the type&#58;
 <pre>    **click-pretty** **--dot** **-T** "&lt;&#126;type&gt;" ...
 </pre>
 
-OPTIONS
+Options
 -------
 
 If any filename argument is a single dash "-",
@@ -586,7 +586,7 @@ will use the standard input or output instead, as appropriate.
     Print the version number and some quickie warranty information and exit.
 
 
-FILES
+Files
 -----
 
 
@@ -603,7 +603,7 @@ FILES
     class name.
 
 
-AUTHOR
+Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  

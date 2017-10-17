@@ -3,7 +3,7 @@ click-mkmindriver
 
 generates a build environment for a minimal Click driver
 
-SYNOPSIS
+Synopsis
 --------
 
 **click-mkmindriver**
@@ -12,7 +12,7 @@ SYNOPSIS
 &#91;<i>param</i>=<i>value</i> ...&#93;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&#91;<i>router-files...</i>&#93;
 
-DESCRIPTION
+Description
 -----------
 
 The
@@ -50,7 +50,7 @@ options if you want them.  Common examples include IPNameInfo and
 IPFieldInfo.  If a configuration fails to parse, try including these
 elements.
 
-OPTIONS
+Options
 -------
 
 If any filename argument is a single dash "-",
@@ -143,13 +143,13 @@ will use the standard input or output instead, as appropriate.
     Print the version number and some quickie warranty information and exit.
 
 
-SEE ALSO
+See Also
 --------
 
 **click**(1),
 **click.o**(8)
 
-AUTHOR
+Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
