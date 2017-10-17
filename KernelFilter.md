@@ -36,7 +36,8 @@ Currently only one form of FILTERSPEC is understood.
 
     
 
-* '<code>drop dev DEVNAME</code>' — The kernel is blocked from handling any packets arriving on device DEVNAME.
+* '<code>drop dev DEVNAME</code>' —
+The kernel is blocked from handling any packets arriving on device DEVNAME.
 However, these packets will still be visible to tcpdump(1), and to Click
 elements like [FromDevice.u](FromDevice.u).
 

@@ -28,8 +28,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>stats</strong> — Print information accumulated for each source
-* <strong>reset</strong> — Clear all information for each source
+* <strong>stats</strong> —
+Print information accumulated for each source
+* <strong>reset</strong> —
+Clear all information for each source
 
 
 

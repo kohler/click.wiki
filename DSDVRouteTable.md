@@ -34,41 +34,58 @@ Regular arguments are:
 
     
 
-* TIMEOUT — Unsigned integer.  Milliseconds after which to expire route entries.
-* PERIOD — Unsigned integer.  Milliseconds between full dumps, plus/minus some jitter (see below).
-* JITTER — Unsigned integer.  Maximum milliseconds by which to randomly jitter full dumps.
-* MIN&#95;TRIGGER&#95;PERIOD — Unsigned integer.  Minimum milliseconds between triggered updates.
-* ETH — This node's ethernet hardware address.
-* IP — This node's IP address.
+* TIMEOUT —
+Unsigned integer.  Milliseconds after which to expire route entries.
+* PERIOD —
+Unsigned integer.  Milliseconds between full dumps, plus/minus some jitter (see below).
+* JITTER —
+Unsigned integer.  Maximum milliseconds by which to randomly jitter full dumps.
+* MIN&#95;TRIGGER&#95;PERIOD —
+Unsigned integer.  Minimum milliseconds between triggered updates.
+* ETH —
+This node's ethernet hardware address.
+* IP —
+This node's IP address.
 
 Keywords arguments are:
 
     
 
-* GW — [GridGatewayInfo](GridGatewayInfo) element.  Determines whether or not this node is a
+* GW —
+[GridGatewayInfo](GridGatewayInfo) element.  Determines whether or not this node is a
 gateway.  If this argument is not provided, the node is not a
 gateway.
-* MAX&#95;HOPS — Unsigned integer.  The maximum number of hops for which a route
+* MAX&#95;HOPS —
+Unsigned integer.  The maximum number of hops for which a route
 should propagate.  The default number of hops is 3.
-* METRIC — GridGenericMetric element.  The metric element that should be used
+* METRIC —
+GridGenericMetric element.  The metric element that should be used
 to compare two routes.  If not specified, minimum hop-count is
 used.
-* USE&#95;SEQ&#95;METRIC — Boolean.  Iff true, use the &#96;dsdv&#95;seqs' metric, and ignore the
+* USE&#95;SEQ&#95;METRIC —
+Boolean.  Iff true, use the &#96;dsdv&#95;seqs' metric, and ignore the
 METRIC keyword.  Defaults to false.
-* IGNORE&#95;INVALID&#95;ROUTES — Boolean.  Iff true, don't advertise or use routes with invalid
+* IGNORE&#95;INVALID&#95;ROUTES —
+Boolean.  Iff true, don't advertise or use routes with invalid
 route metrics.  Defaults to false.
-* LOG — GridGenericLogger element.  If provided, Grid events are logged to
+* LOG —
+GridGenericLogger element.  If provided, Grid events are logged to
 this element.
-* WST0 (zero, not &#96;oh') — Unsigned integer.  Initial weighted settling time in milliseconds.
+* WST0 (zero, not &#96;oh') —
+Unsigned integer.  Initial weighted settling time in milliseconds.
 Defaults to 6,000 (6 seconds).
-* ALPHA — Unsigned integer.  DSDV settling time weighting parameter, in
+* ALPHA —
+Unsigned integer.  DSDV settling time weighting parameter, in
 percent, between 0 and 100 inclusive.  Defaults to 88%.
-* SEQ0 (zero, not &#96;oh') — Unsigned integer.  Initial sequence number used in advertisements.
+* SEQ0 (zero, not &#96;oh') —
+Unsigned integer.  Initial sequence number used in advertisements.
 Defaults to 0.  Must be even.
-* MTU — Unsigned integer.  Maximum packet size (&#96;mtu') allowed by
+* MTU —
+Unsigned integer.  Maximum packet size (&#96;mtu') allowed by
 interface; route broadcasts will not exceed this size.  Defaults to
 2000.
-* VERBOSE — Boolean.  Be verbose about warning and status messages?  Defaults
+* VERBOSE —
+Boolean.  Be verbose about warning and status messages?  Defaults
 to true.
 
 
@@ -81,20 +98,26 @@ ELEMENT HANDLERS
 
     
 
-* <strong>nbrs</strong> (read-only) — Print 1-hop routes.  &#96;nbrs&#95;v' is more verbose.
-* <strong>rtes</strong> (read-only) — Print route table.  &#96;rtes&#95;v' is more verbose.
-* <strong>links</strong> (read-only) — Print this node's link table.
-* <strong>ip</strong> (read-only) — Print this node's IP address.
-* <strong>eth</strong> (read-only) — Print this node's Ethernet address.
-* <strong>seqno</strong> (read/write) — Get/set this node's current sequence number (unsigned int, must be even).
-* <strong>paused</strong> (read/write) — Get/set this node's pause status (boolean).  After the node is
+* <strong>nbrs</strong> (read-only) —
+Print 1-hop routes.  &#96;nbrs&#95;v' is more verbose.
+* <strong>rtes</strong> (read-only) —
+Print route table.  &#96;rtes&#95;v' is more verbose.
+* <strong>links</strong> (read-only) —
+Print this node's link table.
+* <strong>ip</strong> (read-only) —
+Print this node's IP address.
+* <strong>eth</strong> (read-only) —
+Print this node's Ethernet address.
+* <strong>seqno</strong> (read/write) —
+Get/set this node's current sequence number (unsigned int, must be even).
+* <strong>paused</strong> (read/write) —
+Get/set this node's pause status (boolean).  After the node is
 paused, subsequent data packets are routed using a snapshot of the
 route table taken at the pause time; however, the real route table
 continues to be updated and route ads continue to be sent.  When
 the node becomes unpaused, packets are routed using the real route
 table.  The node is initially unpaused.  This functionality may be
 disabled at compile-time.
-
 * <strong>use&#95;old&#95;route</strong> (read/write)
 
     Unsigned integer 0-2.  If 0 (default), immediately use routes with

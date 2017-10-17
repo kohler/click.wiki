@@ -58,16 +58,20 @@ Keyword arguments are:
 
     
 
-* MAX&#95;HOPS — Integer.  The maximum number of hops for which a route should
+* MAX&#95;HOPS —
+Integer.  The maximum number of hops for which a route should
 propagate.  The default number of hops is 3.
-* LOGCHANNEL — String.  The name of the chatter channel to which route action log
+* LOGCHANNEL —
+String.  The name of the chatter channel to which route action log
 messages should be logged.  Default channel is &#96;&#96;routelog''.
-* METRIC — String.  The type of metric that should be used to compare two
+* METRIC —
+String.  The type of metric that should be used to compare two
 routes.  Allowable values are: &#96;&#96;hopcount'',
 &#96;&#96;cumulative&#95;delivery&#95;rate'', &#96;&#96;min&#95;delivery&#95;rate'',
 &#96;&#96;min&#95;sig&#95;strength'', and &#96;&#96;min&#95;sig&#95;quality''.  The default is to
 use hopcount.
-* LOG — [GridLogger](GridLogger) element.  Object to log events to.
+* LOG —
+[GridLogger](GridLogger) element.  Object to log events to.
 
 
 

@@ -35,21 +35,24 @@ Arguments are:
 
     
 
-* MIN&#95;THRESH — Integer.  When the average queue length less than or equal to MIN&#95;THRESH,
+* MIN&#95;THRESH —
+Integer.  When the average queue length less than or equal to MIN&#95;THRESH,
 input packets are never marked.
-* MAX&#95;THRESH — Integer; must be greater than or equal to MIN&#95;THRESH.  When the average queue
+* MAX&#95;THRESH —
+Integer; must be greater than or equal to MIN&#95;THRESH.  When the average queue
 length equals MAX&#95;THRESH, input packets are marked with probability MAX&#95;P.
 When the average queue length is between MIN&#95;THRESH and MAX&#95;THRESH, input
 packets are marked with probability linearly varying from 0 to MAX&#95;P.  For
 behavior above MAX&#95;THRESH, see the SIMPLE argument.
-* MAX&#95;P — Real number between 0 and 1.  The probability of dropping a packet if the
+* MAX&#95;P —
+Real number between 0 and 1.  The probability of dropping a packet if the
 average queue length equals MAX&#95;THRESH.
-* QUEUES — This argument is a space-separated list of Storage element names. RED will use
+* QUEUES —
+This argument is a space-separated list of Storage element names. RED will use
 those elements' queue lengths, rather than any elements found via flow-based
 router context.
 
-* STABILITY
-
+* STABILITY —
     Unsigned. This number determines how stable the average queue size is -- that
     is, how quickly it changes due to fluctuations in the instantaneous queue
     size. Higher numbers mean more stability. The corresponding conventional RED
@@ -65,7 +68,8 @@ router context.
     A STABILITY of 0 means always use the instantaneous queue length.
 
 
-* GENTLE — Boolean.  If true (the default), implement the Gentle RED variant first
+* GENTLE —
+Boolean.  If true (the default), implement the Gentle RED variant first
 proposed by Sally Floyd in October 1997.  In this variant, when the average
 queue length is between MAX&#95;THRESH and 2&#42;MAX&#95;THRESH, input packets are dropped
 with probability linearly varying from MAX&#95;P to 100%; at lengths above
@@ -98,15 +102,18 @@ ELEMENT HANDLERS
 
     Returns or sets the MAX&#95;THRESH configuration parameter.
 
-* <strong>max&#95;p</strong> (read/write) — Returns or sets the MAX&#95;P configuration parameter.
-* <strong>drops</strong> (read-only) — Returns the number of packets dropped so far.
-* <strong>queues</strong> (read-only) — Returns the Queues associated with this RED element, listed one per line.
-
+* <strong>max&#95;p</strong> (read/write) —
+Returns or sets the MAX&#95;P configuration parameter.
+* <strong>drops</strong> (read-only) —
+Returns the number of packets dropped so far.
+* <strong>queues</strong> (read-only) —
+Returns the Queues associated with this RED element, listed one per line.
 * <strong>avg&#95;queue&#95;size</strong> (read-only)
 
     Returns the current average queue size.
 
-* <strong>stats</strong> (read-only) — Returns some human-readable statistics.
+* <strong>stats</strong> (read-only) —
+Returns some human-readable statistics.
 
 
 

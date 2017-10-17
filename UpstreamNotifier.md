@@ -26,7 +26,8 @@ Keyword arguments are:
 
     
 
-* SIGNAL — Boolean. Whether to set the upstream signal to active.
+* SIGNAL —
+Boolean. Whether to set the upstream signal to active.
 
 
 
@@ -38,7 +39,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>signal</strong> (read/write) — Returns if the signal is active. Same as the SIGNAL argument.
+* <strong>signal</strong> (read/write) —
+Returns if the signal is active. Same as the SIGNAL argument.
 
 
 

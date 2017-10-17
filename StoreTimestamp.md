@@ -25,10 +25,12 @@ Keyword arguments are:
 
     
 
-* OFFSET — Integer.  Store the timestamp starting OFFSET bytes into the packet.  The
+* OFFSET —
+Integer.  Store the timestamp starting OFFSET bytes into the packet.  The
 packet will be extended, if necessary, so that it's at least OFFSET+8 bytes
 long.
-* TAIL — Boolean.  If true, the timestamp will be tacked on to the end of the packet.
+* TAIL —
+Boolean.  If true, the timestamp will be tacked on to the end of the packet.
 
 
 

@@ -50,12 +50,14 @@ ELEMENT HANDLERS
 
     
 
-* <strong>look</strong> ((read)) — Returns the rate of counted to and from a cluster of IP addresses. The first
+* <strong>look</strong> ((read)) —
+Returns the rate of counted to and from a cluster of IP addresses. The first
 printed line is the number of 'jiffies' that have past since the last reset.
 There are 100 jiffies in one second.
-* <strong>thresh</strong> ((read)) — Returns THRESH.
-* <strong>reset</strong> ((write)) — When written, resets all rates.
-
+* <strong>thresh</strong> ((read)) —
+Returns THRESH.
+* <strong>reset</strong> ((write)) —
+When written, resets all rates.
 * <strong>anno&#95;level</strong> ((write))
 
     Expects "IPAddress level when". When written, makes IPRateMonitor stop

@@ -28,26 +28,36 @@ Keyword arguments are:
 
     
 
-* START&#95;TIME — Integer.  When to start the experiment, in seconds since the
+* START&#95;TIME —
+Integer.  When to start the experiment, in seconds since the
 &#96;&#96;epoch'' (time&#95;t).  Defaults to 5 seconds after router
 initialization.
-* ITERATIONS — Unsigned integer.  Number of iterations to the run the experiment.
+* ITERATIONS —
+Unsigned integer.  Number of iterations to the run the experiment.
 In each iteration, each node sends broadcasts, then unicasts, then
 broadcasts.  Defaults to 1.
-* SEND&#95;FIRST — Boolean.  Should this element send its packets at the beginning of
+* SEND&#95;FIRST —
+Boolean.  Should this element send its packets at the beginning of
 the iteration?  Otherwise, packets are sent at the end.  Defaults
 to true.
-* PAD&#95;TIME — Unsigned integer.  Milliseconds between experiment phases.
+* PAD&#95;TIME —
+Unsigned integer.  Milliseconds between experiment phases.
 Defaults to 10,000 (10 seconds).
-* UNICAST&#95;SEND&#95;TIME — 
-* BROADCAST&#95;SEND&#95;TIME — Unsigned integer.  Milliseconds for which to send unicast or
+* UNICAST&#95;SEND&#95;TIME —
+
+* BROADCAST&#95;SEND&#95;TIME —
+Unsigned integer.  Milliseconds for which to send unicast or
 broadcast packets during each iteration.  Defaults to 10,000 (10
 seconds).
-* UNICAST&#95;PACKET&#95;SZ — 
-* BROADCAST&#95;PACKET&#95;SZ — Unsigned integer.  Size of unicast or broadcast packets, including
+* UNICAST&#95;PACKET&#95;SZ —
+
+* BROADCAST&#95;PACKET&#95;SZ —
+Unsigned integer.  Size of unicast or broadcast packets, including
 ethernet header and experiment header.
-* UNICAST&#95;LAMBDA — 
-* BROADCAST&#95;LAMBDA — Double.  Lambda parameter for unicast or broadcast exponentially
+* UNICAST&#95;LAMBDA —
+
+* BROADCAST&#95;LAMBDA —
+Double.  Lambda parameter for unicast or broadcast exponentially
 distributed inter-packet spacing, in milliseconds.  Defaults to 1.
 
 

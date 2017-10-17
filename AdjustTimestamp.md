@@ -25,9 +25,11 @@ Keyword arguments are:
 
     
 
-* FIRST — Boolean.  If true, then adjust the packet's "first timestamp" annotation, not
+* FIRST —
+Boolean.  If true, then adjust the packet's "first timestamp" annotation, not
 its timestamp annotation.  Default is false.
-* ALL — Boolean.  If true, adjust zero-valued timestamps as well as other timestamps.
+* ALL —
+Boolean.  If true, adjust zero-valued timestamps as well as other timestamps.
 Default is false.
 
 
@@ -40,7 +42,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>time</strong> (read/write) — Return or set the TIME argument.
+* <strong>time</strong> (read/write) —
+Return or set the TIME argument.
 
 
 

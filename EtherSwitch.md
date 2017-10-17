@@ -35,7 +35,8 @@ Keyword arguments are:
 
     
 
-* TIMEOUT — The timeout for port associations, in seconds.  Any port mapping (i.e.,
+* TIMEOUT —
+The timeout for port associations, in seconds.  Any port mapping (i.e.,
 binding between an address and a port number) is dropped after TIMEOUT seconds
 of inactivity.  If 0, the element acts like a dumb hub.  Default is 300.
 
@@ -56,8 +57,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>table</strong> (read-only) — Returns the current port association table.
-* <strong>timeout</strong> (read/write) — Returns or sets the TIMEOUT argument.
+* <strong>table</strong> (read-only) —
+Returns the current port association table.
+* <strong>timeout</strong> (read/write) —
+Returns or sets the TIMEOUT argument.
 
 
 

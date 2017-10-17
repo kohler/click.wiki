@@ -26,10 +26,13 @@ tickets.
 
     
 
-* SIZE — Integer.  The maximum length of the stored ID sequence.  Default is 1024.
-* LIMIT — Unsigned.  SchedOrderTest will schedule itself at most LIMIT times.  0 means
+* SIZE —
+Integer.  The maximum length of the stored ID sequence.  Default is 1024.
+* LIMIT —
+Unsigned.  SchedOrderTest will schedule itself at most LIMIT times.  0 means
 forever.  Default is 0.
-* STOP — Boolean.  If true, SchedOrderTest will stop the driver when the ID sequence is
+* STOP —
+Boolean.  If true, SchedOrderTest will stop the driver when the ID sequence is
 full.  (Note that this has to do with SIZE, not LIMIT.)  Default is false.
 
 
@@ -42,7 +45,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>order</strong> (read-only) — Reports the ID sequence as a space-separated list of integers.
+* <strong>order</strong> (read-only) —
+Reports the ID sequence as a space-separated list of integers.
 
 
 

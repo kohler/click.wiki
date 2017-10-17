@@ -38,7 +38,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>delay</strong> (read/write) — Returns or sets the DELAY parameter.
+* <strong>delay</strong> (read/write) —
+Returns or sets the DELAY parameter.
 
 
 

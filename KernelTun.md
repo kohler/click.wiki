@@ -40,19 +40,25 @@ Keyword arguments are:
 
     
 
-* BURST — Integer. The maximum number of packets to emit per scheduling. Default is 1.
-* HEADROOM — Integer. The number of bytes left empty before output packet data to leave
+* BURST —
+Integer. The maximum number of packets to emit per scheduling. Default is 1.
+* HEADROOM —
+Integer. The number of bytes left empty before output packet data to leave
 room for additional encapsulation headers. Default is 28.
-* MTU — Integer. The interface's MTU, not including any link headers. KernelTun will
+* MTU —
+Integer. The interface's MTU, not including any link headers. KernelTun will
 refuse to send packets larger than the MTU. Default is 1500; not all operating
 systems allow MTU to be set.
-* ETHER — Ethernet address. Specifies the tunnel device's Ethernet address. Default is
+* ETHER —
+Ethernet address. Specifies the tunnel device's Ethernet address. Default is
 00:01:02:03:04:05. On FreeBSD, any ETHER argument is silently ignored.
-* IGNORE&#95;QUEUE&#95;OVERFLOWS — Boolean.  If true, don't print more than one error message when
+* IGNORE&#95;QUEUE&#95;OVERFLOWS —
+Boolean.  If true, don't print more than one error message when
 there are queue overflows error when sending/receiving packets
 to/from the tun device (e.g. there was an ENOBUFS error).  Default
 is false.
-* DEVNAME — String. If specified, try to alloc a tun device with name DEVNAME.
+* DEVNAME —
+String. If specified, try to alloc a tun device with name DEVNAME.
 Otherwise, we'll just take the first virtual device we find. This option
 only works with the Linux Universal TUN/TAP driver.
 

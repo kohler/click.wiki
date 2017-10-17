@@ -50,8 +50,7 @@ Keyword arguments are:
 
     
 
-* CHANNEL
-
+* CHANNEL —
     Text word. The socket outputs messages sent to this chatter channel. Default
     is the default channel, which corresponds to <code>click&#95;chatter()</code>.
     
@@ -63,16 +62,20 @@ Keyword arguments are:
     object corresponding to that channel, using the Router member function
     <code>Router::chatter&#95;channel(const String &#38;channel&#95;name)</code>.
 
-* QUIET&#95;CHANNEL — Boolean. Messages sent to a non-default channel are not normally printed on
+* QUIET&#95;CHANNEL —
+Boolean. Messages sent to a non-default channel are not normally printed on
 standard error. If QUIET&#95;CHANNEL is false, however, the channel's messages do
 go to standard error, along with chatter messages. Default is true.
-* GREETING — Boolean. Determines whether the <code>Click::ChatterSocket/1.0</code> greeting is sent.
+* GREETING —
+Boolean. Determines whether the <code>Click::ChatterSocket/1.0</code> greeting is sent.
 Default is true.
-* RETRIES — Integer. If greater than 0, ChatterSocket won't immediately fail when it can't
+* RETRIES —
+Integer. If greater than 0, ChatterSocket won't immediately fail when it can't
 open its socket. Instead, it will attempt to open the socket once a second
 until it succeeds, or until RETRIES unsuccessful attempts (after which it will
 stop the router). Default is 0.
-* RETRY&#95;WARNINGS — Boolean. If true, ChatterSocket will print warning messages every time it
+* RETRY&#95;WARNINGS —
+Boolean. If true, ChatterSocket will print warning messages every time it
 fails to open a socket. If false, it will print messages only on the final
 failure. Default is true.
 

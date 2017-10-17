@@ -27,7 +27,8 @@ Keyword arguments are:
 
     
 
-* NOTIFIER — The name of an AggregateNotifier element, like [AggregateIPFlows](AggregateIPFlows). If given,
+* NOTIFIER —
+The name of an AggregateNotifier element, like [AggregateIPFlows](AggregateIPFlows). If given,
 then AggregateFirst will prune information about old aggregates. This can save
 significant memory on long traces.
 

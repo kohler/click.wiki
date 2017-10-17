@@ -44,33 +44,45 @@ Keyword arguments are:
 
     
 
-* SNIFFER — Boolean.  Specifies whether [FromDevice](FromDevice) should run in sniffer mode.  In
+* SNIFFER —
+Boolean.  Specifies whether [FromDevice](FromDevice) should run in sniffer mode.  In
 non-sniffer mode, [FromDevice](FromDevice) installs [KernelFilter](KernelFilter) filtering rules to block
 the kernel from handling any packets arriving on device DEVNAME.  Default is
 true (sniffer mode).
-* PROMISC — Boolean.  [FromDevice](FromDevice) puts the device in promiscuous mode if PROMISC is true.
+* PROMISC —
+Boolean.  [FromDevice](FromDevice) puts the device in promiscuous mode if PROMISC is true.
 The default is false.
-* SNAPLEN — Unsigned.  On some systems, packets larger than SNAPLEN will be truncated.
+* SNAPLEN —
+Unsigned.  On some systems, packets larger than SNAPLEN will be truncated.
 Defaults to 2046.
-* FORCE&#95;IP — Boolean. If true, then output only IP packets. (Any link-level header remains,
+* FORCE&#95;IP —
+Boolean. If true, then output only IP packets. (Any link-level header remains,
 but the IP header annotation has been set appropriately.) Default is false.
-* METHOD — Word.  Defines the capture method [FromDevice](FromDevice) will use to read packets from the
+* METHOD —
+Word.  Defines the capture method [FromDevice](FromDevice) will use to read packets from the
 device.  Linux targets generally support PCAP and LINUX; other targets support
 only PCAP.  Defaults to PCAP.
-* BPF&#95;FILTER — String.  A BPF filter expression used to select the interesting packets.
+* BPF&#95;FILTER —
+String.  A BPF filter expression used to select the interesting packets.
 Default is the empty string, which means all packets.  If METHOD is not PCAP,
 then any filter expression is ignored with a warning.
-* ENCAP — Word.  The encapsulation type the interface should use; see [FromDump](FromDump) for
+* ENCAP —
+Word.  The encapsulation type the interface should use; see [FromDump](FromDump) for
 choices.  Ignored if METHOD is not PCAP.
-* OUTBOUND — Boolean. If true, then emit packets that the kernel sends to the given
+* OUTBOUND —
+Boolean. If true, then emit packets that the kernel sends to the given
 interface, as well as packets that the kernel receives from it. Default is
 false.
-* PROTOCOL — Integer. If set and nonzero, then only emit packets with this link-level
+* PROTOCOL —
+Integer. If set and nonzero, then only emit packets with this link-level
 protocol. Only affects METHOD LINUX. Default is 0.
-* HEADROOM — Integer. Amount of bytes of headroom to leave before the packet data. Defaults
+* HEADROOM —
+Integer. Amount of bytes of headroom to leave before the packet data. Defaults
 to roughly 28.
-* BURST — Integer. Maximum number of packets to read per scheduling. Defaults to 1.
-* TIMESTAMP — Boolean. If false, then do not timestamp packets. Defaults to true.
+* BURST —
+Integer. Maximum number of packets to read per scheduling. Defaults to 1.
+* TIMESTAMP —
+Boolean. If false, then do not timestamp packets. Defaults to true.
 
 
 
@@ -96,12 +108,11 @@ ELEMENT HANDLERS
 
     
 
-* <strong>count</strong> (read-only) — Returns the number of packets read by the device.
-
+* <strong>count</strong> (read-only) —
+Returns the number of packets read by the device.
 * <strong>reset&#95;counts</strong> (write-only)
 
     Resets "count" to zero.
-
 
 * <strong>kernel&#95;drops</strong> (read-only)
 
@@ -110,7 +121,8 @@ ELEMENT HANDLERS
     notation <code>"<<em>d</em>"</code>, meaning at most <code><em>d</em></code> drops; or <code>"??"</code>, meaning the
     number of drops is not known.
 
-* <strong>encap</strong> (read-only) — Returns a string indicating the encapsulation type on this link. Can be
+* <strong>encap</strong> (read-only) —
+Returns a string indicating the encapsulation type on this link. Can be
 &#96;<code>IP</code>', &#96;<code>ETHER</code>', or &#96;<code>FDDI</code>', for example.
 
 

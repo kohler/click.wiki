@@ -75,11 +75,14 @@ default, if any.  Defaults are as follows:
 
     
 
-* &#42; — For Ethernet addresses, Click checks for an Ethernet device named NAME, and
+* &#42; —
+For Ethernet addresses, Click checks for an Ethernet device named NAME, and
 uses its address. (At userlevel, this works only on BSD and Linux.)
-* &#42; — For IPv4 addresses, Click checks for a network device named NAME, and uses
+* &#42; —
+For IPv4 addresses, Click checks for a network device named NAME, and uses
 its primary IPv4 address.
-* &#42; — For <code>NAME:gw</code>, Click checks for a network device named NAME, and uses its
+* &#42; —
+For <code>NAME:gw</code>, Click checks for a network device named NAME, and uses its
 default gateway.
 
 These defaults are not available on all platforms.

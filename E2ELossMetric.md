@@ -29,7 +29,8 @@ Keywords arguments are:
 
     
 
-* TWOWAY — Boolean.  If true, multiply the delivery ratios in both directions
+* TWOWAY —
+Boolean.  If true, multiply the delivery ratios in both directions
 for each link.  If false, only use the forward delivery ratio.
 Defaults to false.
 

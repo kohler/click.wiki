@@ -30,7 +30,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>seed</strong> (write-only) — Write this handler to reset the random seed, either to a particular value or
+* <strong>seed</strong> (write-only) —
+Write this handler to reset the random seed, either to a particular value or
 (if you supply an empty argument) to a "truly random" value.
 
 

@@ -29,10 +29,13 @@ Keyword arguments are:
 
     
 
-* SAMPLE <em>P</em> — Sets the sampling probability to <em>P</em>.
-* DROP <em>Q</em> — The element will drop packets with probability <em>Q</em>. Same as suppling (1 -
+* SAMPLE <em>P</em> —
+Sets the sampling probability to <em>P</em>.
+* DROP <em>Q</em> —
+The element will drop packets with probability <em>Q</em>. Same as suppling (1 -
 <em>Q</em>) as the sampling probability.
-* ACTIVE — Boolean. RandomSample is active or inactive; when inactive, it sends all
+* ACTIVE —
+Boolean. RandomSample is active or inactive; when inactive, it sends all
 packets to output 0. Default is true (active).
 
 
@@ -54,8 +57,10 @@ ELEMENT HANDLERS
     Returns or sets the drop probability, which is 1 minus the sampling
     probability.
 
-* <strong>active</strong> (read/write) — Makes the element active or inactive.
-* <strong>drops</strong> (read-only) — Returns the number of packets dropped.
+* <strong>active</strong> (read/write) —
+Makes the element active or inactive.
+* <strong>drops</strong> (read-only) —
+Returns the number of packets dropped.
 
 
 

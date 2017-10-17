@@ -27,17 +27,22 @@ Keyword arguments are:
 
     
 
-* CAPACITY — Unsigned integer.  The maximum number of saved IP packets the ARPTable will
+* CAPACITY —
+Unsigned integer.  The maximum number of saved IP packets the ARPTable will
 hold at a time.  Default is 2048; zero means unlimited.
-* ENTRY&#95;CAPACITY — Unsigned integer.  The maximum number of ARP entries the ARPTable will hold at
+* ENTRY&#95;CAPACITY —
+Unsigned integer.  The maximum number of ARP entries the ARPTable will hold at
 a time.  Default is zero, which means unlimited.
-* ENTRY&#95;PACKET&#95;CAPACITY — Unsigned integer.  The maximum number of saved IP packets the ARPTable will hold
+* ENTRY&#95;PACKET&#95;CAPACITY —
+Unsigned integer.  The maximum number of saved IP packets the ARPTable will hold
 for any given ARP entry at a time.  Default is zero, which means unlimited.
-* CAPACITY&#95;SLIM&#95;FACTOR — Unsigned integer. ARPTable removes 1/CAPACITY&#95;SLIM&#95;FACTOR of saved packets on
+* CAPACITY&#95;SLIM&#95;FACTOR —
+Unsigned integer. ARPTable removes 1/CAPACITY&#95;SLIM&#95;FACTOR of saved packets on
 exceeding CAPACITY. Default is 2.  Increase for better bounds on the number of
 saved packets; decrease for better performance under an nmap-style denial-of-
 service attack.
-* TIMEOUT — Time value.  The amount of time after which an ARP entry will expire.  Default
+* TIMEOUT —
+Time value.  The amount of time after which an ARP entry will expire.  Default
 is 5 minutes.  Zero means ARP entries never expire.
 
 
@@ -50,16 +55,23 @@ ELEMENT HANDLERS
 
     
 
-* <strong>table</strong> (read-only) — Return a table of the ARP entries.  The returned string has four
+* <strong>table</strong> (read-only) —
+Return a table of the ARP entries.  The returned string has four
 space-separated columns: an IP address, whether the entry is valid (1 means
 valid, 0 means not), the corresponding Ethernet address, and finally, the
 amount of time since the entry was last updated.
-* <strong>drops</strong> (read-only) — Return the number of packets dropped because of timeouts or capacity limits.
-* <strong>insert</strong> (write-only) — Add an entry to the table.  The format should be "IP ETH".
-* <strong>delete</strong> (write-only) — Delete an entry from the table.  The string should consist of an IP address.
-* <strong>clear</strong> (write-only) — Clear the table, deleting all entries.
-* <strong>count</strong> (read-only) — Return the number of entries in the table.
-* <strong>length</strong> (read-only) — Return the number of packets stored in the table.
+* <strong>drops</strong> (read-only) —
+Return the number of packets dropped because of timeouts or capacity limits.
+* <strong>insert</strong> (write-only) —
+Add an entry to the table.  The format should be "IP ETH".
+* <strong>delete</strong> (write-only) —
+Delete an entry from the table.  The string should consist of an IP address.
+* <strong>clear</strong> (write-only) —
+Clear the table, deleting all entries.
+* <strong>count</strong> (read-only) —
+Return the number of entries in the table.
+* <strong>length</strong> (read-only) —
+Return the number of packets stored in the table.
 
 
 

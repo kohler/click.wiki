@@ -30,15 +30,22 @@ Keyword arguments are:
 
     
 
-* LENGTH — Integer. The outgoing packet will have this length.
-* LIMIT — Integer. Same as the LIMIT argument.
-* BURST — Integer. Same as the BURST argument.
-* ACTIVE — Boolean. Same as the ACTIVE argument.
-* STOP — Boolean. If true, then stop the driver once LIMIT packets are sent. Default is
+* LENGTH —
+Integer. The outgoing packet will have this length.
+* LIMIT —
+Integer. Same as the LIMIT argument.
+* BURST —
+Integer. Same as the BURST argument.
+* ACTIVE —
+Boolean. Same as the ACTIVE argument.
+* STOP —
+Boolean. If true, then stop the driver once LIMIT packets are sent. Default is
 false.
-* END&#95;CALL — A write handler called once LIMIT packets are sent. END&#95;CALL and
+* END&#95;CALL —
+A write handler called once LIMIT packets are sent. END&#95;CALL and
 STOP are mutually exclusive.
-* TIMESTAMP — Boolean. If false, do not set the timestamp annotation on generated
+* TIMESTAMP —
+Boolean. If false, do not set the timestamp annotation on generated
 packets. Defaults to true.
 
 
@@ -68,13 +75,19 @@ ELEMENT HANDLERS
 
     
 
-* <strong>count</strong> (read-only) — Returns the total number of packets that have been generated.
-* <strong>reset</strong> (write-only) — Resets the number of generated packets to 0. The RandomSource will then
+* <strong>count</strong> (read-only) —
+Returns the total number of packets that have been generated.
+* <strong>reset</strong> (write-only) —
+Resets the number of generated packets to 0. The RandomSource will then
 generate another LIMIT packets (if it is active).
-* <strong>length</strong> (read/write) — Returns or sets the LENGTH parameter.
-* <strong>limit</strong> (read/write) — Returns or sets the LIMIT parameter.
-* <strong>burst</strong> (read/write) — Returns or sets the BURST parameter.
-* <strong>active</strong> (read/write) — Makes the element active or inactive.
+* <strong>length</strong> (read/write) —
+Returns or sets the LENGTH parameter.
+* <strong>limit</strong> (read/write) —
+Returns or sets the LIMIT parameter.
+* <strong>burst</strong> (read/write) —
+Returns or sets the BURST parameter.
+* <strong>active</strong> (read/write) —
+Makes the element active or inactive.
 
 
 

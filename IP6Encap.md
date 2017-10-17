@@ -29,8 +29,10 @@ Keyword arguments are:
 
     
 
-* HLIM — Integer, The hop limit of the packet with maximum value of 255
-* CLASS — Integer, The service class of the packet.  Used for QoS
+* HLIM —
+Integer, The hop limit of the packet with maximum value of 255
+* CLASS —
+Integer, The service class of the packet.  Used for QoS
 
 
 
@@ -53,8 +55,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>src</strong> (read/write) — Returns or sets the SRC parameter.
-* <strong>dst</strong> (read/write) — Returns or sets the DST parameter.
+* <strong>src</strong> (read/write) —
+Returns or sets the SRC parameter.
+* <strong>dst</strong> (read/write) —
+Returns or sets the DST parameter.
 
 
 

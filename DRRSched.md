@@ -29,7 +29,8 @@ Keyword arguments are:
 
     
 
-* QUANTUM — Integer. Quantum (in bytes) added to each round. Defaults to 500.
+* QUANTUM —
+Integer. Quantum (in bytes) added to each round. Defaults to 500.
 
 
 

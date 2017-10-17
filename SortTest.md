@@ -28,12 +28,18 @@ Keyword arguments are:
 
     
 
-* FILE — Filename.  Sorts the lines of FILE.
-* NUMERIC — Boolean.  Sort values as numeric.  Default is false.
-* REVERSE — Boolean.  Reverse sort values.  Default is false.
-* PERMUTE — Boolean.  Stable sort values.  Default is false.
-* STDC — Boolean.  Use standard C qsort, not Click sort.  Default is false.
-* OUTPUT — Boolean.  If true, results of the extra sort are printed to standard output.
+* FILE —
+Filename.  Sorts the lines of FILE.
+* NUMERIC —
+Boolean.  Sort values as numeric.  Default is false.
+* REVERSE —
+Boolean.  Reverse sort values.  Default is false.
+* PERMUTE —
+Boolean.  Stable sort values.  Default is false.
+* STDC —
+Boolean.  Use standard C qsort, not Click sort.  Default is false.
+* OUTPUT —
+Boolean.  If true, results of the extra sort are printed to standard output.
 Default is false.
 
 

@@ -38,12 +38,15 @@ Keyword arguments are:
 
     
 
-* HONOR&#95;DF — Boolean. If HONOR&#95;DF is false, IPFragmenter will ignore the don't-fragment
+* HONOR&#95;DF —
+Boolean. If HONOR&#95;DF is false, IPFragmenter will ignore the don't-fragment
 (DF) bit and fragment every packet larger than MTU. Default is true.
-* VERBOSE — Boolean.  If true, IPFragmenter will print a message every time it sees a
+* VERBOSE —
+Boolean.  If true, IPFragmenter will print a message every time it sees a
 packet with DF; otherwise, it will print a message only the first 5 times.
 Default is false.
-* HEADROOM — Unsigned.  Sets the headroom on the output packets to an explicit value,
+* HEADROOM —
+Unsigned.  Sets the headroom on the output packets to an explicit value,
 rather than the default (which is usually about 28 bytes).
 
 

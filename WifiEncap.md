@@ -25,10 +25,12 @@ Arguments are:
 
     
 
-* BSSID — is an ethernet address. This ususally the access point's ethernet address.
+* BSSID —
+is an ethernet address. This ususally the access point's ethernet address.
 If you are using Mode 0, this is usually set to 00:00:00:00:00:00 for
 "psuedo-ibss" mode.
-* MODE — This specifies which address field the BSSID field is located at (for
+* MODE —
+This specifies which address field the BSSID field is located at (for
 instance, the BSSID is the destination when MODE is 1, because the
 packet is going to the access point).
 It should be one of:
@@ -51,8 +53,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>mode</strong> (read/write) — Same as MODE argument
-* <strong>bssid</strong> (read/write) — Same as BSSID argument
+* <strong>mode</strong> (read/write) —
+Same as MODE argument
+* <strong>bssid</strong> (read/write) —
+Same as BSSID argument
 
 
 

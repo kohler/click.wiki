@@ -26,7 +26,8 @@ Keyword arguments are:
 
     
 
-* TIMESTAMP — Boolean.  If true, then ComparePackets will check packet timestamp
+* TIMESTAMP —
+Boolean.  If true, then ComparePackets will check packet timestamp
 annotations.  Default is true.
 
 
@@ -39,13 +40,12 @@ ELEMENT HANDLERS
 
     
 
-* <strong>diffs</strong> (read-only) — Returns the number of different packet pairs seen.
-
+* <strong>diffs</strong> (read-only) —
+Returns the number of different packet pairs seen.
 * <strong>diff&#95;details</strong> (read-only)
 
     Returns a text file showing how many different packet pairs ComparePackets has
     seen, subdivided by type of difference.
-
 
 * <strong>all&#95;same</strong> (read-only)
 

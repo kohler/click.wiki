@@ -24,7 +24,8 @@ Regular Arguments:
 
     
 
-* POWER — Unsigned integer. from 0 to 63
+* POWER —
+Unsigned integer. from 0 to 63
 
 
 
@@ -36,7 +37,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>power</strong> — Same as POWER argument.
+* <strong>power</strong> —
+Same as POWER argument.
 
 
 

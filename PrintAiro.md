@@ -24,11 +24,14 @@ Keyword arguments are:
 
     
 
-* TIMESTAMP — Boolean.  Determines whether to print each packet's timestamp in seconds since
+* TIMESTAMP —
+Boolean.  Determines whether to print each packet's timestamp in seconds since
 1970.  Default is false.
-* QUIET — Boolean.  If true, don't print any Aironet header info, just
+* QUIET —
+Boolean.  If true, don't print any Aironet header info, just
 decapsulate the 802.11 packet and pass it through.  Default is false.
-* VERBOSE — Boolean.  If true, print some extra information from the PLCP header.
+* VERBOSE —
+Boolean.  If true, print some extra information from the PLCP header.
 Default is false.  This argument has no effect if QUIET is true.
 
 

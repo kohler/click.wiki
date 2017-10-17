@@ -27,7 +27,8 @@ Keyword arguments are:
 
     
 
-* IDENTIFIER — Integer. Determines the ICMP identifier field in emitted pings. Default is
+* IDENTIFIER —
+Integer. Determines the ICMP identifier field in emitted pings. Default is
 0.
 
 
@@ -40,8 +41,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>src</strong> (read/write) — Returns or sets the SRC argument.
-* <strong>dst</strong> (read/write) — Returns or sets the DST argument.
+* <strong>src</strong> (read/write) —
+Returns or sets the SRC argument.
+* <strong>dst</strong> (read/write) —
+Returns or sets the DST argument.
 
 
 

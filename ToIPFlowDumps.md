@@ -54,27 +54,37 @@ Keyword arguments are:
 
     
 
-* NOTIFIER — The name of an AggregateNotifier element, like [AggregateIPFlows](AggregateIPFlows). If given,
+* NOTIFIER —
+The name of an AggregateNotifier element, like [AggregateIPFlows](AggregateIPFlows). If given,
 then ToIPFlowDumps will ask the element for notification when flows are
 deleted. It uses that notification to free its state early. It's a very good
 idea to supply a NOTIFIER.
-* ABSOLUTE&#95;TIME — Boolean. If true, print absolute timestamps instead of relative timestamps.
+* ABSOLUTE&#95;TIME —
+Boolean. If true, print absolute timestamps instead of relative timestamps.
 Defaults to false.
-* ABSOLUTE&#95;SEQ — Boolean. If true, print absolute sequence numbers instead of relative
+* ABSOLUTE&#95;SEQ —
+Boolean. If true, print absolute sequence numbers instead of relative
 ones. Defaults to false.
-* BINARY — Boolean. If true, then output binary records instead of ASCII lines. Defaults
+* BINARY —
+Boolean. If true, then output binary records instead of ASCII lines. Defaults
 to false.
-* GZIP — Boolean. If true, then run <code>gzip</code> to compress completed trace files. (The
+* GZIP —
+Boolean. If true, then run <code>gzip</code> to compress completed trace files. (The
 resulting files have <em>.gz</em> appended to their FILEPATTERN names.) Defaults
 to false.
-* ALL&#95;TCP&#95;OPT — Boolean. If true, then output any non-padding TCP options present on TCP
+* ALL&#95;TCP&#95;OPT —
+Boolean. If true, then output any non-padding TCP options present on TCP
 packets. Defaults to false.
-* TCP&#95;OPT — Boolean. If true, then output any MSS, window scaling, and SACK options
+* TCP&#95;OPT —
+Boolean. If true, then output any MSS, window scaling, and SACK options
 present on TCP packets. Defaults to false.
-* TCP&#95;WINDOW — Boolean. If true, then output each TCP packet's window field. Defaults to
+* TCP&#95;WINDOW —
+Boolean. If true, then output each TCP packet's window field. Defaults to
 false.
-* IP&#95;ID — Boolean. If true, then output packets' IP IDs. Defaults to false.
-* MINCOUNT — Unsigned. Generate output only for flows with at least MINCOUNT packets.
+* IP&#95;ID —
+Boolean. If true, then output packets' IP IDs. Defaults to false.
+* MINCOUNT —
+Unsigned. Generate output only for flows with at least MINCOUNT packets.
 Defaults to 0 (output all flows).
 
 

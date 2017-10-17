@@ -31,14 +31,18 @@ If you want to add a full Ethernet 802.1Q header, use [EtherVLANEncap](EtherVLAN
 
 Keyword arguments are:
 
-* VLAN&#95;ID — The VLAN ID, a number between 0 and 0xFFF.  Exactly one of VLAN&#95;ID and
+* VLAN&#95;ID —
+The VLAN ID, a number between 0 and 0xFFF.  Exactly one of VLAN&#95;ID and
 VLAN&#95;TCI must be set.  Note that VLAN IDs 0 and 0xFFF are reserved in 802.1Q.
-* VLAN&#95;PCP — The VLAN Priority Code Point, a number between 0 and 7.  Defaults to 0.
-* NATIVE&#95;VLAN — The native VLAN, a number between -1 and 0xFFF.  If the output VLAN ID equals
+* VLAN&#95;PCP —
+The VLAN Priority Code Point, a number between 0 and 7.  Defaults to 0.
+* NATIVE&#95;VLAN —
+The native VLAN, a number between -1 and 0xFFF.  If the output VLAN ID equals
 NATIVE&#95;VLAN, then the output packet is encapsulated in a conventional Ethernet
 header, rather than an 802.1Q header (i.e., the shim header is not added).
 Set to -1 for no native VLAN.  Defaults to 0.
-* ETHERTYPE — Specifies the ethertype designating VLAN encapsulated packets. The default is
+* ETHERTYPE —
+Specifies the ethertype designating VLAN encapsulated packets. The default is
 0x8100 (standard 802.1Q customer VLANs); other useful values are 0x88a8 (for
 802.1ad service VLANs, aka QinQ) and 0x9100 (old non-standard VLANs).
 

@@ -39,42 +39,49 @@ Keyword arguments are:
 
     
 
-* BYTES — Boolean. If true, then count bytes, not packets. Default is false.
-* IP&#95;BYTES — Boolean. If true, then do not count bytes from the link header. Default is
+* BYTES —
+Boolean. If true, then count bytes, not packets. Default is false.
+* IP&#95;BYTES —
+Boolean. If true, then do not count bytes from the link header. Default is
 false.
-* MULTIPACKET — Boolean. If true, and BYTES is false, then use packets' packet count
+* MULTIPACKET —
+Boolean. If true, and BYTES is false, then use packets' packet count
 annotations to add to the number of packets seen. Elements like
 [FromIPSummaryDump](FromIPSummaryDump) set this annotation. Default is true.
-* EXTRA&#95;LENGTH — Boolean. If true, and BYTES is true, then include packets' extra length
+* EXTRA&#95;LENGTH —
+Boolean. If true, and BYTES is true, then include packets' extra length
 annotations in the byte counts. Elements like [FromDump](FromDump) set this annotation.
 Default is true.
-* AGGREGATE&#95;STOP — Unsigned. Stop the router once <em>N</em> distinct aggregates have been seen.
+* AGGREGATE&#95;STOP —
+Unsigned. Stop the router once <em>N</em> distinct aggregates have been seen.
 Default is never to stop.
-* AGGREGATE&#95;FREEZE — Unsigned. Freeze the AggregateCounter once <em>N</em> distinct aggregates have been
+* AGGREGATE&#95;FREEZE —
+Unsigned. Freeze the AggregateCounter once <em>N</em> distinct aggregates have been
 seen. Default is never to freeze.
 
-* AGGREGATE&#95;CALL
-
+* AGGREGATE&#95;CALL —
     Argument is '<em>N</em> <em>HANDLER</em> &#91;<em>VALUE</em>&#93;'. Call the given write handler, with
     the supplied value, once <em>N</em> distinct aggregates have been seen.
     
     The three AGGREGATE keywords are mutually exclusive. Supply at most one of
     them.
 
-* COUNT&#95;STOP — Unsigned. Stop the router once the total count (of bytes or packets) has
+* COUNT&#95;STOP —
+Unsigned. Stop the router once the total count (of bytes or packets) has
 reached or exceeded <em>N</em>. Default is never to stop.
-* COUNT&#95;FREEZE — Unsigned. Freeze the AggregateCounter once the total count has reached or
+* COUNT&#95;FREEZE —
+Unsigned. Freeze the AggregateCounter once the total count has reached or
 exceeded <em>N</em>. Default is never to freeze.
 
-* COUNT&#95;CALL
-
+* COUNT&#95;CALL —
     Argument is '<em>N</em> <em>HANDLER</em> &#91;<em>VALUE</em>&#93;'. Call the given write handler, with
     the supplied value, once the total count has reached or exceeded <em>N</em>.
     
     The three COUNT keywords are mutually exclusive. Supply at most one of
     them.
 
-* BANNER — String. This banner is written to the head of any output file. It should
+* BANNER —
+String. This banner is written to the head of any output file. It should
 probably begin with a comment character, like '!' or '&#35;'. Default is empty.
 
 
@@ -110,14 +117,16 @@ ELEMENT HANDLERS
     containing all current data to the specified filename. The format is as in
     <code>write&#95;text&#95;file</code>, except that aggregate IDs are printed as IP addresses.
 
-* <strong>freeze</strong> (read/write) — Returns or sets the AggregateCounter's frozen state, which is 'true' or
+* <strong>freeze</strong> (read/write) —
+Returns or sets the AggregateCounter's frozen state, which is 'true' or
 'false'. AggregateCounter starts off unfrozen.
-* <strong>active</strong> (read/write) — Returns or sets the AggregateCounter's active state. When AggregateCounter is
+* <strong>active</strong> (read/write) —
+Returns or sets the AggregateCounter's active state. When AggregateCounter is
 inactive ('false'), it does not record information about any packets that
 pass. It starts out active.
-* <strong>stop</strong> (write-only) — When any value is written to this handler, AggregateCounter sets 'active' to
+* <strong>stop</strong> (write-only) —
+When any value is written to this handler, AggregateCounter sets 'active' to
 false and additionally stops the driver.
-
 * <strong>counts&#95;pdf</strong> (write-only)
 
     When any value is written to this handler, AggregateCounter will recalculate
@@ -127,18 +136,18 @@ false and additionally stops the driver.
     multiset containing all aggregate counts, then stores each count as an
     aggregate, with its number of occurrences in the multiset as its count.
 
-* <strong>banner</strong> (read/write) — Returns or sets the BANNER setting.
-
+* <strong>banner</strong> (read/write) —
+Returns or sets the BANNER setting.
 * <strong>aggregate&#95;call</strong> (read/write)
 
     Returns or sets the AGGREGATE&#95;CALL setting.
-
 
 * <strong>count&#95;call</strong> (read/write)
 
     Returns or sets the COUNT&#95;CALL setting.
 
-* <strong>nagg</strong> (read-only) — Returns the number of aggregates that have been seen so far.
+* <strong>nagg</strong> (read-only) —
+Returns the number of aggregates that have been seen so far.
 
 
 

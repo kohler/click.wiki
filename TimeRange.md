@@ -25,7 +25,8 @@ Keyword arguments are:
 
     
 
-* SIMPLE — Boolean. If true, then packets arrive at TimeRange with monotonically
+* SIMPLE —
+Boolean. If true, then packets arrive at TimeRange with monotonically
 increasing timestamps. Default is false.
 
 
@@ -38,12 +39,17 @@ ELEMENT HANDLERS
 
     
 
-* <strong>first</strong> (read-only) — Returns the earliest timestamp observed, or "0.0" if no packets have passed.
-* <strong>last</strong> (read-only) — Returns the latest timestamp observed, or "0.0" if no packets have passed.
-* <strong>range</strong> (read-only) — Returns the earliest and latest timestamps observed, separated by a space.
-* <strong>interval</strong> (read-only) — Returns the difference between the earliest and latest timestamps observed,
+* <strong>first</strong> (read-only) —
+Returns the earliest timestamp observed, or "0.0" if no packets have passed.
+* <strong>last</strong> (read-only) —
+Returns the latest timestamp observed, or "0.0" if no packets have passed.
+* <strong>range</strong> (read-only) —
+Returns the earliest and latest timestamps observed, separated by a space.
+* <strong>interval</strong> (read-only) —
+Returns the difference between the earliest and latest timestamps observed,
 in seconds.
-* <strong>reset</strong> (write-only) — Clears the stored range. Future packets will accumulate a new range.
+* <strong>reset</strong> (write-only) —
+Clears the stored range. Future packets will accumulate a new range.
 
 
 

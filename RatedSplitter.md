@@ -50,10 +50,13 @@ Keyword arguments are:
 
     
 
-* RATE — Integer.  Token bucket fill rate in packets per second.
-* BURST&#95;DURATION — Time.  If specified, the capacity of the token bucket is calculated as
+* RATE —
+Integer.  Token bucket fill rate in packets per second.
+* BURST&#95;DURATION —
+Time.  If specified, the capacity of the token bucket is calculated as
 rate &#42; burst&#95;duration.
-* BURST&#95;SIZE — Integer.  If specified, the capacity of the token bucket is set to this
+* BURST&#95;SIZE —
+Integer.  If specified, the capacity of the token bucket is set to this
 value.
 
 
@@ -66,7 +69,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>rate</strong> (read/write) — rate of splitting
+* <strong>rate</strong> (read/write) —
+rate of splitting
 
 
 

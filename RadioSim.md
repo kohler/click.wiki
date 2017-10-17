@@ -37,7 +37,8 @@ Keyword:
 
     
 
-* USE&#95;XY — Boolean.  Defaults to false.  Use x,y coordinates in metres instead
+* USE&#95;XY —
+Boolean.  Defaults to false.  Use x,y coordinates in metres instead
 of lat,lon in degrees.  lat is treated as x, and lon is treated as
 y.
 

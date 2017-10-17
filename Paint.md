@@ -31,7 +31,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>color</strong> (read/write) — Get/set the color to paint.
+* <strong>color</strong> (read/write) —
+Get/set the color to paint.
 
 
 

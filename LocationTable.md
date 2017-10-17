@@ -32,9 +32,11 @@ ELEMENT HANDLERS
 
     
 
-* <strong>loc</strong> (write) — Sets a specified node's location
+* <strong>loc</strong> (write) —
+Sets a specified node's location
 information, in this format: &#96;&#96;ip lat lon error''.
-* <strong>table</strong> (read) — Returns the whole table, each line of the form &#96;&#96;ip lat lon error''
+* <strong>table</strong> (read) —
+Returns the whole table, each line of the form &#96;&#96;ip lat lon error''
 
 
 

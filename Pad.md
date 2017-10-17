@@ -28,7 +28,8 @@ Keyword arguments are:
 
     
 
-* ZERO — Boolean. If true, then set added packet data to zero; if false, then
+* ZERO —
+Boolean. If true, then set added packet data to zero; if false, then
 additional packet data is left uninitialized (which might be a security
 problem). Default is true.
 

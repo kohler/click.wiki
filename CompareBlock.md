@@ -51,7 +51,8 @@ ELEMENT HANDLERS
 
     value of REV&#95;WEIGHT
 
-* <strong>thresh</strong> (read/write) — value of THRESH
+* <strong>thresh</strong> (read/write) —
+value of THRESH
 
 
 

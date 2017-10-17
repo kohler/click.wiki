@@ -22,11 +22,14 @@ This can be useful for benchmarking.
 
     
 
-* LIMIT — Unsigned.  NullTask will schedule itself at most LIMIT times.  0 means
+* LIMIT —
+Unsigned.  NullTask will schedule itself at most LIMIT times.  0 means
 forever.  Default is 0.
-* STOP — Boolean.  If true, NullTask will stop the driver when LIMIT is
+* STOP —
+Boolean.  If true, NullTask will stop the driver when LIMIT is
 reached.  Default is false.
-* ACTIVE — Boolean.  If false, NullTask will not schedule itself at initialization time.
+* ACTIVE —
+Boolean.  If false, NullTask will not schedule itself at initialization time.
 Use the <code>scheduled</code> write handler to schedule the task later.  Default is
 true.
 
@@ -40,8 +43,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>count</strong> (read-only) — Returns the number of times the element has been scheduled.
-* <strong>reset</strong> (write-only) — Resets the count to 0.
+* <strong>count</strong> (read-only) —
+Returns the number of times the element has been scheduled.
+* <strong>reset</strong> (write-only) —
+Resets the count to 0.
 
 
 

@@ -28,15 +28,14 @@ IPClassifier understands are:
 
     
 
-* <strong>ip proto PROTO</strong> — PROTO is an IP protocol name (see below) or a valid IP protocol number.
+* <strong>ip proto PROTO</strong> —
+PROTO is an IP protocol name (see below) or a valid IP protocol number.
 Matches packets of the given protocol.
-
 * <strong>&#91;SRCORDST&#93; host IPADDR</strong>
 
     IPADDR is an IP address and SRCORDST is 'src', 'dst', 'src or dst', or 'src
     and dst'. (If SRCORDST is missing, 'src or dst' is assumed.) Matches
     packets sent to and/or from the given address.
-
 
 * <strong>&#91;SRCORDST&#93; net NETADDR</strong>
 
@@ -44,55 +43,66 @@ Matches packets of the given protocol.
     'IPADDR mask MASK') and SRCORDST is as above. Matches packets sent to
     and/or from the given network.
 
-
 * <strong>&#91;SRCORDST&#93; &#91;tcp | udp&#93; port PORT</strong>
 
     PORT is a TCP or UDP port name (see below) or number and SRCORDST is as
     above. Matches packets sent to and/or from the given TCP or UDP port. If
     you leave out 'tcp' or 'udp', then either TCP or UDP is accepted.
 
-* <strong>ip vers VERSION</strong> — VERSION is a value between 0 and 15. Matches IP packets with the given
+* <strong>ip vers VERSION</strong> —
+VERSION is a value between 0 and 15. Matches IP packets with the given
 version.
-* <strong>ip hl HL</strong> — HL is a value between 0 and 15. Matches IP packets with the given header
+* <strong>ip hl HL</strong> —
+HL is a value between 0 and 15. Matches IP packets with the given header
 length.
-* <strong>ip id ID</strong> — ID is a value between 0 and 65535. Matches IP packets with the given IP ID.
-* <strong>ip tos TOS</strong> — TOS is a value between 0 and 255. Matches IP packets with the given TOS
+* <strong>ip id ID</strong> —
+ID is a value between 0 and 65535. Matches IP packets with the given IP ID.
+* <strong>ip tos TOS</strong> —
+TOS is a value between 0 and 255. Matches IP packets with the given TOS
 value.
-* <strong>ip dscp DSCP</strong> — DSCP is a value between 0 and 63. Matches IP packets with the given DSCP
+* <strong>ip dscp DSCP</strong> —
+DSCP is a value between 0 and 63. Matches IP packets with the given DSCP
 value (the upper 6 bits of TOS).
-* <strong>ip ect</strong> — Matches IP packets with ECN Capable Transport turned on.
-* <strong>ip ce</strong> — Matches IP packets with ECN Congestion Experienced set.
-* <strong>ip ttl TTL</strong> — TTL is a value between 0 and 255. Matches IP packets with the given TTL value.
-* <strong>ip frag</strong> — Matches fragmented IP packets (that is, packets with the more-fragments bit
+* <strong>ip ect</strong> —
+Matches IP packets with ECN Capable Transport turned on.
+* <strong>ip ce</strong> —
+Matches IP packets with ECN Congestion Experienced set.
+* <strong>ip ttl TTL</strong> —
+TTL is a value between 0 and 255. Matches IP packets with the given TTL value.
+* <strong>ip frag</strong> —
+Matches fragmented IP packets (that is, packets with the more-fragments bit
 set and/or a nonzero fragment offset).
-* <strong>ip unfrag</strong> — Equivalent to 'not ip frag'.
-* <strong>tcp opt TCPOPT</strong> — TCPOPT is a TCP option name (see below). Matches TCP packets with the given
+* <strong>ip unfrag</strong> —
+Equivalent to 'not ip frag'.
+* <strong>tcp opt TCPOPT</strong> —
+TCPOPT is a TCP option name (see below). Matches TCP packets with the given
 option.
-* <strong>tcp win TCPWIN</strong> — TCPWIN is a TCP receive window length. Matches TCP packets with the given
+* <strong>tcp win TCPWIN</strong> —
+TCPWIN is a TCP receive window length. Matches TCP packets with the given
 window length. Note that window scaling is not applied.
-* <strong>icmp type TYPE</strong> — TYPE is a value between 0 and 255 or an ICMP type name (see below). Matches
+* <strong>icmp type TYPE</strong> —
+TYPE is a value between 0 and 255 or an ICMP type name (see below). Matches
 ICMP packets with the given ICMP type.
-
 * <strong>ip&#91;POS:LEN&#93; VALUE</strong>
 
     Matches packets whose IP header field starting at byte position POS, and going
     on for LEN bytes, equals VALUE.  You can say <strong>ip&#91;POS&#93;</strong> instead of
     <strong>ip&#91;POS:1&#93;</strong>.
 
-
 * <strong>transp&#91;POS:LEN&#93; VALUE</strong>
 
     Like <strong>ip&#91;POS:LEN&#93;</strong>, but for transport header fields.  You can also give
     particular transport protocols, such as <strong>tcp&#91;POS:LEN&#93;</strong>.
-
 
 * <strong>&#91;SRCORDST&#93; ether host ETH</strong>
 
     Matches packets whose source and/or destination Ethernet address matches ETH.
     The packet's MAC header annotation must be set.
 
-* <strong>true</strong> — Matches every packet.
-* <strong>false</strong> — Matches no packets.
+* <strong>true</strong> —
+Matches every packet.
+* <strong>false</strong> —
+Matches no packets.
 
 These primitives can be combined with the connectives 'and', 'or', and 'not'
 (synonyms '&#38;&#38;', '||', and '!'), with the ternary operator '?:' (the colon
@@ -195,11 +205,13 @@ ELEMENT HANDLERS
 
     
 
-* <strong>program</strong> (read-only) — Returns a human-readable definition of the program the IPClassifier element
+* <strong>program</strong> (read-only) —
+Returns a human-readable definition of the program the IPClassifier element
 is using to classify packets. At each step in the program, four bytes
 of packet data are ANDed with a mask and compared against four bytes of
 classifier pattern.
-* <strong>pattern0</strong> (read/write) — Returns or sets the element's pattern 0. There are as many <code>pattern</code>
+* <strong>pattern0</strong> (read/write) —
+Returns or sets the element's pattern 0. There are as many <code>pattern</code>
 handlers as there are output ports.
 
 

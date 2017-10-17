@@ -35,22 +35,29 @@ Keyword arguments determine how often stale mappings should be removed.
 
     
 
-* TCP&#95;TIMEOUT <em>time</em> — Time out TCP connections every <em>time</em> seconds. Default is 24 hours. This
+* TCP&#95;TIMEOUT <em>time</em> —
+Time out TCP connections every <em>time</em> seconds. Default is 24 hours. This
 timeout applies to TCP connections for which payload data has been seen
 flowing in both directions.
-* TCP&#95;DONE&#95;TIMEOUT <em>time</em> — Time out completed TCP connections every <em>time</em> seconds. Default is 4
+* TCP&#95;DONE&#95;TIMEOUT <em>time</em> —
+Time out completed TCP connections every <em>time</em> seconds. Default is 4
 minutes. FIN and RST flags mark TCP connections as complete.
-* TCP&#95;NODATA&#95;TIMEOUT <em>time</em> — Time out non-bidirectional TCP connections every <em>time</em> seconds. Default is 5
+* TCP&#95;NODATA&#95;TIMEOUT <em>time</em> —
+Time out non-bidirectional TCP connections every <em>time</em> seconds. Default is 5
 minutes. A non-bidirectional TCP connection is one in which payload data
 hasn't been seen in at least one direction.
-* TCP&#95;GUARANTEE <em>time</em> — Preserve each TCP connection mapping for at least <em>time</em> seconds after each
+* TCP&#95;GUARANTEE <em>time</em> —
+Preserve each TCP connection mapping for at least <em>time</em> seconds after each
 successfully processed packet. Defaults to 5 seconds. Incoming flows are
 dropped if an TCPRewriter's mapping table is full of guaranteed flows.
-* REAP&#95;INTERVAL <em>time</em> — Reap timed-out connections every <em>time</em> seconds. Default is 15 minutes.
-* MAPPING&#95;CAPACITY <em>capacity</em> — Set the maximum number of mappings this rewriter can hold to <em>capacity</em>.
+* REAP&#95;INTERVAL <em>time</em> —
+Reap timed-out connections every <em>time</em> seconds. Default is 15 minutes.
+* MAPPING&#95;CAPACITY <em>capacity</em> —
+Set the maximum number of mappings this rewriter can hold to <em>capacity</em>.
 <em>Capacity</em> can either be an integer or the name of another rewriter-like
 element, in which case this element will share the other element's capacity.
-* DST&#95;ANNO — Boolean. If true, then set the destination IP address annotation on passing
+* DST&#95;ANNO —
+Boolean. If true, then set the destination IP address annotation on passing
 packets to the rewritten destination address. Default is true.
 
 
@@ -63,11 +70,11 @@ ELEMENT HANDLERS
 
     
 
-* <strong>table</strong> (read-only) — Returns a human-readable description of the TCPRewriter's current mapping
+* <strong>table</strong> (read-only) —
+Returns a human-readable description of the TCPRewriter's current mapping
 table.
 
-* <strong>lookup</strong> (read)
-
+* <strong>lookup</strong> (read) —
     Takes a flow as a space-separated
             saddr sport daddr dport
     and attempts to find a forward mapping for that flow. If found, rewrites the

@@ -31,7 +31,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>switch</strong> (read/write) — Return or set the INPUT parameter.
+* <strong>switch</strong> (read/write) —
+Return or set the INPUT parameter.
 
 
 

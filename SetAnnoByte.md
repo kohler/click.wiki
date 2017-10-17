@@ -30,8 +30,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>anno</strong> (read-only) — Returns ANNO as an integer offset
-* <strong>value</strong> (read/write) — Returns or sets VALUE
+* <strong>anno</strong> (read-only) —
+Returns ANNO as an integer offset
+* <strong>value</strong> (read/write) —
+Returns or sets VALUE
 
 
 

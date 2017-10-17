@@ -30,16 +30,22 @@ Keyword arguments are:
 
     
 
-* TTL — Byte. The IP header's time-to-live field. Default is 250.
-* DSCP — Number between 0 and 63. The IP header's DSCP value. Default is 0.
-* ECT — Boolean or "2". If true, sets the IP header's ECN bits to ECN Capable
+* TTL —
+Byte. The IP header's time-to-live field. Default is 250.
+* DSCP —
+Number between 0 and 63. The IP header's DSCP value. Default is 0.
+* ECT —
+Boolean or "2". If true, sets the IP header's ECN bits to ECN Capable
 Transport. If "true", "1" or "yes", sets the ECN bits to 1; but if "2", sets
 them to 2. Default is false.
-* CE — Boolean. If true, sets the IP header's ECN bits to 3 (Congestion Experienced).
+* CE —
+Boolean. If true, sets the IP header's ECN bits to 3 (Congestion Experienced).
 Default is false.
-* TOS — Byte. The IP header's TOS value. Default is 0. If you specify TOS, you may not
+* TOS —
+Byte. The IP header's TOS value. Default is 0. If you specify TOS, you may not
 specify DSCP, ECT, or CE.
-* DF — Boolean. If true, sets the IP header's Don't Fragment bit to 1. Default is
+* DF —
+Boolean. If true, sets the IP header's Don't Fragment bit to 1. Default is
 false.
 
 The [StripIPHeader](StripIPHeader) element can be used by the receiver to get rid
@@ -63,8 +69,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>src</strong> (read/write) — Returns or sets the SRC parameter.
-* <strong>dst</strong> (read/write) — Returns or sets the DST parameter.
+* <strong>src</strong> (read/write) —
+Returns or sets the SRC parameter.
+* <strong>dst</strong> (read/write) —
+Returns or sets the DST parameter.
 
 
 

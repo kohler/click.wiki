@@ -39,7 +39,8 @@ Keyword arguments are:
 
     
 
-* CLASS — Integer. Preserve some "class" information from input IP addresses. If CLASS
+* CLASS —
+Integer. Preserve some "class" information from input IP addresses. If CLASS
 is 1, then class A is preserved: an output address is in class A if and only
 if the corresponding input address was in class A. If CLASS is 2, then class B
 is preserved as well. CLASS 3 preserves classes A, B, and C, and CLASS 4
@@ -47,8 +48,7 @@ preserves classes A, B, C, and D. The CLASS flag works by preserving leading
 one bits; higher CLASSes, up to 32, preserve more one bits. Default CLASS is 0
 (no preservation).
 
-* PRESERVE&#95;8
-
+* PRESERVE&#95;8 —
     Space-separated list of integers. Preserve the listed 8-bit prefixes. For
     example, with 'PRESERVE&#95;8 18', an output address is in the network 18.0.0.0/8
     if and only if the input address was in that network. Default is empty.

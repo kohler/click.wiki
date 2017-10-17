@@ -31,13 +31,12 @@ ELEMENT HANDLERS
 
     
 
-* <strong>switch</strong> (read/write) — Return or set the OUTPUT parameter.
-
+* <strong>switch</strong> (read/write) —
+Return or set the OUTPUT parameter.
 * <strong>CLICK&#95;LLRPC&#95;GET&#95;SWITCH</strong> (llrpc)
 
     Argument is a pointer to an integer, in which the Switch's K parameter is
     stored.
-
 
 * <strong>CLICK&#95;LLRPC&#95;SET&#95;SWITCH</strong> (llrpc)
 

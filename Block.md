@@ -47,7 +47,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>thresh</strong> (read/write) — value of THRESH
+* <strong>thresh</strong> (read/write) —
+value of THRESH
 
 
 

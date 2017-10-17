@@ -62,24 +62,33 @@ Keywords are:
 
     
 
-* TRACEINFO — Filename. If provided, output information about each flow to that filename in
+* TRACEINFO —
+Filename. If provided, output information about each flow to that filename in
 an XML format. Only available at userlevel.
-* SOURCE — Element. If provided, the results of that element's '<code>filename</code>' and
+* SOURCE —
+Element. If provided, the results of that element's '<code>filename</code>' and
 '<code>packet&#95;filepos</code>' read handlers will be recorded in the TRACEINFO dump. (It
 is not an error if the element doesn't have those handlers.) The
 '<code>packet&#95;filepos</code>' results may be particularly useful, since a reader can use
 those results to skip ahead through a trace file. Only available at userlevel.
-* TCP&#95;TIMEOUT — The timeout for active TCP flows, in seconds. Default is 24 hours.
-* TCP&#95;DONE&#95;TIMEOUT — The timeout for completed TCP flows, in seconds. A completed TCP flow has seen
+* TCP&#95;TIMEOUT —
+The timeout for active TCP flows, in seconds. Default is 24 hours.
+* TCP&#95;DONE&#95;TIMEOUT —
+The timeout for completed TCP flows, in seconds. A completed TCP flow has seen
 FIN flags on both subflows. Default is 30 seconds.
-* UDP&#95;TIMEOUT — The timeout for UDP connections, in seconds. Default is 1 minute.
-* FRAGMENT&#95;TIMEOUT — The timeout for fragments, in seconds, Default is 30 seconds.
-* REAP — The garbage collection interval. Default is 20 minutes of packet time.
-* ICMP — Boolean. If true, then mark ICMP errors relating to a connection with an
+* UDP&#95;TIMEOUT —
+The timeout for UDP connections, in seconds. Default is 1 minute.
+* FRAGMENT&#95;TIMEOUT —
+The timeout for fragments, in seconds, Default is 30 seconds.
+* REAP —
+The garbage collection interval. Default is 20 minutes of packet time.
+* ICMP —
+Boolean. If true, then mark ICMP errors relating to a connection with an
 aggregate annotation corresponding to that connection. ICMP error packets get
 paint annotations equal to 2 plus the paint color of the encapsulated packet.
 Default is false.
-* FRAGMENTS — Boolean. If true, then try to assign aggregate annotations to all fragments.
+* FRAGMENTS —
+Boolean. If true, then try to assign aggregate annotations to all fragments.
 May only be set to true if AggregateIPFlows is running in a push context.
 Default is true in a push context and false in a pull context.
 
@@ -94,7 +103,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>clear</strong> (write-only) — Clears all flow information. Future packets will get new aggregate annotation
+* <strong>clear</strong> (write-only) —
+Clears all flow information. Future packets will get new aggregate annotation
 values. This may cause packets to be emitted if FRAGMENTS is true.
 
 

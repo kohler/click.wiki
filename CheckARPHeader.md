@@ -31,10 +31,13 @@ Keyword arguments are:
 
     
 
-* OFFSET — Unsigned integer. Byte position at which the ARP header begins. Default is 0.
-* VERBOSE — Boolean. If it is true, then a message will be printed for every erroneous
+* OFFSET —
+Unsigned integer. Byte position at which the ARP header begins. Default is 0.
+* VERBOSE —
+Boolean. If it is true, then a message will be printed for every erroneous
 packet, rather than just the first. False by default.
-* DETAILS — Boolean. If it is true, then CheckARPHeader will maintain detailed counts of
+* DETAILS —
+Boolean. If it is true, then CheckARPHeader will maintain detailed counts of
 how many packets were dropped for each possible reason, accessible through the
 <code>drop&#95;details</code> handler. False by default.
 
@@ -54,8 +57,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>drops</strong> (read-only) — Returns the number of incorrect packets CheckARPHeader has seen.
-
+* <strong>drops</strong> (read-only) —
+Returns the number of incorrect packets CheckARPHeader has seen.
 * <strong>drop&#95;details</strong> (read-only)
 
     Returns a text file showing how many erroneous packets CheckARPHeader has seen,

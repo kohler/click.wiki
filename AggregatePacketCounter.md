@@ -32,7 +32,8 @@ Keyword arguments are:
 
     
 
-* ANNO — Annotation name.  Defines which packet number annotation to examine.  Normal
+* ANNO —
+Annotation name.  Defines which packet number annotation to examine.  Normal
 choices are PACKET&#95;NUMBER, SEQUENCE&#95;NUMBER, or NONE (do not examine any
 annotation), but any 4-byte annotation may be used.  By default, the
 PACKET&#95;NUMBER annotation is used.
@@ -47,13 +48,12 @@ ELEMENT HANDLERS
 
     
 
-* <strong>count</strong> (read-only) — Returns the total number of packets seen.
-
+* <strong>count</strong> (read-only) —
+Returns the total number of packets seen.
 * <strong>received <em>AGG</em></strong> (read-only)
 
     Returns a newline-separated list of packet numbers in aggregate <em>AGG</em> that
     were received on any input.
-
 
 * <strong>undelivered <em>AGG</em></strong> (read-only)
 
@@ -61,7 +61,8 @@ ELEMENT HANDLERS
     were received on input 0, but not received on input 1.  Only available if the
     element has at least two inputs.
 
-* <strong>clear</strong> (write-only) — Resets all counts to zero.
+* <strong>clear</strong> (write-only) —
+Resets all counts to zero.
 
 
 

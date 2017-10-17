@@ -34,11 +34,13 @@ Keywords are:
 
     
 
-* TIMEOUT — The timeout for active address pairs, in seconds.  Default is no timeout
+* TIMEOUT —
+The timeout for active address pairs, in seconds.  Default is no timeout
 (address pairs never expire).  If a timeout is specified, then information
 about an address pair is forgotten after that timeout passes; if the address
 pair occurs again later, it will get a new aggregate annotation.
-* REAP — The garbage collection interval. Default is 20 minutes of packet time.
+* REAP —
+The garbage collection interval. Default is 20 minutes of packet time.
 
 AggregateIPAddrPair is an AggregateNotifier, so AggregateListeners can request
 notifications when new aggregates are created and old ones are deleted.
@@ -51,7 +53,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>clear</strong> (write-only) — Clears all flow information.  Future packets will get new aggregate annotation
+* <strong>clear</strong> (write-only) —
+Clears all flow information.  Future packets will get new aggregate annotation
 values.
 
 

@@ -22,10 +22,12 @@ This can be useful for benchmarking.
 
     
 
-* ACTIVE — Boolean.  If false, HandlerTask will not schedule itself at initialization
+* ACTIVE —
+Boolean.  If false, HandlerTask will not schedule itself at initialization
 time.  Use the <code>scheduled</code> write handler to schedule the task later.  Default
 is true.
-* RESCHEDULE — Boolean.  If true, HandlerTask will reschedule itself each time it runs.
+* RESCHEDULE —
+Boolean.  If true, HandlerTask will reschedule itself each time it runs.
 Default is false.
 
 
@@ -38,7 +40,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>count</strong> (read-only) — Returns the number of times the element has been scheduled.
+* <strong>count</strong> (read-only) —
+Returns the number of times the element has been scheduled.
 
 
 

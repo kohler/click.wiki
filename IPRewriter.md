@@ -44,11 +44,12 @@ INPUTSPEC handle input packets as follows:
 
     
 
-* 'drop' or 'discard' — Discards input packets.
-* 'pass OUTPUT' — Sends input packets to output port OUTPUT.  No mappings are installed.
+* 'drop' or 'discard' —
+Discards input packets.
+* 'pass OUTPUT' —
+Sends input packets to output port OUTPUT.  No mappings are installed.
 
-* 'keep FOUTPUT ROUTPUT'
-
+* 'keep FOUTPUT ROUTPUT' —
     Installs mappings that preserve the input packet's flow ID.  Specifically,
     given an input packet with flow ID (SA, SP, DA, DP, PROTO), two mappings are
     installed:
@@ -57,7 +58,6 @@ INPUTSPEC handle input packets as follows:
             (DA, DP, SA, SP, PROTO) => (DA, DP, SA, SP) [*ROUTPUT]
     Thus, the input packet is emitted on output port FOUTPUT unchanged, and
     packets from the reply flow are emitted on output port ROUTPUT unchanged.
-
 
 
 * 'pattern SADDR SPORT DADDR DPORT FOUTPUT ROUTPUT'
@@ -86,9 +86,11 @@ INPUTSPEC handle input packets as follows:
     ROUTPUT.
 
 
-* 'pattern PATNAME FOUTPUT ROUTPUT' — Like 'pattern' above, but refers to named patterns defined by an
+* 'pattern PATNAME FOUTPUT ROUTPUT' —
+Like 'pattern' above, but refers to named patterns defined by an
 [IPRewriterPatterns](IPRewriterPatterns) element.
-* 'ELEMENTNAME' — Creates mappings according to instructions from the element ELEMENTNAME.  This
+* 'ELEMENTNAME' —
+Creates mappings according to instructions from the element ELEMENTNAME.  This
 element must implement the IPMapper interface.  One example mapper is
 [RoundRobinIPMapper](RoundRobinIPMapper).
 
@@ -103,20 +105,24 @@ Keyword arguments determine how often stale mappings should be removed.
 
     
 
-* TCP&#95;TIMEOUT <em>time</em> — Time out TCP connections every <em>time</em> seconds. Defaults to 24 hours. This
+* TCP&#95;TIMEOUT <em>time</em> —
+Time out TCP connections every <em>time</em> seconds. Defaults to 24 hours. This
 timeout applies to TCP connections for which payload data has been seen
 flowing in both directions.
-* TCP&#95;DONE&#95;TIMEOUT <em>time</em> — Time out completed TCP connections every <em>time</em> seconds. Defaults to 4
+* TCP&#95;DONE&#95;TIMEOUT <em>time</em> —
+Time out completed TCP connections every <em>time</em> seconds. Defaults to 4
 minutes. FIN and RST flags mark TCP connections as complete.
-* TCP&#95;NODATA&#95;TIMEOUT <em>time</em> — Time out non-bidirectional TCP connections every <em>time</em> seconds. Defaults to
+* TCP&#95;NODATA&#95;TIMEOUT <em>time</em> —
+Time out non-bidirectional TCP connections every <em>time</em> seconds. Defaults to
 5 minutes. A non-bidirectional TCP connection is one in which payload data
 hasn't been seen in at least one direction. This should generally be larger
 than TCP&#95;DONE&#95;TIMEOUT.
-* TCP&#95;GUARANTEE <em>time</em> — Preserve each TCP connection mapping for at least <em>time</em> seconds after each
+* TCP&#95;GUARANTEE <em>time</em> —
+Preserve each TCP connection mapping for at least <em>time</em> seconds after each
 successfully processed packet. Defaults to 5 seconds. Incoming flows are
 dropped if an IPRewriter's mapping table is full of guaranteed flows.
-* UDP&#95;TIMEOUT <em>time</em> — Time out UDP connections every <em>time</em> seconds. Default is 5 minutes.
-
+* UDP&#95;TIMEOUT <em>time</em> —
+Time out UDP connections every <em>time</em> seconds. Default is 5 minutes.
 * UDP&#95;STREAMING&#95;TIMEOUT <em>time</em>
 
     Timeout UDP streaming connections every <em>time</em> seconds. A "streaming"
@@ -124,12 +130,16 @@ dropped if an IPRewriter's mapping table is full of guaranteed flows.
     packets and at least one packet in each direction. Default is the UDP&#95;TIMEOUT
     setting.
 
-* UDP&#95;GUARANTEE <em>time</em> — UDP connection mappings are guaranteed to exist for <em>time</em> seconds after each successfully processed packet. Defaults to 5 seconds.
-* REAP&#95;INTERVAL <em>time</em> — Reap timed-out connections every <em>time</em> seconds. Default is 15 minutes.
-* MAPPING&#95;CAPACITY <em>capacity</em> — Set the maximum number of mappings this rewriter can hold to <em>capacity</em>.
+* UDP&#95;GUARANTEE <em>time</em> —
+UDP connection mappings are guaranteed to exist for <em>time</em> seconds after each successfully processed packet. Defaults to 5 seconds.
+* REAP&#95;INTERVAL <em>time</em> —
+Reap timed-out connections every <em>time</em> seconds. Default is 15 minutes.
+* MAPPING&#95;CAPACITY <em>capacity</em> —
+Set the maximum number of mappings this rewriter can hold to <em>capacity</em>.
 <em>Capacity</em> can either be an integer or the name of another rewriter-like
 element, in which case this element will share the other element's capacity.
-* DST&#95;ANNO — Boolean. If true, then set the destination IP address annotation on passing
+* DST&#95;ANNO —
+Boolean. If true, then set the destination IP address annotation on passing
 packets to the rewritten destination address. Default is true.
 
 
@@ -152,19 +162,19 @@ ELEMENT HANDLERS
     IPRewriter runs out of source ports, or when a new flow is dropped because the
     IPRewriter is full.
 
-* <strong>size</strong> (read-only) — Returns the number of flows in the flow set.  This is generally the same as
+* <strong>size</strong> (read-only) —
+Returns the number of flows in the flow set.  This is generally the same as
 'table&#95;size', but can be more when several rewriters share a flow set.
-* <strong>capacity</strong> (read/write) — Return or set the capacity of the flow set.  The returned value is two
+* <strong>capacity</strong> (read/write) —
+Return or set the capacity of the flow set.  The returned value is two
 space-separated numbers, where the first is the capacity and the second is the
 short-term flow reservation.  When writing, the short-term reservation can be
 omitted; it is then set to the minimum of 50 and one-eighth the capacity.
-
 * <strong>tcp&#95;table</strong> (read-only)
 
     Returns a human-readable description of the IPRewriter's current TCP mapping
     table. An unparsed mapping includes both directions' output ports; the
     relevant output port is starred.
-
 
 * <strong>udp&#95;table</strong> (read-only)
 
@@ -172,8 +182,7 @@ omitted; it is then set to the minimum of 50 and one-eighth the capacity.
     table.
 
 
-* <strong>tcp&#95;lookup</strong> (read)
-
+* <strong>tcp&#95;lookup</strong> (read) —
     Takes a TCP flow as a space-separated
             saddr sport daddr dport
     and attempts to find a forward mapping for that flow. If found, rewrites the

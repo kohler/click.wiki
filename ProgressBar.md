@@ -34,18 +34,24 @@ Keyword arguments are:
 
     
 
-* FIXED&#95;SIZE — Nonnegative real number. Used as the size when SIZEHANDLER is not supplied.
+* FIXED&#95;SIZE —
+Nonnegative real number. Used as the size when SIZEHANDLER is not supplied.
 Default is no fixed size.
-* BANNER — String. Print this string before the progress bar. For example, this might be
+* BANNER —
+String. Print this string before the progress bar. For example, this might be
 a section of some filename. Default is empty.
-* UPDATE — Time in seconds (millisecond precision). The progress bar updates itself with
+* UPDATE —
+Time in seconds (millisecond precision). The progress bar updates itself with
 this frequency. Default is 1/4 second.
-* ACTIVE — Boolean. The progress bar will not initially display itself if this is false.
+* ACTIVE —
+Boolean. The progress bar will not initially display itself if this is false.
 Default is true.
-* DELAY — Time in seconds (millisecond precision). Don't print a progress bar until at
+* DELAY —
+Time in seconds (millisecond precision). Don't print a progress bar until at
 least DELAY seconds have passed. Use this to avoid trivial progress bars (that
 is, progress bars that immediately go to 100%). Default is no delay.
-* CHECK&#95;STDOUT — Boolean. If true, and the standard output is connected to a terminal, then do
+* CHECK&#95;STDOUT —
+Boolean. If true, and the standard output is connected to a terminal, then do
 not print a progress bar. Default is false.
 
 Only available in user-level processes.
@@ -90,21 +96,26 @@ ELEMENT HANDLERS
     When written, the progress bar changes to indicate that the transfer has
     successfully completed.
 
-* <strong>pos</strong> (read-only) — Returns the progress bar's current position.
-* <strong>size</strong> (read/write) — Returns or sets the progress bar's size value, which is used to compute how
+* <strong>pos</strong> (read-only) —
+Returns the progress bar's current position.
+* <strong>size</strong> (read/write) —
+Returns or sets the progress bar's size value, which is used to compute how
 close the process is to completion.
-* <strong>active</strong> (read/write) — Returns or sets the ACTIVE setting, a Boolean value. An inactive progress bar
+* <strong>active</strong> (read/write) —
+Returns or sets the ACTIVE setting, a Boolean value. An inactive progress bar
 will not redraw itself.
-* <strong>banner</strong> (read/write) — Returns or sets the BANNER string.
-* <strong>poshandler</strong> (read/write) — Returns or sets the read handlers used to read the position, as a
+* <strong>banner</strong> (read/write) —
+Returns or sets the BANNER string.
+* <strong>poshandler</strong> (read/write) —
+Returns or sets the read handlers used to read the position, as a
 space-separated list.
-
 * <strong>sizehandler</strong> (read/write)
 
     Returns or sets the read handlers used to read the size, as a space-separated
     list.
 
-* <strong>reset</strong> (write-only) — When written, resets the progress bar to its initial state: the size is read
+* <strong>reset</strong> (write-only) —
+When written, resets the progress bar to its initial state: the size is read
 again, for example. Also sets ACTIVE to true.
 
 

@@ -26,13 +26,18 @@ Keyword arguments are:
 
     
 
-* DATA — String. Same as the DATA argument.
-* INTERVAL — Time. Same as the INTERVAL argument.
-* LIMIT — Integer. Stops sending after LIMIT packets are generated; but if LIMIT is
+* DATA —
+String. Same as the DATA argument.
+* INTERVAL —
+Time. Same as the INTERVAL argument.
+* LIMIT —
+Integer. Stops sending after LIMIT packets are generated; but if LIMIT is
 negative, sends packets forever.
-* HEADROOM — Unsigned integer. Sets the amount of headroom on generated packets. Default is
+* HEADROOM —
+Unsigned integer. Sets the amount of headroom on generated packets. Default is
 the default packet headroom.
-* STOP — Boolean. If true, then stop the driver once LIMIT packets are sent. Default is
+* STOP —
+Boolean. If true, then stop the driver once LIMIT packets are sent. Default is
 false.
 
 
@@ -53,8 +58,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>data</strong> (read/write) — Returns or sets the DATA parameter.
-* <strong>interval</strong> (read/write) — Returns or sets the INTERVAL parameter.
+* <strong>data</strong> (read/write) —
+Returns or sets the DATA parameter.
+* <strong>interval</strong> (read/write) —
+Returns or sets the INTERVAL parameter.
 
 
 

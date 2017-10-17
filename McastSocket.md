@@ -48,20 +48,26 @@ Keyword arguments are:
 
     
 
-* LOOP — Boolean. Whether processes on the local machine (including this one!)
+* LOOP —
+Boolean. Whether processes on the local machine (including this one!)
 should receive copies of the outgoing traffic (IP&#95;MULTICAST&#95;LOOP).
 The default is true.
-* SNAPLEN — Unsigned integer. Maximum length of packets that can be
+* SNAPLEN —
+Unsigned integer. Maximum length of packets that can be
 received. Default is 2048 bytes.
-* SNDBUF — Unsigned integer. Sets the maximum size in bytes of the underlying
+* SNDBUF —
+Unsigned integer. Sets the maximum size in bytes of the underlying
 socket send buffer. The default value is set by the wmem&#95;default
 sysctl and the maximum allowed value is set by the wmem&#95;max sysctl.
-* RCVBUF — Unsigned integer. Sets the maximum size in bytes of the underlying
+* RCVBUF —
+Unsigned integer. Sets the maximum size in bytes of the underlying
 socket receive buffer. The default value is set by the rmem&#95;default
 sysctl and the maximum allowed value is set by the rmem&#95;max sysctl.
-* TIMESTAMP — Boolean. If set, sets the timestamp field on received packets to the
+* TIMESTAMP —
+Boolean. If set, sets the timestamp field on received packets to the
 current time. Default is true.
-* HEADROOM — Integer. Per-packet headroom. Defaults to 28.
+* HEADROOM —
+Integer. Per-packet headroom. Defaults to 28.
 
 
 

@@ -29,8 +29,10 @@ Ordinarily output 1 is connected to an ICMP error packet generator.
 
     
 
-* ACTIVE — Boolean.  If false, do not decrement any packets' TTLs.  Defaults to true.
-* MULTICAST — Boolean.  If false, do not decrement the TTLs for multicast packets.
+* ACTIVE —
+Boolean.  If false, do not decrement any packets' TTLs.  Defaults to true.
+* MULTICAST —
+Boolean.  If false, do not decrement the TTLs for multicast packets.
 Defaults to true.
 
 

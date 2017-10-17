@@ -124,9 +124,11 @@ example, assuming the 'c.count' read handler returns 0:
 
     
 
-* '<code>pause</code> &#91;COUNT&#93;' — Block until the Script element's 'step' handler is called COUNT times.  COUNT
+* '<code>pause</code> &#91;COUNT&#93;' —
+Block until the Script element's 'step' handler is called COUNT times.  COUNT
 defaults to 1.
-* '<code>wait</code> TIME' — Wait for TIME seconds, or until a step, whichever comes first; then go to the
+* '<code>wait</code> TIME' —
+Wait for TIME seconds, or until a step, whichever comes first; then go to the
 next instruction.  TIME has microsecond precision.
 
 
@@ -138,8 +140,8 @@ next instruction.  TIME has microsecond precision.
 
     
 
-* '<code>label</code> LABEL' — Defines a label named LABEL.
-
+* '<code>label</code> LABEL' —
+Defines a label named LABEL.
 * '<code>goto</code> LABEL &#91;CONDITION&#93;'
 
     Transfers control to the named label.  Script elements detect loops; if an
@@ -154,24 +156,26 @@ next instruction.  TIME has microsecond precision.
     '<code>error</code>'.  '<code>goto stop &#91;CONDITION&#93;</code>' ends execution of the script and asks
     the driver to stop, like '<code>stop</code>'.
 
-* '<code>loop</code>' — Transfers control to the first instruction.
-* '<code>end</code>' — End execution of this script.  In signal scripts, '<code>end</code>' causes the script
+* '<code>loop</code>' —
+Transfers control to the first instruction.
+* '<code>end</code>' —
+End execution of this script.  In signal scripts, '<code>end</code>' causes the script
 to be reinstalled as a signal handler.  In packet scripts, '<code>end</code>' emits
 the packet on output 0.  An implicit '<code>end</code>' is executed if execution falls
 off the end of a script.
-* '<code>exit</code>' — End execution of this script.  In signal scripts, '<code>exit</code>' will <em>not</em>
+* '<code>exit</code>' —
+End execution of this script.  In signal scripts, '<code>exit</code>' will <em>not</em>
 reinstall the script as a signal handler.  In packet scripts, '<code>exit</code>' will
 drop the packet.
-* '<code>stop</code>' — End execution of this script as by '<code>end</code>', and additionally ask the driver
+* '<code>stop</code>' —
+End execution of this script as by '<code>end</code>', and additionally ask the driver
 to stop.  (A TYPE DRIVER Script, or [DriverManager](DriverManager) element, can intercept
 this request.)
-
 * '<code>return</code> &#91;VALUE&#93;', '<code>returnq</code> &#91;VALUE&#93;'
 
     End execution of this script.  In passive scripts, VALUE is returned as the
     value of the <code>run</code> handler.  In packet scripts, VALUE is the port on which
     the packet should be emitted.
-
 
 * '<code>error</code> &#91;MSG&#93;', '<code>errorq</code> &#91;MSG&#93;'
 
@@ -195,11 +199,11 @@ are:
 
     
 
-* <code>ACTIVE</code> — The script starts running as soon as the router is initialized. ACTIVE is
+* <code>ACTIVE</code> —
+The script starts running as soon as the router is initialized. ACTIVE is
 the default for Script elements without ports.
 
-* <code>PASSIVE</code>
-
+* <code>PASSIVE</code> —
     The script runs in response to a handler, namely the <code>run</code> handler.
     Passive scripts can help build complex handlers from existing simple ones; for
     example, here's a passive script whose <code>s.run</code> read handler returns the sum
@@ -215,13 +219,13 @@ the default for Script elements without ports.
     arguments.
 
 
-* <code>PACKET</code> — The script runs in response to a packet push or pull event. Within the
+* <code>PACKET</code> —
+The script runs in response to a packet push or pull event. Within the
 script, the <code>$input</code> variable equals the packet input port. The script's
 return value is used as the output port number. PACKET is the default for
 Script elements with ports.
 
-* <code>PROXY</code>
-
+* <code>PROXY</code> —
     The script runs in response to <em>any</em> handler (except Script's predefined
     handlers).  Within the script, the <code>$0</code> variable equals the handler's name,
     and the <code>$write</code> variable is "true" if the handler was called as a write
@@ -246,9 +250,11 @@ Script elements with ports.
     error.
 
 
-* <code>DRIVER</code> — The script manages the Click driver's stop events.  See [DriverManager](DriverManager) for
+* <code>DRIVER</code> —
+The script manages the Click driver's stop events.  See [DriverManager](DriverManager) for
 more information.
-* <code>SIGNAL</code> SIGNO... — User-level only: The script runs in response to the signal(s) specified
+* <code>SIGNAL</code> SIGNO... —
+User-level only: The script runs in response to the signal(s) specified
 by the SIGNO argument(s).  Each SIGNO can be an integer or a signal name, such
 as INT or HUP.  Soon after the driver receives a named signal, this script
 will run.  The signal handler is automatically blocked until the script runs.
@@ -294,17 +300,18 @@ ELEMENT HANDLERS
 
     
 
-* <strong>step</strong> (write-only) — Advance the instruction pointer past the current blocking instruction (<code>pause</code> or <code>wait</code>).  A numeric argument will step past that many blocking instructions.
-* <strong>goto</strong> (write-only) — Move the instruction pointer to the specified label.
-* <strong>run</strong> (read/write) — Run the script.  If the script ends with a '<code>return</code>' instruction, then the
+* <strong>step</strong> (write-only) —
+Advance the instruction pointer past the current blocking instruction (<code>pause</code> or <code>wait</code>).  A numeric argument will step past that many blocking instructions.
+* <strong>goto</strong> (write-only) —
+Move the instruction pointer to the specified label.
+* <strong>run</strong> (read/write) —
+Run the script.  If the script ends with a '<code>return</code>' instruction, then the
 handler returns with that value.
-
 * <strong>add</strong> (read with parameters)
 
     Useful for arithmetic.  Adds a space-separated list of integers; for example,
     '<code>add 10 5 2</code>' returns "<code>17</code>".  (At user level, the arithmetic and
     comparison operators can parse floating-point numbers as well as integers.)
-
 
 * <strong>sub</strong> (read with parameters)
 
@@ -312,12 +319,10 @@ handler returns with that value.
     numbers; for example, '<code>sub 10 5 2</code>' returns
     "<code>3</code>".
 
-
 * <strong>min, max</strong> (read with parameters)
 
     Finds the minimum or maximum of a space-separated list of
     numbers; for example, '<code>max 5 10 2</code>' returns "<code>10</code>".
-
 
 * <strong>mul, div, idiv</strong> (read with parameters)
 
@@ -327,7 +332,6 @@ handler returns with that value.
     floating-point number; in the kernel, '<code>idiv</code>' and '<code>div</code>' both perform
     integer division.
 
-
 * <strong>mod, rem</strong> (read with parameters)
 
     Returns the remainder of two space-separated numbers; for example, '<code>mod 7 3</code>'
@@ -335,16 +339,13 @@ handler returns with that value.
     modulus.  At user level, '<code>rem</code>' implements floating-point remainder; in the
     kernel, it is the same as '<code>mod</code>'.
 
-
 * <strong>neg</strong> (read with parameters)
 
     Returns the negative of its numeric parameter.
 
-
 * <strong>abs</strong> (read with parameters)
 
     Returns the absolute value of its numeric parameter.
-
 
 * <strong>eq, ne, lt, gt, le, ge</strong> (read with parameters)
 
@@ -353,23 +354,19 @@ handler returns with that value.
     cannot be interpreted as a number, performs a string comparison in bytewise
     lexicographic order.  For example, '<code>eq 10x 10x</code>' returns "<code>true</code>".
 
-
 * <strong>not</strong> (read with parameters)
 
     Useful for true/false operations.  Parses its parameter as a Boolean and
     returns its negation.
-
 
 * <strong>and, or</strong> (read with parameters)
 
     Useful for true/false operations.  Parses all parameters as Booleans and
     returns their conjunction or disjunction, respectively.
 
-
 * <strong>nand, nor</strong> (read with parameters)
 
     Like "not (and ...)" and "not (or ...)", respectively.
-
 
 * <strong>if</strong> (read with parameters)
 
@@ -377,13 +374,11 @@ handler returns with that value.
     second parameter if the Boolean is true, or the third parameter if the Boolean
     is false.
 
-
 * <strong>in</strong> (read with parameters)
 
     Returns true if the first space-separated argument equals any of the other
     arguments, using string comparison.  For example, '<code>in foo bar foo</code>'
     returns "<code>true</code>".
-
 
 * <strong>sprintf</strong> (read with parameters)
 
@@ -391,42 +386,36 @@ handler returns with that value.
     argument is a format string; the remaining arguments are formatted
     accordingly.  For example, '<code>sprintf "%05x" 127</code>' returns "<code>0007F</code>".
 
-
 * <strong>random</strong> (read with parameters)
 
     Given zero arguments, returns a random integer between 0 and RAND&#95;MAX.  Given
     one argument N, returns a random integer between 0 and N-1.  Given two
     arguments N1 and N2, returns a random integer between N1 and N2.
 
-
 * <strong>length</strong> (read with parameters)
 
     Returns the length of its parameter string as a decimal number.  For
     example, '<code>read abcdef</code>' returns "<code>5</code>".
 
-
 * <strong>unquote</strong> (read with parameters)
 
     Returns its parameter string with one layer of quotes removed.
-
 
 * <strong>readable, writable</strong> (read with parameters)
 
     Parses its parameters as a space-separated list of handler names.  Returns
     true if all the named handlers exist and are readable (or writable).
 
-* <strong>now</strong> (read-only) — Returns the current timestamp.
-
+* <strong>now</strong> (read-only) —
+Returns the current timestamp.
 * <strong>cat</strong> (read with parameters)
 
     User-level only.  Argument is a filename; reads and returns the file's
     contents.  This handler is not accessible via ControlSocket.
 
-
 * <strong>catq</strong> (read with parameters)
 
     User-level only.  Like cat, but returns a quoted version of the file.
-
 
 * <strong>kill</strong> (read with parameters)
 
@@ -435,14 +424,15 @@ handler returns with that value.
     accessible via ControlSocket.  The "$$" variable may be useful when calling
     <code>kill</code>; it expands to the driver's process ID.
 
-
 * <strong>get</strong> (read with parameters)
 
     The argument is a variable name.  Returns the value of that script variable.
 
-* <strong>set</strong> (write-only) — The argument is a variable name, followed by a value.  Sets the named variable
+* <strong>set</strong> (write-only) —
+The argument is a variable name, followed by a value.  Sets the named variable
 to that value.
-* <strong>shift</strong> (write-only) — The argument is a variable name, which defaults to <code>args</code>.  Shifts the first
+* <strong>shift</strong> (write-only) —
+The argument is a variable name, which defaults to <code>args</code>.  Shifts the first
 space-separated argument off the named variable and returns the result.
 
 

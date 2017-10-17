@@ -27,7 +27,8 @@ Keyword arguments are:
 
     
 
-* NBYTES — Unsigned integer.  Number of bytes of each packet to record.
+* NBYTES —
+Unsigned integer.  Number of bytes of each packet to record.
 Defaults to 34 bytes.
 
 
@@ -40,7 +41,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>log</strong> (read-only) — Print as much of the list of logged packets as possible, clearing
+* <strong>log</strong> (read-only) —
+Print as much of the list of logged packets as possible, clearing
 printed packets from the log.
 
 

@@ -24,7 +24,8 @@ than the length of the 802.11 frame header and llc header.
 
     
 
-* ETHER — Boolean.  If true (this is the default), then push an Ethernet header onto the
+* ETHER —
+Boolean.  If true (this is the default), then push an Ethernet header onto the
 packet after removing the wifi header.
 
 

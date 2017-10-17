@@ -41,8 +41,10 @@ Keyword arguments are:
 
     
 
-* HIMEM — The upper bound for memory consumption, in bytes. Default is 256K.
-* MAX&#95;MTU&#95;ANNO — Optional. A 2 byte annotation that will be filled with the maximum size of any
+* HIMEM —
+The upper bound for memory consumption, in bytes. Default is 256K.
+* MAX&#95;MTU&#95;ANNO —
+Optional. A 2 byte annotation that will be filled with the maximum size of any
 one fragment of this packet. If no reassembly is required, then the annotation
 is unchanged.
 

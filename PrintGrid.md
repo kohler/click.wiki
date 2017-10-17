@@ -26,11 +26,16 @@ Keyword arguments are:
 
     
 
-* SHOW&#95;ROUTES — Boolean.  Default false.  If true, print all the entries in each route advertisement.
-* SHOW&#95;PROBE&#95;CONTENTS — Boolean. Default false.  If true, print all the entries in each link probe.
-* VERBOSE — Boolean.  Default true.  If false, leave out some details such as location info, etc.
-* TIMESTAMP — Boolean.  Default false.  If true, print the packet timestamp.
-* PRINT&#95;ETH — Boolean.  Default false.  If true, print the ethernet header.
+* SHOW&#95;ROUTES —
+Boolean.  Default false.  If true, print all the entries in each route advertisement.
+* SHOW&#95;PROBE&#95;CONTENTS —
+Boolean. Default false.  If true, print all the entries in each link probe.
+* VERBOSE —
+Boolean.  Default true.  If false, leave out some details such as location info, etc.
+* TIMESTAMP —
+Boolean.  Default false.  If true, print the packet timestamp.
+* PRINT&#95;ETH —
+Boolean.  Default false.  If true, print the ethernet header.
 
 
 

@@ -33,10 +33,12 @@ Keyword arguments are:
 
     
 
-* STOP — Boolean. If true, stop the driver when there are no packets available (and the
+* STOP —
+Boolean. If true, stop the driver when there are no packets available (and the
 upstream notifiers indicate that no packets will become available soon).
 Default is false.
-* BUFFER — Integer. Up to BUFFER packets per input are buffered within
+* BUFFER —
+Integer. Up to BUFFER packets per input are buffered within
 TimeSortedSched. Default BUFFER is 1. Higher BUFFER values let TimeSortedSched
 cope with minor reordering in its input streams.
 

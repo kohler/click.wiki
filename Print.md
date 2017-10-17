@@ -25,20 +25,27 @@ Keyword arguments are:
 
     
 
-* MAXLENGTH — Maximum number of content bytes to print. If negative, print entire
+* MAXLENGTH —
+Maximum number of content bytes to print. If negative, print entire
 packet. Default is 24.
-* CONTENTS — Determines whether the packet data is printed.  May be &#96;NONE' (do not print
+* CONTENTS —
+Determines whether the packet data is printed.  May be &#96;NONE' (do not print
 packet data), &#96;HEX' (print packet data in hexadecimal), or &#96;ASCII' (print
 packet data in plaintext).  Default is &#96;HEX'.
-* TIMESTAMP — Boolean.  If true, prints each packet's timestamp in seconds since
+* TIMESTAMP —
+Boolean.  If true, prints each packet's timestamp in seconds since
 1970.  Default is false.
-* PRINTANNO — Boolean.  If true, prints each packet's user annotation bytes.  Default is
+* PRINTANNO —
+Boolean.  If true, prints each packet's user annotation bytes.  Default is
 false.
-* CPU — Boolean; available only in the Linux kernel module.  If true, prints the
+* CPU —
+Boolean; available only in the Linux kernel module.  If true, prints the
 current CPU ID for every packet.  Default is false.
-* HEADROOM — Boolean.  If true, prints each packet's headroom and tailroom, in the format
+* HEADROOM —
+Boolean.  If true, prints each packet's headroom and tailroom, in the format
 "(h&#91;headroom&#93; t&#91;tailroom&#93;)".  Defaut is false.
-* ACTIVE — Boolean.  If false, don't print messages.  Default is true.
+* ACTIVE —
+Boolean.  If false, don't print messages.  Default is true.
 
 
 
@@ -50,7 +57,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>active</strong> (read/write) — Returns or sets the ACTIVE parameter.
+* <strong>active</strong> (read/write) —
+Returns or sets the ACTIVE parameter.
 
 
 

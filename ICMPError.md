@@ -73,12 +73,16 @@ Keyword arguments are:
 
     
 
-* BADADDRS — A list of source IP addresses for which ICMP errors should not be
+* BADADDRS —
+A list of source IP addresses for which ICMP errors should not be
 generated.  Usually the limited broadcast address(es) of the current
 subnet.
-* MTU — Unsigned.  The maximum error packet size generated.  Defaults to 576.
-* PMTU — Unsigned.  The maximum MTU for the path, reported in unreachable messages.
-* USE&#95;FIX&#95;ANNO — Boolean.  If false, do not set the fix&#95;ip&#95;src annotation on output packets.
+* MTU —
+Unsigned.  The maximum error packet size generated.  Defaults to 576.
+* PMTU —
+Unsigned.  The maximum MTU for the path, reported in unreachable messages.
+* USE&#95;FIX&#95;ANNO —
+Boolean.  If false, do not set the fix&#95;ip&#95;src annotation on output packets.
 Defaults to true.
 
 

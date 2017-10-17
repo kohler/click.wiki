@@ -51,20 +51,26 @@ Keyword arguments are:
 
     
 
-* FOFF — Integer. Specifies the byte offset of the encoded length field in each
+* FOFF —
+Integer. Specifies the byte offset of the encoded length field in each
 frame in the fragment stream. Default is 2 (IP).
-* FLEN — Integer. Specifies the length of the encoded length field in each
+* FLEN —
+Integer. Specifies the length of the encoded length field in each
 frame in the fragment stream. Default is 2 (IP).
-* NTOH — Boolean. When true, Reframe will assume that the length field is
+* NTOH —
+Boolean. When true, Reframe will assume that the length field is
 encoded in network order in each frame in the fragment stream. Default
 is true (IP).
-* MUL — Integer. Specifies the number of bytes per unit of encoded
+* MUL —
+Integer. Specifies the number of bytes per unit of encoded
 length. Default is 1 (IP).
-* ALIGN — Integer. Specifies the byte alignment of each frame in the fragment
+* ALIGN —
+Integer. Specifies the byte alignment of each frame in the fragment
 stream. For example, a byte alignment of 4 would ensure that each
 frame began and ended at a byte offset (from the start of the stream)
 that was divisible by 4. Default is 1 (IP).
-* ADD — Integer. Specifies the number of additional bytes that should be added
+* ADD —
+Integer. Specifies the number of additional bytes that should be added
 to each frame in the fragment stream. Default is 0 (IP).
 
 

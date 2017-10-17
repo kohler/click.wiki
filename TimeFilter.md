@@ -26,22 +26,31 @@ Keyword arguments are:
 
     
 
-* START — <em>T</em> is absolute time in seconds since the epoch. Output packets with
+* START —
+<em>T</em> is absolute time in seconds since the epoch. Output packets with
 timestamps at least <em>T</em>.
-* START&#95;AFTER — <em>T</em> is relative time in seconds (or use suffixes like &#96;ms', &#96;hr'). Output
+* START&#95;AFTER —
+<em>T</em> is relative time in seconds (or use suffixes like &#96;ms', &#96;hr'). Output
 packets with timestamps at least <em>T</em> seconds after the first packet seen.
-* START&#95;DELAY — <em>T</em> is relative time. Output packets with timestamps at least <em>T</em> seconds
+* START&#95;DELAY —
+<em>T</em> is relative time. Output packets with timestamps at least <em>T</em> seconds
 after initialize time.
-* END — <em>T</em> is absolute time. Output packets with timestamps up to <em>T</em>.
-* END&#95;AFTER — <em>T</em> is relative time. Output packets with timestamps up to <em>T</em> seconds after
+* END —
+<em>T</em> is absolute time. Output packets with timestamps up to <em>T</em>.
+* END&#95;AFTER —
+<em>T</em> is relative time. Output packets with timestamps up to <em>T</em> seconds after
 the first packet seen.
-* END&#95;DELAY — <em>T</em> is relative time. Output packets with timestamps up to <em>T</em> seconds after
+* END&#95;DELAY —
+<em>T</em> is relative time. Output packets with timestamps up to <em>T</em> seconds after
 initialize time.
-* INTERVAL — <em>T</em> is relative time. Output packets for <em>T</em> seconds after the start time,
+* INTERVAL —
+<em>T</em> is relative time. Output packets for <em>T</em> seconds after the start time,
 as specified by START or START&#95;AFTER.
-* STOP — Boolean. If true, stop the driver once the end time is exceeded. Default is
+* STOP —
+Boolean. If true, stop the driver once the end time is exceeded. Default is
 false.
-* END&#95;CALL — Specifies a write handler to call when the first packet after END is seen.
+* END&#95;CALL —
+Specifies a write handler to call when the first packet after END is seen.
 The variable "$t" in the write handler argument is expanded to the packet's
 timestamp.  STOP and END&#95;CALL are mutually exclusive.
 
@@ -56,13 +65,15 @@ ELEMENT HANDLERS
 
     
 
-* <strong>start</strong> (read/write) — Returns or sets the START time.  If you used START&#95;AFTER or START&#95;DELAY, then
+* <strong>start</strong> (read/write) —
+Returns or sets the START time.  If you used START&#95;AFTER or START&#95;DELAY, then
 this handler returns garbage until a packet has passed.
-* <strong>end</strong> (read/write) — Returns or sets the END time.  If you used START&#95;AFTER or START&#95;DELAY, then
+* <strong>end</strong> (read/write) —
+Returns or sets the END time.  If you used START&#95;AFTER or START&#95;DELAY, then
 this handler returns garbage until a packet has passed.
-* <strong>interval</strong> (read/write) — Returns or sets the INTERVAL.  Setting INTERVAL leaves the current START as is
+* <strong>interval</strong> (read/write) —
+Returns or sets the INTERVAL.  Setting INTERVAL leaves the current START as is
 and adjusts END.
-
 * <strong>extend&#95;interval</strong> (write-only)
 
     Takes a timestamp.  Extends the LAST time by that amount.  If extend&#95;interval

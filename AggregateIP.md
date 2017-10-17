@@ -48,10 +48,12 @@ comes the offset and length, which can take several forms:
 
     
 
-* <code>&#91;OFFSET:LENGTH&#93;</code> — The LENGTH bytes starting at byte OFFSET.
-* <code>&#91;OFFSET1-OFFSET2&#93;</code> — From byte OFFSET1 to byte OFFSET2, inclusive.
-* <code>&#91;OFFSET&#93;</code> — The single byte at OFFSET.
-
+* <code>&#91;OFFSET:LENGTH&#93;</code> —
+The LENGTH bytes starting at byte OFFSET.
+* <code>&#91;OFFSET1-OFFSET2&#93;</code> —
+From byte OFFSET1 to byte OFFSET2, inclusive.
+* <code>&#91;OFFSET&#93;</code> —
+The single byte at OFFSET.
 * <code>{OFFSET:LENGTH}</code>, <code>{OFFSET1-OFFSET2}</code>, <code>{OFFSET}</code>
 
     Similar, but OFFSETs and LENGTHs are measured in bits.
@@ -65,10 +67,12 @@ Keyword arguments are:
 
     
 
-* INCREMENTAL — Boolean. If true, then incrementally update the aggregate annotation: given a
+* INCREMENTAL —
+Boolean. If true, then incrementally update the aggregate annotation: given a
 field N bits wide with value V, and an old aggregate annotation of O, the new
 aggregate annotation will equal (O &#42; 2^N) + V. Default is false.
-* UNSHIFT&#95;IP&#95;ADDR — Boolean. If true, and the aggregated field lies within either the IP source or
+* UNSHIFT&#95;IP&#95;ADDR —
+Boolean. If true, and the aggregated field lies within either the IP source or
 destination address, then set the aggregate annotation to the masked portion
 of that address without shifting. For example, consider a packet with source
 address 1.0.0.0, and aggregate field <code>"ip src/8"</code>. Without UNSHIFT&#95;IP&#95;ADDR,
@@ -112,14 +116,13 @@ ELEMENT HANDLERS
 
     
 
-* <strong>header</strong> (read-only) — Returns the header type AggregateIP is using: either "ip", "transp", or
+* <strong>header</strong> (read-only) —
+Returns the header type AggregateIP is using: either "ip", "transp", or
 "payload".
-
 * <strong>bit&#95;offset</strong> (read-only)
 
     Returns the offset into the header of the start of the aggregated field, in
     bits.
-
 
 * <strong>bit&#95;length</strong> (read-only)
 

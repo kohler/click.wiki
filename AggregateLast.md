@@ -31,11 +31,13 @@ Keyword arguments are:
 
     
 
-* NOTIFIER — The name of an AggregateNotifier element, like [AggregateIPFlows](AggregateIPFlows). If given,
+* NOTIFIER —
+The name of an AggregateNotifier element, like [AggregateIPFlows](AggregateIPFlows). If given,
 then AggregateLast will output a packet when the AggregateNotifier informs it
 that the packet's aggregate is complete. This can save significant memory on
 long traces.
-* STOP&#95;AFTER&#95;CLEAR — Boolean. If true, then stop the router after the 'clear' handler is called and
+* STOP&#95;AFTER&#95;CLEAR —
+Boolean. If true, then stop the router after the 'clear' handler is called and
 completes. Default is false.
 
 
@@ -48,7 +50,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>clear</strong> (write-only) — When written, AggregateLast will output every packet it has stored and clear
+* <strong>clear</strong> (write-only) —
+When written, AggregateLast will output every packet it has stored and clear
 its tables. This is the only time AggregateLast will emit packets if NOTIFIER
 was not set.
 

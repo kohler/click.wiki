@@ -37,19 +37,20 @@ ELEMENT HANDLERS
 
     
 
-* <strong>count</strong> (read-only) — Returns the number of packets that have passed through since the last reset.
-
+* <strong>count</strong> (read-only) —
+Returns the number of packets that have passed through since the last reset.
 * <strong>byte&#95;count</strong> (read-only)
 
     Returns the number of packets that have passed through since the last reset.
 
-* <strong>rate</strong> (read-only) — Returns packet arrival rate.
-
+* <strong>rate</strong> (read-only) —
+Returns packet arrival rate.
 * <strong>byte&#95;rate</strong> (read-only)
 
     Returns packet arrival rate in bytes per second.  (Beware overflow!)
 
-* <strong>reset</strong> (write-only) — Resets the count and rate to zero.
+* <strong>reset</strong> (write-only) —
+Resets the count and rate to zero.
 
 
 

@@ -54,20 +54,26 @@ Keyword arguments are:
 
     
 
-* READONLY — Boolean.  Disallows write handlers if true (it is false by
+* READONLY —
+Boolean.  Disallows write handlers if true (it is false by
 default).
-* PROXY — String. Specifies an element proxy. When a user requests the value of handler
+* PROXY —
+String. Specifies an element proxy. When a user requests the value of handler
 E.H, ControlSocket will actually return the value of &#96;PROXY.E.H'. This is
 useful with elements like [KernelHandlerProxy](KernelHandlerProxy). Default is empty (no proxy).
-* VERBOSE — Boolean. When true, ControlSocket will print messages whenever it accepts a
+* VERBOSE —
+Boolean. When true, ControlSocket will print messages whenever it accepts a
 new connection or drops an old one. Default is false.
-* LOCALHOST — Boolean. When true, a TCP ControlSocket will only accept connections from the
+* LOCALHOST —
+Boolean. When true, a TCP ControlSocket will only accept connections from the
 local host (127.0.0.1). Default is false.
-* RETRIES — Integer. If greater than 0, ControlSocket won't immediately fail when it can't
+* RETRIES —
+Integer. If greater than 0, ControlSocket won't immediately fail when it can't
 open its socket. Instead, it will attempt to open the socket once a second
 until it succeeds, or until RETRIES unsuccessful attempts (after which it will
 stop the router). Default is 0.
-* RETRY&#95;WARNINGS — Boolean. If true, ControlSocket will print warning messages every time it
+* RETRY&#95;WARNINGS —
+Boolean. If true, ControlSocket will print warning messages every time it
 fails to open a socket. If false, it will print messages only on the final
 failure. Default is true.
 
@@ -102,11 +108,11 @@ names a global handler. (There are seven global read handlers, named
     bytes immediately following (the CRLF that terminates) the DATA line are
     the handler's results.
 
-* READDATA <em>handler</em> <em>n</em> — Call a read <em>handler</em>, passing the <em>n</em> bytes immediately following (the CRLF
+* READDATA <em>handler</em> <em>n</em> —
+Call a read <em>handler</em>, passing the <em>n</em> bytes immediately following (the CRLF
 that terminates) the READDATA line as arguments, and return the results with
 "DATA <em>n</em>" as in the READ command. Introduced in version 1.2 of the
 ControlSocket protocol.
-
 * READUNTIL <em>handler</em> <em>terminator</em>
 
     Call a read <em>handler</em> and return the results with "DATA <em>n</em>" as in the READ
@@ -117,24 +123,24 @@ ControlSocket protocol.
     <em>terminator</em> and the input lines. Introduced in version 1.3 of the
     ControlSocket protocol.
 
-
 * WRITE <em>handler</em> <em>params...</em>
 
     Call a write <em>handler</em>, passing the <em>params</em>, if any, as arguments.
 
-* WRITEDATA <em>handler</em> <em>n</em> — Call a write <em>handler</em>. The arguments to pass are the <em>n</em> bytes immediately
+* WRITEDATA <em>handler</em> <em>n</em> —
+Call a write <em>handler</em>. The arguments to pass are the <em>n</em> bytes immediately
 following (the CRLF that terminates) the WRITEDATA line.
-
 * WRITEUNTIL <em>handler</em> <em>terminator</em>
 
     Call a write <em>handler</em>. The arguments to pass are the read from the input
     stream, stopping at the first line that equals <em>terminator</em>.
 
-* CHECKREAD <em>handler</em> — Checks whether a <em>handler</em> exists and is readable. The return status is 200
+* CHECKREAD <em>handler</em> —
+Checks whether a <em>handler</em> exists and is readable. The return status is 200
 for readable handlers, and an appropriate error status for non-readable
 handlers or nonexistent handlers.
-* CHECKWRITE <em>handler</em> — Checks whether a <em>handler</em> exists and is writable.
-
+* CHECKWRITE <em>handler</em> —
+Checks whether a <em>handler</em> exists and is writable.
 * LLRPC <em>llrpc</em> &#91;<em>n</em>&#93;
 
     Call an LLRPC <em>llrpc</em> and return the results. <em>Llrpc</em> should have the form
@@ -150,14 +156,17 @@ handlers or nonexistent handlers.
     number) how much data the LLRPC expects and returns. (Only "flat" LLRPCs may
     be called; they are declared using the &#95;CLICK&#95;IOC&#95;&#91;RWS&#93;F macros.)
 
-* QUIT — Close the connection.
+* QUIT —
+Close the connection.
 
 The server's response codes follow this pattern.
 
     
 
-* 2xy — The command succeeded.
-* 5xy — The command failed.
+* 2xy —
+The command succeeded.
+* 5xy —
+The command failed.
 
 Here are some of the particular error messages:
       200 OK.
@@ -188,8 +197,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>port</strong> (read-only) — Returns the ControlSocket's port number.  Only available for TYPE TCP.
-* <strong>filename</strong> (read-only) — Returns the ControlSocket's UNIX socket filename.  Only available for TYPE
+* <strong>port</strong> (read-only) —
+Returns the ControlSocket's port number.  Only available for TYPE TCP.
+* <strong>filename</strong> (read-only) —
+Returns the ControlSocket's UNIX socket filename.  Only available for TYPE
 UNIX.
 
 

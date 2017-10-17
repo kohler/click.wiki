@@ -27,13 +27,17 @@ Keyword arguments are:
 
     
 
-* TIMESTAMP — Boolean. Determines whether to print each packet's timestamp in seconds since
+* TIMESTAMP —
+Boolean. Determines whether to print each packet's timestamp in seconds since
 1970. Default is true.
-* ETHER — Boolean.  Determines whether to print each packet's Ethernet addresses.
+* ETHER —
+Boolean.  Determines whether to print each packet's Ethernet addresses.
 Default is false.
-* OUTFILE — String. Only available at user level. Print information to the file specified
+* OUTFILE —
+String. Only available at user level. Print information to the file specified
 by OUTFILE instead of standard error.
-* ACTIVE — Boolean.  If false, don't print messages.  Default is true.
+* ACTIVE —
+Boolean.  If false, don't print messages.  Default is true.
 
 
 
@@ -45,7 +49,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>active</strong> (read/write) — Returns or sets the ACTIVE parameter.
+* <strong>active</strong> (read/write) —
+Returns or sets the ACTIVE parameter.
 
 
 

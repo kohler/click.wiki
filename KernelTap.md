@@ -33,19 +33,23 @@ Keyword arguments are:
 
     
 
-* ETHER — Ethernet address. Specifies the fake device's Ethernet address. Default is
+* ETHER —
+Ethernet address. Specifies the fake device's Ethernet address. Default is
 00:01:02:03:04:05. On Linux, you must supply an ETHER argument, and use that
 address as the destination Ethernet address for all packets sent to the tap
 element; otherwise, Linux will ignore your packets. On FreeBSD, there is no
 way to set the Ethernet address, and any ETHER argument is silently ignored,
 but it is safe to use any destination Ethernet address for packets sent to the
 tap.
-* MTU — Integer.  The interface's maximum transmission unit, not including the
+* MTU —
+Integer.  The interface's maximum transmission unit, not including the
 Ethernet header.  Default is 1500; some operating systems do not allow it to
 be set.
-* HEADROOM — Integer.  The number of bytes left empty before the packet data (to leave room
+* HEADROOM —
+Integer.  The number of bytes left empty before the packet data (to leave room
 for additional encapsulation headers).  Default is 0.
-* IGNORE&#95;QUEUE&#95;OVERFLOWS — Boolean.  If true, don't print more than one error message when there are
+* IGNORE&#95;QUEUE&#95;OVERFLOWS —
+Boolean.  If true, don't print more than one error message when there are
 queue overflow errors (ENOBUFS) when sending or receiving packets via the tun
 device.  Default is false.
 

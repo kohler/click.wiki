@@ -42,9 +42,11 @@ Keyword arguments are:
 
     
 
-* OFFSET — Number of bytes to offset from the beginning of the packet where the IPv4/6 header can be found.
+* OFFSET —
+Number of bytes to offset from the beginning of the packet where the IPv4/6 header can be found.
 If raw Ethernet packets are fed into this element, then OFFSET needs to be 14.
-* DELTA — Determines which time values are set. If DELTA is false (the default), then the initial&#95;second
+* DELTA —
+Determines which time values are set. If DELTA is false (the default), then the initial&#95;second
 and initial&#95;nano&#95;second values are set to the current time, and the difference values are set to 0.
 If DELTA is true, then the initial values are left as is, and the difference values are set to
 the difference between the current time and the packet's initial time.

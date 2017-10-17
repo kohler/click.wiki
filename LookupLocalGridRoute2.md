@@ -37,8 +37,10 @@ Keywords are:
 
     
 
-* LOG — GridGenericLogger element.  Object to log events to.
-* VERBOSE — Boolean.  Be verbose about drops due to no route.  Defaults to false.
+* LOG —
+GridGenericLogger element.  Object to log events to.
+* VERBOSE —
+Boolean.  Be verbose about drops due to no route.  Defaults to false.
 
 
 

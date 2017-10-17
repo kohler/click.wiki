@@ -31,10 +31,13 @@ ELEMENT HANDLERS
 
     
 
-* <strong>log</strong> (read-only) — Print as much of the list of logged packets as possible, clearing
+* <strong>log</strong> (read-only) —
+Print as much of the list of logged packets as possible, clearing
 printed packets from the log.
-* <strong>more</strong> (read-only) — Returns how many entries are left to be read.
-* <strong>reset</strong> (write-only) — Clears the log.
+* <strong>more</strong> (read-only) —
+Returns how many entries are left to be read.
+* <strong>reset</strong> (write-only) —
+Clears the log.
 
 
 

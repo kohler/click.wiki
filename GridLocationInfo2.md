@@ -28,13 +28,16 @@ Keyword arguments are:
 
     
 
-* LOC&#95;GOOD — Boolean.  If true, it means the location information (including
+* LOC&#95;GOOD —
+Boolean.  If true, it means the location information (including
 error radius) can be believed.  If false, don't believe the hype,
 it's a sequel, i.e. it's all bogus.
-* ERR&#95;RADIUS — Unsigned short.  The error radius in metres.  The node's actual
+* ERR&#95;RADIUS —
+Unsigned short.  The error radius in metres.  The node's actual
 location is within a circle of ERR&#95;RADIUS metres, centered at the
 supplied location.
-* TAG — String.  A symbolic name used to identify this node's location,
+* TAG —
+String.  A symbolic name used to identify this node's location,
 e.g. "ne43-521b", or "Robert's office".
 
 
@@ -47,8 +50,7 @@ ELEMENT HANDLERS
 
     
 
-* <strong>loc</strong> (read/write)
-
+* <strong>loc</strong> (read/write) —
     When reading, returns the element's location information, in this
     format: &#96;&#96;lat, lon, height (err=<err-radius> good=<good?> seq=<seq>)''.
          <err-radius> is in metres, <good?> is "yes" or "no", indicating
@@ -63,7 +65,8 @@ ELEMENT HANDLERS
     When writing, use the same syntax as the configuration arguments.
 
 
-* <strong>tag</strong> (read/write) — Read/write the location tag.  Read format is: &#96;&#96;tag=<tag>''.
+* <strong>tag</strong> (read/write) —
+Read/write the location tag.  Read format is: &#96;&#96;tag=<tag>''.
 
 
 

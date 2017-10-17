@@ -44,25 +44,32 @@ pattern corresponding to DATA&#95;REWRITER&#95;INPUT is &#96;1.0.0.1 9000-14000 
 
     
 
-* &#42; — Creates a new mapping using the DATA&#95;REWRITER&#95;INPUT pattern. Say it returns
+* &#42; —
+Creates a new mapping using the DATA&#95;REWRITER&#95;INPUT pattern. Say it returns
 9000 as the new source port.  This installs the following mappings into the
 rewriter:
 
         
 
-    * 1. — (1.0.0.2, 777, 2.0.0.2, 20) => (1.0.0.1, 9000, 2.0.0.2, 20)
-    * 2. — (2.0.0.2, 20, 1.0.0.1, 9000) => (2.0.0.2, 20, 1.0.0.2, 777)
+    * 1. —
+(1.0.0.2, 777, 2.0.0.2, 20) => (1.0.0.1, 9000, 2.0.0.2, 20)
+    * 2. —
+(2.0.0.2, 20, 1.0.0.1, 9000) => (2.0.0.2, 20, 1.0.0.2, 777)
 
     
 
-* &#42; — Rewrites the PORT command to &#96;PORT 1,0,0,1,35,40' (that is,
+* &#42; —
+Rewrites the PORT command to &#96;PORT 1,0,0,1,35,40' (that is,
 1.0.0.1:9000).
-* &#42; — Updates the packet's IP and TCP checksums.
-* &#42; — Updates the downstream CONTROL&#95;REWRITER to reflect the change in
+* &#42; —
+Updates the packet's IP and TCP checksums.
+* &#42; —
+Updates the downstream CONTROL&#95;REWRITER to reflect the change in
 sequence numbers introduced by the new PORT command. (The modified packet
 containing the new PORT command will likely have a different length than
 the original packet, so some sequence number patching is required.)
-* &#42; — Does <em>not</em> change the control packet header's addresses or port numbers.
+* &#42; —
+Does <em>not</em> change the control packet header's addresses or port numbers.
 
 For a PORT command to be recognized, it must be completely contained within
 one packet, and it must be the first command in the packet. This is usually

@@ -51,10 +51,14 @@ ELEMENT HANDLERS
 
     
 
-* <strong>count</strong> (read-only) — Returns the total number of packets that have been generated.
-* <strong>rate</strong> (read/write) — Returns or sets the RATE parameter.
-* <strong>reset</strong> (write) — Reset and restart.
-* <strong>active</strong> (write) — Change ACTIVE
+* <strong>count</strong> (read-only) —
+Returns the total number of packets that have been generated.
+* <strong>rate</strong> (read/write) —
+Returns or sets the RATE parameter.
+* <strong>reset</strong> (write) —
+Reset and restart.
+* <strong>active</strong> (write) —
+Change ACTIVE
 
 
 

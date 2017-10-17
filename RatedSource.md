@@ -30,14 +30,21 @@ Keyword arguments are:
 
     
 
-* DATA — String. Same as the DATA argument.
-* LENGTH — Integer. If set, the outgoing packet will have this length.
-* RATE — Integer. Same as the RATE argument.
-* BANDWIDTH — Integer. Sets the RATE argument based on the initial outgoing packet length
+* DATA —
+String. Same as the DATA argument.
+* LENGTH —
+Integer. If set, the outgoing packet will have this length.
+* RATE —
+Integer. Same as the RATE argument.
+* BANDWIDTH —
+Integer. Sets the RATE argument based on the initial outgoing packet length
 and a target bandwdith.
-* LIMIT — Integer. Same as the LIMIT argument.
-* ACTIVE — Boolean. Same as the ACTIVE? argument.
-* STOP — Boolean. If true, then stop the driver once LIMIT packets are sent. Default is
+* LIMIT —
+Integer. Same as the LIMIT argument.
+* ACTIVE —
+Boolean. Same as the ACTIVE? argument.
+* STOP —
+Boolean. If true, then stop the driver once LIMIT packets are sent. Default is
 false.
 
 To generate a particular repeatable traffic pattern, use this element's
@@ -59,14 +66,21 @@ ELEMENT HANDLERS
 
     
 
-* <strong>count</strong> (read-only) — Returns the total number of packets that have been generated.
-* <strong>reset</strong> (write-only) — Resets the number of generated packets to 0. The RatedSource will then
+* <strong>count</strong> (read-only) —
+Returns the total number of packets that have been generated.
+* <strong>reset</strong> (write-only) —
+Resets the number of generated packets to 0. The RatedSource will then
 generate another LIMIT packets (if it is active).
-* <strong>data</strong> (read/write) — Returns or sets the DATA parameter.
-* <strong>length</strong> (read/write) — Returns or sets the LENGTH parameter.
-* <strong>rate</strong> (read/write) — Returns or sets the RATE parameter.
-* <strong>limit</strong> (read/write) — Returns or sets the LIMIT parameter. Negative numbers mean no limit.
-* <strong>active</strong> (read/write) — Makes the element active or inactive.
+* <strong>data</strong> (read/write) —
+Returns or sets the DATA parameter.
+* <strong>length</strong> (read/write) —
+Returns or sets the LENGTH parameter.
+* <strong>rate</strong> (read/write) —
+Returns or sets the RATE parameter.
+* <strong>limit</strong> (read/write) —
+Returns or sets the LIMIT parameter. Negative numbers mean no limit.
+* <strong>active</strong> (read/write) —
+Makes the element active or inactive.
 
 
 

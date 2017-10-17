@@ -26,7 +26,8 @@ Keyword arguments are:
 
     
 
-* FIRST — Boolean.  If true, then set the packet's "first timestamp" annotation, not its
+* FIRST —
+Boolean.  If true, then set the packet's "first timestamp" annotation, not its
 timestamp annotation.  Default is false.
 
 

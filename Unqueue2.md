@@ -31,10 +31,12 @@ Keyword arguments are:
 
     
 
-* QUEUES — The Storage elements whose sizes should be checked.  If empty, then don't
+* QUEUES —
+The Storage elements whose sizes should be checked.  If empty, then don't
 check downstream Storage elements' sizes.  Defaults to the set of downstream
 Storage elements.
-* QUIET — Boolean. If true, do not print a deprecation warning on configuration.
+* QUIET —
+Boolean. If true, do not print a deprecation warning on configuration.
 
 
 

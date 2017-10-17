@@ -47,11 +47,12 @@ packets as follows:
 
     
 
-* 'drop' or 'discard' — Discards input packets.
-* 'pass OUTPUT' — Sends input packets to output port OUTPUT.  No mappings are installed.
+* 'drop' or 'discard' —
+Discards input packets.
+* 'pass OUTPUT' —
+Sends input packets to output port OUTPUT.  No mappings are installed.
 
-* 'keep FOUTPUT ROUTPUT'
-
+* 'keep FOUTPUT ROUTPUT' —
     Installs mappings that preserve the input packet's flow ID.  Specifically,
     given an input packet with flow ID (SA, SP, DA, DP, PROTO), two mappings are
     installed:
@@ -60,7 +61,6 @@ packets as follows:
             (DA, DP, SA, SP, PROTO) => (DA, DP, SA, SP) [ROUTPUT]
     Thus, the input packet is emitted on output port FOUTPUT unchanged, and
     packets from the reply flow are emitted on output port ROUTPUT unchanged.
-
 
 
 * 'pattern SADDR SPORT DADDR DPORT FOUTPUT ROUTPUT'
@@ -89,9 +89,11 @@ packets as follows:
     ROUTPUT.
 
 
-* 'pattern PATNAME FOUTPUT ROUTPUT' — Like 'pattern' above, but refers to named patterns defined by an
+* 'pattern PATNAME FOUTPUT ROUTPUT' —
+Like 'pattern' above, but refers to named patterns defined by an
 [IPRewriterPatterns](IPRewriterPatterns) element.
-* 'ELEMENTNAME' — Creates mappings according to instructions from the element ELEMENTNAME.  This
+* 'ELEMENTNAME' —
+Creates mappings according to instructions from the element ELEMENTNAME.  This
 element must implement the IPMapper interface.  One example mapper is
 [RoundRobinIPMapper](RoundRobinIPMapper).
 
@@ -106,19 +108,25 @@ Keyword arguments are:
 
     
 
-* TIMEOUT <em>time</em> — Time out connections every <em>time</em> seconds. Default is 5 minutes.
-* STREAMING&#95;TIMEOUT <em>time</em> — Timeout streaming connections every <em>time</em> seconds. A "streaming"
+* TIMEOUT <em>time</em> —
+Time out connections every <em>time</em> seconds. Default is 5 minutes.
+* STREAMING&#95;TIMEOUT <em>time</em> —
+Timeout streaming connections every <em>time</em> seconds. A "streaming"
 connection, in contrast to an "RPC-like" connection, comprises at least 3
 packets and at least one packet in each direction. Default is the TIMEOUT
 setting.
-* GUARANTEE <em>time</em> — Preserve each connection mapping for at least <em>time</em> seconds after each
+* GUARANTEE <em>time</em> —
+Preserve each connection mapping for at least <em>time</em> seconds after each
 successfully processed packet. Defaults to 5 seconds. Incoming flows are
 dropped if a UDPRewriter's mapping table is full of guaranteed flows.
-* REAP&#95;INTERVAL <em>time</em> — Reap timed-out connections every <em>time</em> seconds. Default is 15 minutes.
-* MAPPING&#95;CAPACITY <em>capacity</em> — Set the maximum number of mappings this rewriter can hold to <em>capacity</em>.
+* REAP&#95;INTERVAL <em>time</em> —
+Reap timed-out connections every <em>time</em> seconds. Default is 15 minutes.
+* MAPPING&#95;CAPACITY <em>capacity</em> —
+Set the maximum number of mappings this rewriter can hold to <em>capacity</em>.
 <em>Capacity</em> can either be an integer or the name of another rewriter-like
 element, in which case this element will share the other element's capacity.
-* DST&#95;ANNO — Boolean. If true, then set the destination IP address annotation on passing
+* DST&#95;ANNO —
+Boolean. If true, then set the destination IP address annotation on passing
 packets to the rewritten destination address. Default is true.
 
 
@@ -131,7 +139,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>table</strong> (read-only) — Returns a human-readable description of the UDPRewriter's current mapping
+* <strong>table</strong> (read-only) —
+Returns a human-readable description of the UDPRewriter's current mapping
 table.
 
 

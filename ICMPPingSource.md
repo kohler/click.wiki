@@ -31,18 +31,26 @@ Keyword arguments are:
 
     
 
-* INTERVAL — Amount of time between pings, in seconds. Defaults to 1.
-* IDENTIFIER — Integer. Determines the ICMP identifier field in emitted pings. Defaults to
+* INTERVAL —
+Amount of time between pings, in seconds. Defaults to 1.
+* IDENTIFIER —
+Integer. Determines the ICMP identifier field in emitted pings. Defaults to
 0.
-* LIMIT — Integer. The number of pings to send; but if LIMIT is negative, sends pings
+* LIMIT —
+Integer. The number of pings to send; but if LIMIT is negative, sends pings
 forever. Defaults to -1.
-* STOP — Boolean. If true, stop the router when LIMIT is reached. Defaults to false.
-* DATA — String. Extra data in emitted pings. Defaults to the empty string (nothing).
-* ACTIVE — Boolean. Whether ICMPPingSource is active. Defaults to true.
-* MIRROR — Boolean. If true, then when ICMPPingSource receives an echo reply, it
+* STOP —
+Boolean. If true, stop the router when LIMIT is reached. Defaults to false.
+* DATA —
+String. Extra data in emitted pings. Defaults to the empty string (nothing).
+* ACTIVE —
+Boolean. Whether ICMPPingSource is active. Defaults to true.
+* MIRROR —
+Boolean. If true, then when ICMPPingSource receives an echo reply, it
 generates the next echo request immediately, using the same packet data.
 Overrides LIMIT; only available if output is push. Defaults to false.
-* VERBOSE — Boolean. Whether ICMPPingSource should print reports when echo replies
+* VERBOSE —
+Boolean. Whether ICMPPingSource should print reports when echo replies
 arrive. Defaults to true.
 
 
@@ -55,25 +63,34 @@ ELEMENT HANDLERS
 
     
 
-* <strong>active</strong> (read/write) — Returns or sets the ACTIVE argument.
-* <strong>count</strong> (read-only) — Reports the number of packets sent so far.
-* <strong>limit</strong> (write-only) — Sets the LIMIT argument.
-* <strong>interval</strong> (write-only) — Sets the INTERVAL argument.
-
+* <strong>active</strong> (read/write) —
+Returns or sets the ACTIVE argument.
+* <strong>count</strong> (read-only) —
+Reports the number of packets sent so far.
+* <strong>limit</strong> (write-only) —
+Sets the LIMIT argument.
+* <strong>interval</strong> (write-only) —
+Sets the INTERVAL argument.
 * <strong>reset&#95;counts</strong> (write-only)
 
     Resets all counters to zero.
 
-* <strong>src</strong> (read/write) — Returns or sets the SRC argument.
-* <strong>dst</strong> (read/write) — Returns or sets the DST argument.
-* <strong>summary</strong> (read-only) — Returns ping(1)-style summary information: number of packets sent and
+* <strong>src</strong> (read/write) —
+Returns or sets the SRC argument.
+* <strong>dst</strong> (read/write) —
+Returns or sets the DST argument.
+* <strong>summary</strong> (read-only) —
+Returns ping(1)-style summary information: number of packets sent and
 received, loss rate, and RTT statistics.  Only available if ICMPPingSource had
 an input.
-* <strong>rtt&#95;min</strong> (read-only) — Returns the minimum RTT observed, or 0 if no RTTs have been observed.  Only
+* <strong>rtt&#95;min</strong> (read-only) —
+Returns the minimum RTT observed, or 0 if no RTTs have been observed.  Only
 available if ICMPPingSource had an input.
-* <strong>rtt&#95;max</strong> (read-only) — Returns the maximum RTT observed, or 0 if no RTTs have been observed.  Only
+* <strong>rtt&#95;max</strong> (read-only) —
+Returns the maximum RTT observed, or 0 if no RTTs have been observed.  Only
 available if ICMPPingSource had an input.
-* <strong>rtt&#95;avg</strong> (read-only) — Returns the average RTT observed, or 0 if no RTTs have been observed.  Only
+* <strong>rtt&#95;avg</strong> (read-only) —
+Returns the average RTT observed, or 0 if no RTTs have been observed.  Only
 available if ICMPPingSource had an input.
 
 

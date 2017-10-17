@@ -59,13 +59,19 @@ ELEMENT HANDLERS
 
     
 
-* <strong>table</strong> (read-only) — Outputs a human-readable version of the current routing table.
-* <strong>lookup</strong> (read-only) — Reports the OUTput port and GW corresponding to an address.
-* <strong>add</strong> (write-only) — Adds a route to the table. Format should be &#96;<code>ADDR/MASK &#91;GW&#93; OUT</code>'.
+* <strong>table</strong> (read-only) —
+Outputs a human-readable version of the current routing table.
+* <strong>lookup</strong> (read-only) —
+Reports the OUTput port and GW corresponding to an address.
+* <strong>add</strong> (write-only) —
+Adds a route to the table. Format should be &#96;<code>ADDR/MASK &#91;GW&#93; OUT</code>'.
 Fails if a route for <code>ADDR/MASK</code> already exists.
-* <strong>set</strong> (write-only) — Sets a route, whether or not a route for the same prefix already exists.
-* <strong>remove</strong> (write-only) — Removes a route from the table. Format should be &#96;<code>ADDR/MASK</code>'.
-* <strong>ctrl</strong> (write-only) — Adds or removes a group of routes. Write &#96;<code>add</code>/<code>set ADDR/MASK &#91;GW&#93; OUT</code>' to
+* <strong>set</strong> (write-only) —
+Sets a route, whether or not a route for the same prefix already exists.
+* <strong>remove</strong> (write-only) —
+Removes a route from the table. Format should be &#96;<code>ADDR/MASK</code>'.
+* <strong>ctrl</strong> (write-only) —
+Adds or removes a group of routes. Write &#96;<code>add</code>/<code>set ADDR/MASK &#91;GW&#93; OUT</code>' to
 add a route, and &#96;<code>remove ADDR/MASK</code>' to remove a route. You can supply
 multiple commands, one per line; all commands are executed as one atomic
 operation.

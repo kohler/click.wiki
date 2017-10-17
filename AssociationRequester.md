@@ -28,17 +28,21 @@ ELEMENT HANDLERS
 
     
 
-* <strong>bssid</strong> (read/write) — The bssid to associate to
-* <strong>eth</strong> (read/write) — The station's ethernet address
-* <strong>ssid</strong> (read/write) — The ssid to associate to
-
+* <strong>bssid</strong> (read/write) —
+The bssid to associate to
+* <strong>eth</strong> (read/write) —
+The station's ethernet address
+* <strong>ssid</strong> (read/write) —
+The ssid to associate to
 * <strong>listen&#95;interval</strong> (read/write)
 
     The listen interval for the station, in milliseconds
 
-* <strong>associated read</strong> (only) — If a association response was received and its status equals 0, this will
+* <strong>associated read</strong> (only) —
+If a association response was received and its status equals 0, this will
 be true.
-* <strong>send&#95;assoc&#95;req</strong> — Sends an association request based on values of the handlers.
+* <strong>send&#95;assoc&#95;req</strong> —
+Sends an association request based on values of the handlers.
 
 
 

@@ -37,9 +37,12 @@ Arguments are:
 
     
 
-* TARGET — Integer. Target sojourn time of the packet in the queue, default value is 5 ms.
-* INTERVAL — Integer. Sliding minimum window width, the default value is 100 ms.
-* QUEUES — This argument is a space-separated list of Storage element names. CoDel will use
+* TARGET —
+Integer. Target sojourn time of the packet in the queue, default value is 5 ms.
+* INTERVAL —
+Integer. Sliding minimum window width, the default value is 100 ms.
+* QUEUES —
+This argument is a space-separated list of Storage element names. CoDel will use
 those elements' queue lengths, rather than any elements found via flow-based
 router context.
 
@@ -61,11 +64,16 @@ ELEMENT HANDLERS
 
     
 
-* <strong>target</strong> (read/write) — Returns or sets the TARGET configuration parameter.
-* <strong>interval</strong> (read/write) — Returns or sets the INTERVAL configuration parameter.
-* <strong>queues</strong> (read-only) — Returns the Queues associated with this CoDel element, listed one per line.
-* <strong>drops</strong> (read-only) — Returns the number of packets dropped so far.
-* <strong>stats</strong> (read-only) — Returns some human-readable statistics.
+* <strong>target</strong> (read/write) —
+Returns or sets the TARGET configuration parameter.
+* <strong>interval</strong> (read/write) —
+Returns or sets the INTERVAL configuration parameter.
+* <strong>queues</strong> (read-only) —
+Returns the Queues associated with this CoDel element, listed one per line.
+* <strong>drops</strong> (read-only) —
+Returns the number of packets dropped so far.
+* <strong>stats</strong> (read-only) —
+Returns some human-readable statistics.
 
 
 

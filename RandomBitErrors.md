@@ -42,7 +42,8 @@ ELEMENT HANDLERS
 
     Returns or sets the KIND parameter.
 
-* <strong>active</strong> (read/write) — Makes the element active or inactive.
+* <strong>active</strong> (read/write) —
+Makes the element active or inactive.
 
 
 

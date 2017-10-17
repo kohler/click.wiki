@@ -33,8 +33,7 @@ Keyword arguments are:
 
     
 
-* FIELDS
-
+* FIELDS —
     Space-separated list of field names. Each line of the summary dump will
     contain those fields. Valid field names, with examples, are:
            timestamp    Packet timestamp: '996033261.451094' (either
@@ -180,30 +179,38 @@ Keyword arguments are:
     for example, '<code>ip&#95;src ip&#95;dst "tcp seq"</code>'.
 
 
-* HEADER — Boolean. If true, then print any '<code>!</code>' header lines at the beginning
+* HEADER —
+Boolean. If true, then print any '<code>!</code>' header lines at the beginning
 of the dump to describe the dump format. Default is true.
-* VERBOSE — Boolean. If true, then print out a couple comments at the beginning of the
+* VERBOSE —
+Boolean. If true, then print out a couple comments at the beginning of the
 dump describing the hostname and starting time, in addition to the '<code>!data</code>'
 line describing the dumped fields. Ignored if HEADER is false. Default is
 false.
-* BANNER — String. If supplied, prints a '<code>!creator "BANNER"</code>' comment at the beginning
+* BANNER —
+String. If supplied, prints a '<code>!creator "BANNER"</code>' comment at the beginning
 of the dump. Ignored if HEADER is false.
-* BINARY — Boolean. If true, then output packet records in a binary format (explained
+* BINARY —
+Boolean. If true, then output packet records in a binary format (explained
 below). Defaults to false.
-* MULTIPACKET — Boolean. If true, and the FIELDS option doesn't contain '<code>count</code>', then
+* MULTIPACKET —
+Boolean. If true, and the FIELDS option doesn't contain '<code>count</code>', then
 generate multiple summary entries for packets with nonzero extra-packets
 annotations. For example, if MULTIPACKET is true, and a packet has
 extra-packets annotation 1, then ToIPSummaryDump will generate 2 lines for
 that packet in the dump. False by default.
-* BAD&#95;PACKETS — Boolean. If true, then print '<code>!bad MESSAGE</code>' lines for packets with bad IP,
+* BAD&#95;PACKETS —
+Boolean. If true, then print '<code>!bad MESSAGE</code>' lines for packets with bad IP,
 TCP, or UDP headers, as well as normal output.  The '<code>!bad</code>' line immediately
 precedes the corresponding packet.  Output will contain dashes '<code>-</code>' in place
 of data from bad headers.  Default is false.
-* CAREFUL&#95;TRUNC — Boolean.  If true, then print '<code>!bad truncated IP length</code>' lines for packets
+* CAREFUL&#95;TRUNC —
+Boolean.  If true, then print '<code>!bad truncated IP length</code>' lines for packets
 whose data plus extra length annotation is less than their IP length.
 <strong>Tcpdump</strong> prints '<code>truncated-ip - N bytes missing</code>' for such packets.
 Actual packet output immediately follows the '<code>!bad</code>' line.  Default is true.
-* EXTRA&#95;LENGTH — Boolean.  If false, then ignore extra length annotations.  Defaults to true.
+* EXTRA&#95;LENGTH —
+Boolean.  If false, then ignore extra length annotations.  Defaults to true.
 
 
 
@@ -391,7 +398,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>flush</strong> (write-only) — Flush all internal buffers to disk.
+* <strong>flush</strong> (write-only) —
+Flush all internal buffers to disk.
 
 
 

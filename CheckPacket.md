@@ -28,15 +28,21 @@ keyword. CheckPacket(), with no keywords, accepts every packet.
 
     
 
-* DATA — String. The contents of the packet (starting DATA&#95;OFFSET bytes in) must
+* DATA —
+String. The contents of the packet (starting DATA&#95;OFFSET bytes in) must
 exactly match DATA.
-* DATA&#95;OFFSET — Integer. Specifies the offset into the packet used for DATA matches. Default
+* DATA&#95;OFFSET —
+Integer. Specifies the offset into the packet used for DATA matches. Default
 is 0.
-* LENGTH — Integer. The packet's length must equal LENGTH.
-* LENGTH&#95;GE — Integer. The packet's length must be at least LENGTH&#95;GE.
-* LENGTH&#95;LE — Integer. The packet's length must be at most LENGTH&#95;LE. Specify at most one of
+* LENGTH —
+Integer. The packet's length must equal LENGTH.
+* LENGTH&#95;GE —
+Integer. The packet's length must be at least LENGTH&#95;GE.
+* LENGTH&#95;LE —
+Integer. The packet's length must be at most LENGTH&#95;LE. Specify at most one of
 LENGTH, LENGTH&#95;GE, and LENGTH&#95;LE.
-* ALIGNMENT — Two space-separated integers, &#96;MODULUS OFFSET'. The packet's data must be
+* ALIGNMENT —
+Two space-separated integers, &#96;MODULUS OFFSET'. The packet's data must be
 aligned OFFSET bytes off from a MODULUS-byte boundary.
 
 

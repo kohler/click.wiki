@@ -34,9 +34,12 @@ Keyword arguments are:
 
     
 
-* DROP&#95;OWN — Same as the DROP&#95;OWN parameter.
-* DROP&#95;OTHER — Same as the DROP&#95;OTHER parameter.
-* OFFSET — The ethernet header starts OFFSET bytes into the packet. Default OFFSET is 0.
+* DROP&#95;OWN —
+Same as the DROP&#95;OWN parameter.
+* DROP&#95;OTHER —
+Same as the DROP&#95;OTHER parameter.
+* OFFSET —
+The ethernet header starts OFFSET bytes into the packet. Default OFFSET is 0.
 
 
 

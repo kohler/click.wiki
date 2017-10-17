@@ -29,7 +29,8 @@ Keyword arguments are:
 
     
 
-* IDENTIFIER — Integer (also stored in network byte order). Determines the ICMP identifier
+* IDENTIFIER —
+Integer (also stored in network byte order). Determines the ICMP identifier
 field in emitted ICMP packets. Default is 0.
 
 
@@ -42,8 +43,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>src</strong> (read/write) — Returns or sets the SRC argument.
-* <strong>dst</strong> (read/write) — Returns or sets the DST argument.
+* <strong>src</strong> (read/write) —
+Returns or sets the SRC argument.
+* <strong>dst</strong> (read/write) —
+Returns or sets the DST argument.
 
 
 

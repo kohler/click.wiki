@@ -43,8 +43,7 @@ Keyword arguments are:
 
     
 
-* NOTIFIER
-
+* NOTIFIER —
     The name of an AggregateNotifier element, like [AggregateIPFlows](AggregateIPFlows). If given,
     then IPFlowRawSockets will ask the element for notification when flows are
     deleted. It uses that notification to free its state early. It's a very good
@@ -53,12 +52,15 @@ Keyword arguments are:
     An AggregateNotifier in the data path is mandatory anyway. See below
     for an example usage of this element.
 
-* SNAPLEN — Unsigned integer. Maximum receive packet length. This value represents
+* SNAPLEN —
+Unsigned integer. Maximum receive packet length. This value represents
 the MRU of the IPFlowSocket. Packets larger than SNAPLEN will be
 truncated.
-* PCAP — Boolean. Whether to use libpcap for packet capture. Libpcap is
+* PCAP —
+Boolean. Whether to use libpcap for packet capture. Libpcap is
 unnecessary for capturing packets on PlanetLab Linux. Default is true.
-* HEADROOM — Unsigned Integer. Amount of headroom to reserve in packets created
+* HEADROOM —
+Unsigned Integer. Amount of headroom to reserve in packets created
 by this element. This could be useful for encapsulation protocols
 which add headers to the packet, and can avoid expensive push
 operations later in the packet's life.

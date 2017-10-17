@@ -28,35 +28,48 @@ Keyword arguments are:
 
     
 
-* CONTENTS — Determines whether the packet data is printed. It may be &#96;NONE' (do not print
+* CONTENTS —
+Determines whether the packet data is printed. It may be &#96;NONE' (do not print
 packet data), &#96;HEX' (print packet data in hexadecimal), or &#96;ASCII' (print
 packet data in plaintext). Default is &#96;NONE'.
-* PAYLOAD — Like CONTENTS, but prints only the packet payload, rather than the entire
+* PAYLOAD —
+Like CONTENTS, but prints only the packet payload, rather than the entire
 packet. Specify at most one of CONTENTS and PAYLOAD.
-* MAXLENGTH — If CONTENTS or PAYLOAD printing is on, then MAXLENGTH determines the maximum
+* MAXLENGTH —
+If CONTENTS or PAYLOAD printing is on, then MAXLENGTH determines the maximum
 number of bytes to print. -1 means print the entire packet or payload. Default
 is 1500.
-* ID — Boolean. Determines whether to print each packet's IP ID field. Default is
+* ID —
+Boolean. Determines whether to print each packet's IP ID field. Default is
 false.
-* TTL — Boolean. Determines whether to print each packet's IP TOS field. Default is
+* TTL —
+Boolean. Determines whether to print each packet's IP TOS field. Default is
 false.
-* TOS — Boolean. Determines whether to print each packet's IP TOS field. Default is
+* TOS —
+Boolean. Determines whether to print each packet's IP TOS field. Default is
 false.
-* LENGTH — Boolean. Determines whether to print each packet's IP length field. Default is
+* LENGTH —
+Boolean. Determines whether to print each packet's IP length field. Default is
 false.
-* TIMESTAMP — Boolean. Determines whether to print each packet's timestamp in seconds since
+* TIMESTAMP —
+Boolean. Determines whether to print each packet's timestamp in seconds since
 1970. Default is true.
-* AGGREGATE — Boolean. Determines whether to print each packet's aggregate annotation.
+* AGGREGATE —
+Boolean. Determines whether to print each packet's aggregate annotation.
 Default is false.
-* PAINT — Boolean. Determines whether to print each packet's paint annotation. Default is false.
-* SWAP — Boolean. Determines whether to print ICMP sequence and ID numbers in
+* PAINT —
+Boolean. Determines whether to print each packet's paint annotation. Default is false.
+* SWAP —
+Boolean. Determines whether to print ICMP sequence and ID numbers in
 network order. Default is true. The RFC does not require these
 two-byte values to be sent in any particular byte order. When Click
 was originally designed, Linux/i386 wrote ping sequence numbers in
 host byte order (often little endian), but it uses network order now.
-* OUTFILE — String. Only available at user level. Print information to the file specified
+* OUTFILE —
+String. Only available at user level. Print information to the file specified
 by OUTFILE instead of standard error.
-* ACTIVE — Boolean.  If false, then don't print messages.  Default is true.
+* ACTIVE —
+Boolean.  If false, then don't print messages.  Default is true.
 
 
 

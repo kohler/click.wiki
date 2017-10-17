@@ -24,7 +24,8 @@ Keyword arguments are:
 
     
 
-* TYPE — Sets the type of delta.  The default is <code>RANGE</code>, which means the delta
+* TYPE —
+Sets the type of delta.  The default is <code>RANGE</code>, which means the delta
 relative to the first nonzero packet timestamp encountered.  Other
 possibilities are <code>NOW</code>, which means the delta between its current timestamp
 and now, and <code>FIRST</code>, which means the delta between its first timestamp
@@ -40,8 +41,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>first</strong> (read-only) — Returns the earliest nonzero timestamp observed, if any.
-* <strong>reset</strong> (write-only) — Clears the timestamp record. Future packet timestamps will be measured
+* <strong>first</strong> (read-only) —
+Returns the earliest nonzero timestamp observed, if any.
+* <strong>reset</strong> (write-only) —
+Clears the timestamp record. Future packet timestamps will be measured
 relative to the next nonzero timestamp encountered.
 
 

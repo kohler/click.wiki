@@ -34,8 +34,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>table</strong> (read-only) — Outputs a human-readable version of the current routing table.
-* <strong>lookup</strong> (read-only) — Reports the OUTput port and GW corresponding to an address.
+* <strong>table</strong> (read-only) —
+Outputs a human-readable version of the current routing table.
+* <strong>lookup</strong> (read-only) —
+Reports the OUTput port and GW corresponding to an address.
 
 
 

@@ -29,14 +29,18 @@ Keyword arguments are:
 
     
 
-* MAX&#95;TRIES — Unsigned integer, > 0.  Send the packet up to this many times
+* MAX&#95;TRIES —
+Unsigned integer, > 0.  Send the packet up to this many times
 before giving up.  Default is 16.  This includes the initial
 transmission.
-* TIMEOUT — Unsigned integer, > 0.  Milliseconds.  Wait this long before
+* TIMEOUT —
+Unsigned integer, > 0.  Milliseconds.  Wait this long before
 resending the packet.  Default is 10.
-* HISTORY&#95;SZ — Unsigned integer.  Number of most recent packets for which to
+* HISTORY&#95;SZ —
+Unsigned integer.  Number of most recent packets for which to
 remember retry data.  Defaults to 500.
-* VERBOSE — Boolean.  Be noisy.  True by default.
+* VERBOSE —
+Boolean.  Be noisy.  True by default.
 
 
 
@@ -48,9 +52,12 @@ ELEMENT HANDLERS
 
     
 
-* <strong>summary</strong> (read-only) — Print summary of packet retry statistics
-* <strong>history</strong> (read-only) — Print packet retry history.
-* <strong>clear</strong> (write-only) — Clear out packet retry history.
+* <strong>summary</strong> (read-only) —
+Print summary of packet retry statistics
+* <strong>history</strong> (read-only) —
+Print packet retry history.
+* <strong>clear</strong> (write-only) —
+Clear out packet retry history.
 
 
 

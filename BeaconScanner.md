@@ -28,9 +28,12 @@ ELEMENT HANDLERS
 
     
 
-* <strong>scan read</strong> (only) — Statistics about access points that the element has received beacons from.
-* <strong>reset</strong> (read/write) — Clear the list of access points.
-* <strong>channel</strong> — If the channel is greater than 0, it will only record statistics for
+* <strong>scan read</strong> (only) —
+Statistics about access points that the element has received beacons from.
+* <strong>reset</strong> (read/write) —
+Clear the list of access points.
+* <strong>channel</strong> —
+If the channel is greater than 0, it will only record statistics for
 beacons received with that channel in the packet.
 If channel is 0, it will record statistics for all beacons received.
 If channel is less than 0, it will discard all beaconds

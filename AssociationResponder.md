@@ -22,10 +22,14 @@ Keyword arguments are:
 
     
 
-* CHANNEL — The wireless channel it is operating on.
-* SSID — The SSID of the access point.
-* BSSID — An Ethernet Address (usually the same as the ethernet address of the wireless card).
-* INTERVAL — how often beacon packets are sent, in milliseconds.
+* CHANNEL —
+The wireless channel it is operating on.
+* SSID —
+The SSID of the access point.
+* BSSID —
+An Ethernet Address (usually the same as the ethernet address of the wireless card).
+* INTERVAL —
+how often beacon packets are sent, in milliseconds.
 
 
 

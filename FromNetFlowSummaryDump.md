@@ -31,20 +31,26 @@ Keyword arguments are:
 
     
 
-* STOP — Boolean. If true, then FromNetFlowSummaryDump will ask the router to stop when
+* STOP —
+Boolean. If true, then FromNetFlowSummaryDump will ask the router to stop when
 it is done reading. Default is false.
-* ACTIVE — Boolean. If false, then FromNetFlowSummaryDump will not emit packets (until
+* ACTIVE —
+Boolean. If false, then FromNetFlowSummaryDump will not emit packets (until
 the &#96;<code>active</code>' handler is written). Default is true.
-* ZERO — Boolean. If true (the default), then emitted packet data is zero, except for
+* ZERO —
+Boolean. If true (the default), then emitted packet data is zero, except for
 data set by the dump. If false, this data is random garbage.
-* MULTIPACKET — Boolean. If true, then generate multiple packets for each flow, according to
+* MULTIPACKET —
+Boolean. If true, then generate multiple packets for each flow, according to
 the flow's packet count. Packet timestamps vary smoothly from the flow start
 timestamp to the flow end timestamp. Default is false.
-* LINK — Sets the interface type used to set the paint annotation.  Can be "input",
+* LINK —
+Sets the interface type used to set the paint annotation.  Can be "input",
 "output", or "both", which means the upper 4 bits of the annotation are the
 input interface and the lower 4 bits are the output interface.  Too-large
 interface numbers are pinned at 255 (or 15, for "both").  Default is "input".
-* TIMING — Boolean.  If true, FromNetDlowSummaryDump tries to maintain the timing of the
+* TIMING —
+Boolean.  If true, FromNetDlowSummaryDump tries to maintain the timing of the
 original packet stream.  TIMING is false by default.
 
 Only available in user-level processes.
@@ -99,11 +105,15 @@ ELEMENT HANDLERS
 
     
 
-* <strong>active</strong> (read/write) — Value is a Boolean.
-* <strong>encap</strong> (read-only) — Returns &#96;IP'. Useful for ToDump's USE&#95;ENCAP&#95;FROM option.
-* <strong>filesize</strong> (read-only) — Returns the length of the NetFlow summary file, in bytes, or "-" if that
+* <strong>active</strong> (read/write) —
+Value is a Boolean.
+* <strong>encap</strong> (read-only) —
+Returns &#96;IP'. Useful for ToDump's USE&#95;ENCAP&#95;FROM option.
+* <strong>filesize</strong> (read-only) —
+Returns the length of the NetFlow summary file, in bytes, or "-" if that
 length cannot be determined.
-* <strong>filepos</strong> (read-only) — Returns FromNetFlowSummaryDump's position in the file, in bytes.
+* <strong>filepos</strong> (read-only) —
+Returns FromNetFlowSummaryDump's position in the file, in bytes.
 
 
 

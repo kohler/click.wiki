@@ -25,8 +25,10 @@ and tcp), length (ip length), and tcp sequence number (for all fragments except
 the first).  This means that TCPFragmenter can operate on packets that have
 ethernet headers, and all ethernet headers will be copied to each fragment.
 
-* MTU — Unsigned. If MTU is non-zero, then fragment every packet larger than MTU.
-* MTU&#95;ANNO — Two Byte Annotation. If specified and annotation is non zero, then
+* MTU —
+Unsigned. If MTU is non-zero, then fragment every packet larger than MTU.
+* MTU&#95;ANNO —
+Two Byte Annotation. If specified and annotation is non zero, then
 fragment every packet larger than the annotation's value.
 
 

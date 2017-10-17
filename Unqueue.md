@@ -27,11 +27,13 @@ Keyword arguments are:
 
     
 
-* ACTIVE — If false, does nothing (doesn't pull packets). One possible use
+* ACTIVE —
+If false, does nothing (doesn't pull packets). One possible use
 is to set ACTIVE to false in the configuration, and later
 change it to true with a handler from DriverManager element.
 The default value is true.
-* LIMIT — If positive, then at most LIMIT packets are pulled.  The default is -1, which
+* LIMIT —
+If positive, then at most LIMIT packets are pulled.  The default is -1, which
 means there is no limit.
 
 
@@ -44,12 +46,17 @@ ELEMENT HANDLERS
 
     
 
-* <strong>count</strong> (read-only) — Returns the count of packets that have passed through Unqueue.
-* <strong>reset</strong> (write-only) — Resets the count to 0.  This may reschedule the Unqueue to pull LIMIT more
+* <strong>count</strong> (read-only) —
+Returns the count of packets that have passed through Unqueue.
+* <strong>reset</strong> (write-only) —
+Resets the count to 0.  This may reschedule the Unqueue to pull LIMIT more
 packets.
-* <strong>active</strong> (read/write) — Same as the ACTIVE keyword.
-* <strong>limit</strong> (read/write) — Same as the LIMIT keyword.
-* <strong>burst</strong> (read/write) — Same as the BURST keyword.
+* <strong>active</strong> (read/write) —
+Same as the ACTIVE keyword.
+* <strong>limit</strong> (read/write) —
+Same as the LIMIT keyword.
+* <strong>burst</strong> (read/write) —
+Same as the BURST keyword.
 
 
 

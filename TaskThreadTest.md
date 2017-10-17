@@ -28,13 +28,18 @@ Keyword arguments are:
 
     
 
-* N — Unsigned integer. Number of tasks. Default is 4096.
-* FREE — Unsigned integer. Number of tasks to delete and recreate on each main-task
+* N —
+Unsigned integer. Number of tasks. Default is 4096.
+* FREE —
+Unsigned integer. Number of tasks to delete and recreate on each main-task
 scheduling. Default is 128.
-* CHANGE — Unsigned integer. Number of tasks to change threads on each main-task
+* CHANGE —
+Unsigned integer. Number of tasks to change threads on each main-task
 scheduling. Default is 1024.
-* MAIN&#95;TICKETS — Unsigned integer. Scheduling priority for the main task.
-* PROGRESS — Unsigned integer. If nonzero, print periodic progress reports, the more
+* MAIN&#95;TICKETS —
+Unsigned integer. Scheduling priority for the main task.
+* PROGRESS —
+Unsigned integer. If nonzero, print periodic progress reports, the more
 often the lower the number. Default is 0.
 
 
@@ -47,7 +52,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>runs</strong> (read-only) — Space-separated array of counters. How many times a task has run on each
+* <strong>runs</strong> (read-only) —
+Space-separated array of counters. How many times a task has run on each
 thread.
 
 

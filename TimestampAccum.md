@@ -30,13 +30,13 @@ ELEMENT HANDLERS
 
     
 
-* <strong>count</strong> (read-only) — Returns the number of packets that have passed.
-* <strong>time</strong> (read-only) — Returns the accumulated timestamp difference for all passing packets.
-
+* <strong>count</strong> (read-only) —
+Returns the number of packets that have passed.
+* <strong>time</strong> (read-only) —
+Returns the accumulated timestamp difference for all passing packets.
 * <strong>average&#95;time</strong> (read-only)
 
     Returns the average timestamp difference over all passing packets.
-
 
 * <strong>reset&#95;counts</strong> (write-only)
 

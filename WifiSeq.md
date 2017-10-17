@@ -22,10 +22,13 @@ Arguments are:
 
     
 
-* OFFSET — How many bytes in the packet to put the seuqnce number. Default is 22.
-* BYTES — How many bytes the sequence number should use. Values can be
+* OFFSET —
+How many bytes in the packet to put the seuqnce number. Default is 22.
+* BYTES —
+How many bytes the sequence number should use. Values can be
 2 or 4. Default is 2.
-* SHIFT — How many bits to shift the sequence number before setting the value in the packet.
+* SHIFT —
+How many bits to shift the sequence number before setting the value in the packet.
 Default is 4.
 
 
@@ -38,7 +41,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>seq</strong> (read/write) — Sets or reads the next sequence number
+* <strong>seq</strong> (read/write) —
+Sets or reads the next sequence number
 
 
 

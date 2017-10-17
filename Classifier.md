@@ -75,8 +75,7 @@ ELEMENT HANDLERS
 
     
 
-* <strong>program</strong> (read-only)
-
+* <strong>program</strong> (read-only) —
     Returns a human-readable definition of the program the Classifier element
     is using to classify packets. At each step in the program, four bytes
     of packet data are ANDed with a mask and compared against four bytes of

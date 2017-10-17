@@ -29,13 +29,16 @@ Keyword arguments are:
 
     
 
-* BURST — Integer. Maximum number of packets to pull per scheduling. Defaults to 1.
-* METHOD — Word. Defines the method [ToDevice](ToDevice) will use to write packets to the
+* BURST —
+Integer. Maximum number of packets to pull per scheduling. Defaults to 1.
+* METHOD —
+Word. Defines the method [ToDevice](ToDevice) will use to write packets to the
 device. Linux targets generally support PCAP and LINUX; other targets
 support PCAP or, occasionally, other methods. Defaults to the method
 specified for a matching [FromDevice](FromDevice), or the first supported
 method among NETMAP, PCAP, DEVBPF, LINUX and PCAPFD otherwise.
-* DEBUG — Boolean.  If true, print out debug messages.
+* DEBUG —
+Boolean.  If true, print out debug messages.
 
 This element is only available at user level.
 

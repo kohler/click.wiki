@@ -26,18 +26,23 @@ Regular arguments are:
 
     
 
-* IP — This node's IP address.
-* LINKTABLE — A LinkTable element which will function as a link cache for the protocol.
+* IP —
+This node's IP address.
+* LINKTABLE —
+A LinkTable element which will function as a link cache for the protocol.
 
 Keywords arguments are:
 
     
 
-* OUTQUEUE — A SimpleQueue from which the DSRRouteTable element will "yank" packets in the
+* OUTQUEUE —
+A SimpleQueue from which the DSRRouteTable element will "yank" packets in the
 event of a transmission error or received route error message.
-* METRIC — A GridGenericMetric element to use for obtaining link metrics.  If
+* METRIC —
+A GridGenericMetric element to use for obtaining link metrics.  If
 not specified, minimum hop-count is used.
-* USE&#95;BLACKLIST — Boolean.  Whether or not to perform "blacklisting" of links that appear to be
+* USE&#95;BLACKLIST —
+Boolean.  Whether or not to perform "blacklisting" of links that appear to be
 unidirectional.  See Section 4.6 of the IETF draft.  Default is true.
 
 

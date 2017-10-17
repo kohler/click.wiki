@@ -43,22 +43,29 @@ Keyword arguments are:
 
     
 
-* CHECKSUM — Boolean. If true, then check each packet's checksum for validity; if false, do
+* CHECKSUM —
+Boolean. If true, then check each packet's checksum for validity; if false, do
 not check the checksum. Default is true.
-* OFFSET — Unsigned integer. Byte position at which the IP header begins. Default is 0.
-* BADSRC — Space-separated list of IP addresses. CheckIPHeader will drop packets whose
+* OFFSET —
+Unsigned integer. Byte position at which the IP header begins. Default is 0.
+* BADSRC —
+Space-separated list of IP addresses. CheckIPHeader will drop packets whose
 source address is on this list (but see GOODDST below). Default is empty.
-* GOODDST — Space-separated list of IP addresses. CheckIPHeader exempts packets whose
+* GOODDST —
+Space-separated list of IP addresses. CheckIPHeader exempts packets whose
 destination address is on this list from BADSRC processing. Default is empty.
-* INTERFACES — Space-separated list of IP addresses with network prefixes, meant to represent
+* INTERFACES —
+Space-separated list of IP addresses with network prefixes, meant to represent
 this router's interface addresses. This argument specifies both BADSRC and
 GOODDST. Specifically, the argument "INTERFACES 18.26.4.9/24 18.32.9.44/28"
 acts like a BADSRC of "18.26.4.255 18.32.9.47 0.0.0.0 255.255.255.255" -- the
 set of broadcast addresses for this router -- and a GOODDST of "18.26.4.9
 18.32.9.44". Default is not given.
-* VERBOSE — Boolean. If it is true, then a message will be printed for every erroneous
+* VERBOSE —
+Boolean. If it is true, then a message will be printed for every erroneous
 packet, rather than just the first. False by default.
-* DETAILS — Boolean. If it is true, then CheckIPHeader will maintain detailed counts of
+* DETAILS —
+Boolean. If it is true, then CheckIPHeader will maintain detailed counts of
 how many packets were dropped for each possible reason, accessible through the
 <code>drop&#95;details</code> handler. False by default.
 
@@ -85,8 +92,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>drops</strong> (read-only) — Returns the number of incorrect packets CheckIPHeader has seen.
-
+* <strong>drops</strong> (read-only) —
+Returns the number of incorrect packets CheckIPHeader has seen.
 * <strong>drop&#95;details</strong> (read-only)
 
     Returns a text file showing how many erroneous packets CheckIPHeader has seen,

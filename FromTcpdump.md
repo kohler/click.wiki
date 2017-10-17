@@ -38,15 +38,20 @@ Keyword arguments are:
 
     
 
-* STOP — Boolean. If true, then FromTcpdump will ask the router to stop when it
+* STOP —
+Boolean. If true, then FromTcpdump will ask the router to stop when it
 is done reading. Default is false.
-* ACTIVE — Boolean. If false, then FromTcpdump will not emit packets (until the
+* ACTIVE —
+Boolean. If false, then FromTcpdump will not emit packets (until the
 &#96;<code>active</code>' handler is written). Default is true.
-* ZERO — Boolean. Determines the contents of packet data not set by the dump. If true
+* ZERO —
+Boolean. Determines the contents of packet data not set by the dump. If true
 (the default), this data is zero. If false, it is random garbage.
-* CHECKSUM — Boolean. If true, then output packets' IP, TCP, and UDP checksums are set. If
+* CHECKSUM —
+Boolean. If true, then output packets' IP, TCP, and UDP checksums are set. If
 false (the default), the checksum fields contain random garbage.
-* SAMPLE — Unsigned real number between 0 and 1. FromTcpdump will output each
+* SAMPLE —
+Unsigned real number between 0 and 1. FromTcpdump will output each
 packet with probability SAMPLE. Default is 1. FromTcpdump uses
 fixed-point arithmetic, so the actual sampling probability may differ
 substantially from the requested sampling probability. Use the
@@ -78,12 +83,17 @@ ELEMENT HANDLERS
 
     Returns the sampling probability (see the SAMPLE keyword argument).
 
-* <strong>active</strong> (read/write) — Value is a Boolean.
-* <strong>encap</strong> (read-only) — Returns &#96;IP'. Useful for ToDump's USE&#95;ENCAP&#95;FROM option.
-* <strong>filesize</strong> (read-only) — Returns the length of the FromTcpdump file, in bytes, or "-" if that
+* <strong>active</strong> (read/write) —
+Value is a Boolean.
+* <strong>encap</strong> (read-only) —
+Returns &#96;IP'. Useful for ToDump's USE&#95;ENCAP&#95;FROM option.
+* <strong>filesize</strong> (read-only) —
+Returns the length of the FromTcpdump file, in bytes, or "-" if that
 length cannot be determined.
-* <strong>filepos</strong> (read-only) — Returns FromTcpdump's position in the file, in bytes.
-* <strong>stop</strong> (write-only) — When written, sets &#96;active' to false and stops the driver.
+* <strong>filepos</strong> (read-only) —
+Returns FromTcpdump's position in the file, in bytes.
+* <strong>stop</strong> (write-only) —
+When written, sets &#96;active' to false and stops the driver.
 
 
 

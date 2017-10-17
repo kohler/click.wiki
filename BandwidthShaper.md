@@ -32,7 +32,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>rate</strong> (read/write) — Returns or sets the RATE parameter.
+* <strong>rate</strong> (read/write) —
+Returns or sets the RATE parameter.
 
 
 

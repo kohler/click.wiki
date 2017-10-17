@@ -23,10 +23,14 @@ Keyword arguments are:
 
     
 
-* CHANNEL — Argument is an integer for what channel this configuration is operating on.
-* SSID — Argument is a string.
-* BSSID — Argument is an Ethernet Address.
-* INTERVAL — Beacon interval for access points, in milliseconds.
+* CHANNEL —
+Argument is an integer for what channel this configuration is operating on.
+* SSID —
+Argument is a string.
+* BSSID —
+Argument is an Ethernet Address.
+* INTERVAL —
+Beacon interval for access points, in milliseconds.
 
 
 
@@ -38,10 +42,14 @@ ELEMENT HANDLERS
 
     
 
-* <strong>ssid</strong> (read/write) — Same as 'SSID'.
-* <strong>channel</strong> (read/write) — Same as 'CHANNEL'.
-* <strong>bssid</strong> (read/write) — Same as 'BSSID'.
-* <strong>interval</strong> (read/write) — Same as 'INTERVAL'.
+* <strong>ssid</strong> (read/write) —
+Same as 'SSID'.
+* <strong>channel</strong> (read/write) —
+Same as 'CHANNEL'.
+* <strong>bssid</strong> (read/write) —
+Same as 'BSSID'.
+* <strong>interval</strong> (read/write) —
+Same as 'INTERVAL'.
 
 
 

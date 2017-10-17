@@ -34,7 +34,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>send</strong> (write-only) — Expects a string "saddr sport daddr dport seqno ackno bits &#91;count stop&#93;".
+* <strong>send</strong> (write-only) —
+Expects a string "saddr sport daddr dport seqno ackno bits &#91;count stop&#93;".
 "saddr sport daddr dport seqno ackno" have their obvious meanings.  "bits"
 is the value of the 6 TCP flags.  The optional "count" argument is the
 number of packets to send.  The optional "stop" argument is a Boolean; if

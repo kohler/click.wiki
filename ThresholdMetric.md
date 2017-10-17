@@ -36,11 +36,13 @@ Keywords arguments are:
 
     
 
-* TWOWAY — Boolean.  If true, both directions of a link must have a delivery
+* TWOWAY —
+Boolean.  If true, both directions of a link must have a delivery
 ratio greater than the threshold for the link to be good.  If
 false, only require the forward direction to have a delivery ratio
 greater than the threshold.  Defaults to false.
-* THRESH — Unsigned.  Delivery ratio threshold as a percentage (0--100).
+* THRESH —
+Unsigned.  Delivery ratio threshold as a percentage (0--100).
 Defaults to 63%, which is roughly 5/8, the threshold used in the
 DARPA PRNet.
 

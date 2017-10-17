@@ -46,8 +46,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>src</strong> (read/write) — Return or set the SRC parameter.
-* <strong>dst</strong> (read/write) — Return or set the DST parameter.
+* <strong>src</strong> (read/write) —
+Return or set the SRC parameter.
+* <strong>dst</strong> (read/write) —
+Return or set the DST parameter.
 
 
 

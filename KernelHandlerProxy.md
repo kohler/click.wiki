@@ -28,7 +28,8 @@ Keyword arguments are:
 
     
 
-* VERBOSE — Boolean. If true, print chatter messages when read handlers fail. (Errors with
+* VERBOSE —
+Boolean. If true, print chatter messages when read handlers fail. (Errors with
 write handlers are reported to the supplied ErrorHandler, but read handlers
 don't take an ErrorHandler argument.) Default is false.
 

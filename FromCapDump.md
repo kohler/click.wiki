@@ -52,26 +52,33 @@ Keyword arguments are:
 
     
 
-* STOP — Boolean. If true, then FromCapDump will ask the router to stop when it
+* STOP —
+Boolean. If true, then FromCapDump will ask the router to stop when it
 is done reading. Default is false.
-* ACTIVE — Boolean. If false, then FromCapDump will not emit packets (until the
+* ACTIVE —
+Boolean. If false, then FromCapDump will not emit packets (until the
 &#96;<code>active</code>' handler is written). Default is true.
-* ZERO — Boolean. Determines the contents of packet data not set by the dump. If true
+* ZERO —
+Boolean. Determines the contents of packet data not set by the dump. If true
 (the default), this data is zero. If false, it is random garbage.
-* CHECKSUM — Boolean. If true, then output packets' IP, TCP, and UDP checksums are set. If
+* CHECKSUM —
+Boolean. If true, then output packets' IP, TCP, and UDP checksums are set. If
 false (the default), the checksum fields contain random garbage.
-* SAMPLE — Unsigned real number between 0 and 1. FromCapDump will output each
+* SAMPLE —
+Unsigned real number between 0 and 1. FromCapDump will output each
 packet with probability SAMPLE. Default is 1. FromCapDump uses
 fixed-point arithmetic, so the actual sampling probability may differ
 substantially from the requested sampling probability. Use the
 <code>sampling&#95;prob</code> handler to find out the actual probability. If MULTIPACKET is
 true, then the sampling probability applies separately to the multiple packets
 generated per record.
-* FLOWID — String, containing a space-separated flow ID (source address, source port,
+* FLOWID —
+String, containing a space-separated flow ID (source address, source port,
 destination address, destination port, and, optionally, protocol). Defines the
 IP addresses and ports on output packets.  If no FLOWID is given, FromCapDump
 uses <code>1.0.0.1 1 2.0.0.2 2</code>.
-* AGGREGATE — Unsigned integer.  Defines the aggregate annotation for output packets.
+* AGGREGATE —
+Unsigned integer.  Defines the aggregate annotation for output packets.
 Default is 1.
 
 Only available in user-level processes.
@@ -100,12 +107,17 @@ ELEMENT HANDLERS
 
     Returns the sampling probability (see the SAMPLE keyword argument).
 
-* <strong>active</strong> (read/write) — Value is a Boolean.
-* <strong>encap</strong> (read-only) — Returns 'IP'. Useful for ToDump's USE&#95;ENCAP&#95;FROM option.
-* <strong>filesize</strong> (read-only) — Returns the length of the FromCapDump file, in bytes, or "-" if that
+* <strong>active</strong> (read/write) —
+Value is a Boolean.
+* <strong>encap</strong> (read-only) —
+Returns 'IP'. Useful for ToDump's USE&#95;ENCAP&#95;FROM option.
+* <strong>filesize</strong> (read-only) —
+Returns the length of the FromCapDump file, in bytes, or "-" if that
 length cannot be determined.
-* <strong>filepos</strong> (read-only) — Returns FromCapDump's position in the file, in bytes.
-* <strong>stop</strong> (write-only) — When written, sets &#96;active' to false and stops the driver.
+* <strong>filepos</strong> (read-only) —
+Returns FromCapDump's position in the file, in bytes.
+* <strong>stop</strong> (write-only) —
+When written, sets &#96;active' to false and stops the driver.
 
 
 

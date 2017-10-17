@@ -29,7 +29,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>drops</strong> (read-only) — How many packets had the WIFI&#95;EXTRA&#95;TX&#95;FAIL flag set.
+* <strong>drops</strong> (read-only) —
+How many packets had the WIFI&#95;EXTRA&#95;TX&#95;FAIL flag set.
 
 
 

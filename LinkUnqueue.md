@@ -44,10 +44,14 @@ ELEMENT HANDLERS
 
     
 
-* <strong>latency</strong> (read-only) — The LATENCY argument.
-* <strong>bandwidth</strong> (read-only) — The BANDWIDTH argument.
-* <strong>size</strong> (read-only) — The number of packets currently in, or partially in, the emulated link.
-* <strong>reset</strong> (write-only) — When written, drops all packets in, or partially in, the emulated link.
+* <strong>latency</strong> (read-only) —
+The LATENCY argument.
+* <strong>bandwidth</strong> (read-only) —
+The BANDWIDTH argument.
+* <strong>size</strong> (read-only) —
+The number of packets currently in, or partially in, the emulated link.
+* <strong>reset</strong> (write-only) —
+When written, drops all packets in, or partially in, the emulated link.
 
 
 

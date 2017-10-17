@@ -25,10 +25,12 @@ Keyword arguments are:
 
     
 
-* COUNT&#95;CALL — Argument is &#96;<em>N</em> <em>HANDLER</em> &#91;<em>VALUE</em>&#93;'. When the packet count reaches <em>N</em>,
+* COUNT&#95;CALL —
+Argument is &#96;<em>N</em> <em>HANDLER</em> &#91;<em>VALUE</em>&#93;'. When the packet count reaches <em>N</em>,
 call the write handler <em>HANDLER</em> with value <em>VALUE</em> before emitting the
 packet.
-* BYTE&#95;COUNT&#95;CALL — Argument is &#96;<em>N</em> <em>HANDLER</em> &#91;<em>VALUE</em>&#93;'. When the byte count reaches or
+* BYTE&#95;COUNT&#95;CALL —
+Argument is &#96;<em>N</em> <em>HANDLER</em> &#91;<em>VALUE</em>&#93;'. When the byte count reaches or
 exceeds <em>N</em>, call the write handler <em>HANDLER</em> with value <em>VALUE</em> before
 emitting the packet.
 
@@ -42,42 +44,38 @@ ELEMENT HANDLERS
 
     
 
-* <strong>count</strong> (read-only) — Returns the number of packets that have passed through since the last reset.
-
+* <strong>count</strong> (read-only) —
+Returns the number of packets that have passed through since the last reset.
 * <strong>byte&#95;count</strong> (read-only)
 
     Returns the number of bytes that have passed through since the last reset.
 
-* <strong>rate</strong> (read-only) — Returns the recent arrival rate, measured by exponential
+* <strong>rate</strong> (read-only) —
+Returns the recent arrival rate, measured by exponential
 weighted moving average, in packets per second.
-
 * <strong>bit&#95;rate</strong> (read-only)
 
     Returns the recent arrival rate, measured by exponential
     weighted moving average, in bits per second.
-
 
 * <strong>byte&#95;rate</strong> (read-only)
 
     Returns the recent arrival rate, measured by exponential
     weighted moving average, in bytes per second.
 
-
 * <strong>reset&#95;counts</strong> (write-only)
 
     Resets the counts and rates to zero.
 
-* <strong>reset</strong> (write-only) — Same as 'reset&#95;counts'.
-
+* <strong>reset</strong> (write-only) —
+Same as 'reset&#95;counts'.
 * <strong>count&#95;call</strong> (write-only)
 
     Writes a new COUNT&#95;CALL argument. The handler can be omitted.
 
-
 * <strong>byte&#95;count&#95;call</strong> (write-only)
 
     Writes a new BYTE&#95;COUNT&#95;CALL argument. The handler can be omitted.
-
 
 * <strong>CLICK&#95;LLRPC&#95;GET&#95;RATE</strong> (llrpc)
 
@@ -85,12 +83,10 @@ weighted moving average, in packets per second.
     arrival rate (measured by exponential weighted moving average) in
     packets per second.
 
-
 * <strong>CLICK&#95;LLRPC&#95;GET&#95;COUNT</strong> (llrpc)
 
     Argument is a pointer to an integer that must be 0 (packet count) or 1 (byte
     count). Returns the current packet or byte count.
-
 
 * <strong>CLICK&#95;LLRPC&#95;GET&#95;COUNTS</strong> (llrpc)
 

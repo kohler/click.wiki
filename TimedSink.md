@@ -29,7 +29,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>interval</strong> (read/write) — Returns or sets the INTERVAL parameter.
+* <strong>interval</strong> (read/write) —
+Returns or sets the INTERVAL parameter.
 
 
 

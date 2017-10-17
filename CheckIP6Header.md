@@ -30,10 +30,12 @@ Keyword arguments are:
 
     
 
-* BADADDRS — The BADADDRS argument is a space-separated list of IP6 addresses that are
+* BADADDRS —
+The BADADDRS argument is a space-separated list of IP6 addresses that are
 not to be tolerated as source addresses. 0::0 is a bad address for routers,
 for example, but okay for link local packets.
-* OFFSET — Unsigned integer. Byte position at which the IP6 header begins. Default is 0.
+* OFFSET —
+Unsigned integer. Byte position at which the IP6 header begins. Default is 0.
 
 
 

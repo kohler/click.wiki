@@ -26,9 +26,11 @@ Keyword arguments are:
 
     
 
-* ACTIVE — Boolean. If false, then Discard does not pull packets. Default is true.
+* ACTIVE —
+Boolean. If false, then Discard does not pull packets. Default is true.
 Only meaningful in pull context.
-* BURST — Unsigned. Number of packets to pull per scheduling. Default is 1. Only
+* BURST —
+Unsigned. Number of packets to pull per scheduling. Default is 1. Only
 meaningful in pull context.
 
 
@@ -41,10 +43,11 @@ ELEMENT HANDLERS
 
     
 
-* <strong>active</strong> (read/write) — Returns or sets the ACTIVE parameter.  Only present if Discard is in pull
+* <strong>active</strong> (read/write) —
+Returns or sets the ACTIVE parameter.  Only present if Discard is in pull
 context.
-* <strong>count</strong> (read-only) — Returns the number of packets discarded.
-
+* <strong>count</strong> (read-only) —
+Returns the number of packets discarded.
 * <strong>reset&#95;counts</strong> (write-only)
 
     Resets "count" to 0.

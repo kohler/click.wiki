@@ -60,7 +60,8 @@ handle input packets as follows:
     ROUTPUT.
 
 
-* 'pattern PATNAME FOUTPUT ROUTPUT' — Behaves like the version in [IPRewriter](IPRewriter), except that PATNAME must name an
+* 'pattern PATNAME FOUTPUT ROUTPUT' —
+Behaves like the version in [IPRewriter](IPRewriter), except that PATNAME must name an
 [IPAddrRewriter](IPAddrRewriter)-like pattern.
 
 Input packets must have their IP header annotations set.  IPAddrPairRewriter
@@ -70,12 +71,16 @@ Keyword arguments are:
 
     
 
-* TIMEOUT <em>time</em> — Time out connections every <em>time</em> seconds. Default is 5 minutes.
-* GUARANTEE <em>time</em> — Preserve each connection mapping for at least <em>time</em> seconds after each
+* TIMEOUT <em>time</em> —
+Time out connections every <em>time</em> seconds. Default is 5 minutes.
+* GUARANTEE <em>time</em> —
+Preserve each connection mapping for at least <em>time</em> seconds after each
 successfully processed packet. Defaults to 5 seconds. Incoming flows are
 dropped if the mapping table is full of guaranteed flows.
-* REAP&#95;INTERVAL <em>time</em> — Reap timed-out connections every <em>time</em> seconds. Default is 15 minutes.
-* MAPPING&#95;CAPACITY <em>capacity</em> — Set the maximum number of mappings this rewriter can hold to <em>capacity</em>.
+* REAP&#95;INTERVAL <em>time</em> —
+Reap timed-out connections every <em>time</em> seconds. Default is 15 minutes.
+* MAPPING&#95;CAPACITY <em>capacity</em> —
+Set the maximum number of mappings this rewriter can hold to <em>capacity</em>.
 <em>Capacity</em> can either be an integer or the name of another rewriter-like
 element, in which case this element will share the other element's capacity.
 
@@ -89,14 +94,15 @@ ELEMENT HANDLERS
 
     
 
-* <strong>table</strong> (read-only) — Returns a human-readable description of the [IPAddrRewriter](IPAddrRewriter)'s current mapping
+* <strong>table</strong> (read-only) —
+Returns a human-readable description of the [IPAddrRewriter](IPAddrRewriter)'s current mapping
 table.
-
 * <strong>table&#95;size</strong> (read-only)
 
     Returns the number of mappings in the table.
 
-* <strong>patterns</strong> (read-only) — Returns a human-readable description of the patterns associated with this
+* <strong>patterns</strong> (read-only) —
+Returns a human-readable description of the patterns associated with this
 [IPAddrRewriter](IPAddrRewriter).
 
 

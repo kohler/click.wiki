@@ -37,12 +37,15 @@ Keyword arguments are:
 
     
 
-* DST — Ethernet address.  Destination address of the PAUSE frames.  Defaults to
+* DST —
+Ethernet address.  Destination address of the PAUSE frames.  Defaults to
 01-80-C2-00-00-01, the special multicast address allocated for PAUSE
 frames.  Can also be a specific station's address.
-* LIMIT — Integer.  The maximum number of packets to emit.  If -1, emits packets
+* LIMIT —
+Integer.  The maximum number of packets to emit.  If -1, emits packets
 forever.  Defaults to -1.
-* ACTIVE — Boolean.  If false, does not emit packets.  Defaults to true.
+* ACTIVE —
+Boolean.  If false, does not emit packets.  Defaults to true.
 
 
 
@@ -54,18 +57,23 @@ ELEMENT HANDLERS
 
     
 
-* <strong>count</strong> (read-only) — Returns the total number of packets that have been generated.
-* <strong>src</strong> (read/write) — Returns or sets the Ethernet source address.
-* <strong>dst</strong> (read/write) — Returns or sets the Ethernet destination address.
-* <strong>pausetime</strong> (read/write) — Returns or sets the pause time value.
-* <strong>limit</strong> (read/write) — Returns or sets the LIMIT parameter.
-
+* <strong>count</strong> (read-only) —
+Returns the total number of packets that have been generated.
+* <strong>src</strong> (read/write) —
+Returns or sets the Ethernet source address.
+* <strong>dst</strong> (read/write) —
+Returns or sets the Ethernet destination address.
+* <strong>pausetime</strong> (read/write) —
+Returns or sets the pause time value.
+* <strong>limit</strong> (read/write) —
+Returns or sets the LIMIT parameter.
 * <strong>reset&#95;counts</strong> (write)
 
     Resets the packet count.  This may cause EtherPauseSource to generate LIMIT
     more packets.
 
-* <strong>active</strong> (read/write) — Returns or sets the ACTIVE parameter.
+* <strong>active</strong> (read/write) —
+Returns or sets the ACTIVE parameter.
 
 
 

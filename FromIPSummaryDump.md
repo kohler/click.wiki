@@ -34,44 +34,56 @@ Keyword arguments are:
 
     
 
-* STOP — Boolean. If true, then FromIPSummaryDump will ask the router to stop when it
+* STOP —
+Boolean. If true, then FromIPSummaryDump will ask the router to stop when it
 is done reading. Default is false.
-* TIMING — Boolean. If true, then FromIPSummaryDump tries to maintain the timing of the
+* TIMING —
+Boolean. If true, then FromIPSummaryDump tries to maintain the timing of the
 original packet stream. The first packet is emitted immediately; thereafter,
 FromIPSummaryDump maintains the delays between packets. Default is false.
-* ACTIVE — Boolean. If false, then FromIPSummaryDump will not emit packets (until the
+* ACTIVE —
+Boolean. If false, then FromIPSummaryDump will not emit packets (until the
 '<code>active</code>' handler is written). Default is true.
-* ZERO — Boolean. Determines the contents of packet data not set by the dump. If true
+* ZERO —
+Boolean. Determines the contents of packet data not set by the dump. If true
 (the default), this data is zero. If false, it is random garbage.
-* CHECKSUM — Boolean. If true, then output packets' IP, TCP, and UDP checksums are set, and
+* CHECKSUM —
+Boolean. If true, then output packets' IP, TCP, and UDP checksums are set, and
 have actual data bytes covering the entire IP length (whether or not those
 data bytes were defined). If false (the default), then the checksum fields
 contain random garbage, and output packets may be shorter than their IP
 headers' length fields (the EXTRA&#95;LENGTH annotation is set to account for the
 difference).
-* PROTO — Byte (0-255). Sets the IP protocol used for output packets when the dump
+* PROTO —
+Byte (0-255). Sets the IP protocol used for output packets when the dump
 doesn't specify a protocol. Default is 6 (TCP).
-* MULTIPACKET — Boolean. If true, then FromIPSummaryDump will emit multiple packets for each
+* MULTIPACKET —
+Boolean. If true, then FromIPSummaryDump will emit multiple packets for each
 line---specifically, it will emit as many packets as the packet count field
 specifies. Default is false.
-* SAMPLE — Unsigned real number between 0 and 1. FromIPSummaryDump will output each
+* SAMPLE —
+Unsigned real number between 0 and 1. FromIPSummaryDump will output each
 packet with probability SAMPLE. Default is 1. FromIPSummaryDump uses
 fixed-point arithmetic, so the actual sampling probability may differ
 substantially from the requested sampling probability. Use the
 <code>sampling&#95;prob</code> handler to find out the actual probability. If MULTIPACKET is
 true, then the sampling probability applies separately to the multiple packets
 generated per record.
-* FIELDS — String, containing a space-separated list of field names (see
+* FIELDS —
+String, containing a space-separated list of field names (see
 [ToIPSummaryDump](ToIPSummaryDump) for the possibilities). Defines the default fields for the
 dump.
-* FLOWID — String, containing a space-separated flow ID (source address, source port,
+* FLOWID —
+String, containing a space-separated flow ID (source address, source port,
 destination address, destination port, and, optionally, protocol). Defines the
 IP addresses and ports used by default. Any flow information in the input file
 will override this setting.
-* ALLOW&#95;NONEXISTENT — Boolean.  If true, allow nonexistent and empty files: FromIPSummaryDump will
+* ALLOW&#95;NONEXISTENT —
+Boolean.  If true, allow nonexistent and empty files: FromIPSummaryDump will
 successfully initialize even if the input file is nonexistent or empty.
 Defaults to false.
-* DATA — String. If set, FromIPSummaryDump reads from the DATA string, rather than
+* DATA —
+String. If set, FromIPSummaryDump reads from the DATA string, rather than
 from a file.
 
 Only available in user-level processes.
@@ -101,12 +113,17 @@ ELEMENT HANDLERS
 
     Returns the sampling probability (see the SAMPLE keyword argument).
 
-* <strong>active</strong> (read/write) — Value is a Boolean.
-* <strong>encap</strong> (read-only) — Returns 'IP'. Useful for ToDump's USE&#95;ENCAP&#95;FROM option.
-* <strong>filesize</strong> (read-only) — Returns the length of the FromIPSummaryDump file, in bytes, or "-" if that
+* <strong>active</strong> (read/write) —
+Value is a Boolean.
+* <strong>encap</strong> (read-only) —
+Returns 'IP'. Useful for ToDump's USE&#95;ENCAP&#95;FROM option.
+* <strong>filesize</strong> (read-only) —
+Returns the length of the FromIPSummaryDump file, in bytes, or "-" if that
 length cannot be determined.
-* <strong>filepos</strong> (read-only) — Returns FromIPSummaryDump's position in the file, in bytes.
-* <strong>stop</strong> (write-only) — When written, sets 'active' to false and stops the driver.
+* <strong>filepos</strong> (read-only) —
+Returns FromIPSummaryDump's position in the file, in bytes.
+* <strong>stop</strong> (write-only) —
+When written, sets 'active' to false and stops the driver.
 
 
 

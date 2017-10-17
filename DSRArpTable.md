@@ -54,8 +54,10 @@ Regular arguments are:
 
     
 
-* IP — This node's IP address.
-* ETHER — This node's ethernet address.
+* IP —
+This node's IP address.
+* ETHER —
+This node's ethernet address.
 
 
 

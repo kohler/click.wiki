@@ -26,10 +26,13 @@ Keywords are:
 
     
 
-* OFFSET — Unsigned integer.  Byte offset at which to store sequence number.
+* OFFSET —
+Unsigned integer.  Byte offset at which to store sequence number.
 Defaults to 0.
-* FIRST — Unsigned integer.  First sequence number to use.  Defaults to 0.
-* NET&#95;BYTE&#95;ORDER — Boolean.  Should the sequence number be stored in network byte
+* FIRST —
+Unsigned integer.  First sequence number to use.  Defaults to 0.
+* NET&#95;BYTE&#95;ORDER —
+Boolean.  Should the sequence number be stored in network byte
 order?  If not, host byte order is used.  Defaults to false.
 
 
@@ -42,7 +45,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>seq</strong> (read-only) — The next sequence number that will be written into a packet.
+* <strong>seq</strong> (read-only) —
+The next sequence number that will be written into a packet.
 
 
 

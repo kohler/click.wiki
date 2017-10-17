@@ -27,9 +27,12 @@ ELEMENT HANDLERS
 
     
 
-* <strong>insert</strong> (write-only) — Inserts an ethernet address and a list of bitrates to the database.
-* <strong>remove</strong> (write-only) — Removes an ethernet address from the database.
-* <strong>rates</strong> (read-only) — Shows the entries in the database.
+* <strong>insert</strong> (write-only) —
+Inserts an ethernet address and a list of bitrates to the database.
+* <strong>remove</strong> (write-only) —
+Removes an ethernet address from the database.
+* <strong>rates</strong> (read-only) —
+Shows the entries in the database.
 
 
 

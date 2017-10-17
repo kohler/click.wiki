@@ -54,7 +54,8 @@ Keyword arguments are:
 
     
 
-* INLINE — Boolean. If true, then Bypass remains inline: it does not modify its
+* INLINE —
+Boolean. If true, then Bypass remains inline: it does not modify its
 neighbors' ports, and it will introduce overhead. Default is false.
 
 

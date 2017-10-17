@@ -61,17 +61,18 @@ Keyword arguments are:
 
     
 
-* SNAPLEN — Unsigned integer. Maximum length of packets that can be
+* SNAPLEN —
+Unsigned integer. Maximum length of packets that can be
 received. Default is 2048 bytes.
-* NODELAY — Boolean. Applies to TCP sockets only. If set, disable the Nagle
+* NODELAY —
+Boolean. Applies to TCP sockets only. If set, disable the Nagle
 algorithm. This means that segments are always sent as soon as
 possible, even if there is only a small amount of data. When not set,
 data is buffered until there is a sufficient amount to send out,
 thereby avoiding the frequent sending of small packets, which results
 in poor utilization of the network. Default is true.
 
-* CLIENT
-
+* CLIENT —
     Boolean. If set, forces the socket to connect() (if SOCK&#95;STREAM) to
     the specified address/port (if AF&#95;INET) or file handle (if AF&#95;UNIX),
     instead of bind()-ing and listen()-ing to it.
@@ -81,22 +82,27 @@ in poor utilization of the network. Default is true.
     Socket element has no input and CLIENT is unspecified, it is assumed
     to be a server socket.
 
-* SNDBUF — Unsigned integer. Sets the maximum size in bytes of the underlying
+* SNDBUF —
+Unsigned integer. Sets the maximum size in bytes of the underlying
 socket send buffer. The default value is set by the wmem&#95;default
 sysctl and the maximum allowed value is set by the wmem&#95;max sysctl.
-* RCVBUF — Unsigned integer. Sets the maximum size in bytes of the underlying
+* RCVBUF —
+Unsigned integer. Sets the maximum size in bytes of the underlying
 socket receive buffer. The default value is set by the rmem&#95;default
 sysctl and the maximum allowed value is set by the rmem&#95;max sysctl.
-* TIMESTAMP — Boolean. If set, sets the timestamp field on received packets to the
+* TIMESTAMP —
+Boolean. If set, sets the timestamp field on received packets to the
 current time. Default is true.
-* ALLOW — The name of an IPRouteTable element, like RadixIPLookup or
+* ALLOW —
+The name of an IPRouteTable element, like RadixIPLookup or
 DirectIPLookup. If set and the Socket element is a server, the Socket
 element will lookup source IP addresses of clients in the specified
 IPRouteTable before accepting a connection (if SOCK&#95;STREAM) or
 datagram (if SOCK&#95;DGRAM). If the address is found, the connection or
 datagram is accepted. If the address is not found, the DENY table will
 then be checked (see below).
-* DENY — The name of an IPRouteTable element, like RadixIPLookup or
+* DENY —
+The name of an IPRouteTable element, like RadixIPLookup or
 DirectIPLookup. If set and the Socket element is a server, the Socket
 element will lookup source IP addresses of clients in the specified
 IPRouteTable before accepting a connection (if SOCK&#95;STREAM) or
@@ -105,11 +111,14 @@ datagram is dropped, otherwise it is accepted. Note that the ALLOW
 table, if specified, is checked first. Wildcard matches may be
 specified with netmasks; for example, to deny all hosts, specify a
 route to "0.0.0.0/0" in the DENY table.
-* VERBOSE — Boolean. When true, Socket will print messages whenever it accepts a
+* VERBOSE —
+Boolean. When true, Socket will print messages whenever it accepts a
 new connection or drops an old one. Default is false.
-* PROPER — Boolean. PlanetLab specific. If true and Click has been configured
+* PROPER —
+Boolean. PlanetLab specific. If true and Click has been configured
 --with-proper, use Proper to bind a reserved port.
-* HEADROOM — Integer. Per-packet headroom. Defaults to 28.
+* HEADROOM —
+Integer. Per-packet headroom. Defaults to 28.
 
 
 

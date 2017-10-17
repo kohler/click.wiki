@@ -39,19 +39,25 @@ Keyword arguments are:
 
     
 
-* SNAPLEN — Integer.  See above.
-* ENCAP — The encapsulation type to store in the dump.  See above.
-* USE&#95;ENCAP&#95;FROM — Argument is a space-separated list of element names. At initialization time,
+* SNAPLEN —
+Integer.  See above.
+* ENCAP —
+The encapsulation type to store in the dump.  See above.
+* USE&#95;ENCAP&#95;FROM —
+Argument is a space-separated list of element names. At initialization time,
 ToDump will check these elements' &#96;encap' handlers, and parse them as ENCAP
 arguments. If all the handlers agree, ToDump will use that encapsulation type;
 otherwise, it will report an error. You can specify at most one of ENCAP and
 USE&#95;ENCAP&#95;FROM. [FromDump](FromDump) and [FromDevice.u](FromDevice.u) have &#96;encap' handlers.
-* EXTRA&#95;LENGTH — Boolean. Set to true if you want ToDump to store any extra length as recorded
+* EXTRA&#95;LENGTH —
+Boolean. Set to true if you want ToDump to store any extra length as recorded
 in packets' extra length annotations. Default is true.
-* UNBUFFERED — Boolean. Set to true if you want ToDump to use unbuffered IO when saving data to
+* UNBUFFERED —
+Boolean. Set to true if you want ToDump to use unbuffered IO when saving data to
 a file.  This is unlikely to work with compressed dump formats. Default is
 false.
-* NANO — Boolean. Set to true to write nanosecond-precision timestamps. Default depends
+* NANO —
+Boolean. Set to true to write nanosecond-precision timestamps. Default depends
 on the version of tcpdump/pcap on the machine.
 
 This element is only available at user level.
@@ -70,13 +76,14 @@ ELEMENT HANDLERS
 
     
 
-* <strong>count</strong> (read-only) — Returns the number of packets emitted so far.
-
+* <strong>count</strong> (read-only) —
+Returns the number of packets emitted so far.
 * <strong>reset&#95;counts</strong> (write-only)
 
     Resets "count" to 0.
 
-* <strong>filename</strong> (read-only) — Returns the filename.
+* <strong>filename</strong> (read-only) —
+Returns the filename.
 
 
 

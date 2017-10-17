@@ -28,8 +28,10 @@ ELEMENT HANDLERS
 
     
 
-* <strong>stats read</strong> (only) — The percent of probes received.
-* <strong>reset</strong> (read/write) — Clear the list of access points.
+* <strong>stats read</strong> (only) —
+The percent of probes received.
+* <strong>reset</strong> (read/write) —
+Clear the list of access points.
 
 
 

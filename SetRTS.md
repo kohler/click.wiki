@@ -28,7 +28,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>rts</strong> (read/write) — Enable/disable rts/cts for a packet.
+* <strong>rts</strong> (read/write) —
+Enable/disable rts/cts for a packet.
 
 
 

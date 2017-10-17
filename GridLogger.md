@@ -26,11 +26,13 @@ Keyword arguments are:
 
     
 
-* LOGFILE — String.  Filename of binary format log file.  If this argument is
+* LOGFILE —
+String.  Filename of binary format log file.  If this argument is
 supplied, the element starts logging to the specified file as soon
 as the element is initialized.  Otherwise, no logging takes place
 until the start&#95;log handler is called.
-* SHORT&#95;IP — Boolean.  Defaults to true.  If true, only log the last byte of IP
+* SHORT&#95;IP —
+Boolean.  Defaults to true.  If true, only log the last byte of IP
 Addresses.
 
 
@@ -51,7 +53,8 @@ ELEMENT HANDLERS
 
     Stop logging and close any open logfile.
 
-* <strong>logfile</strong> (read-only) — Return the filename of the current logfile, if any.  May return the empty string.
+* <strong>logfile</strong> (read-only) —
+Return the filename of the current logfile, if any.  May return the empty string.
 
 
 

@@ -33,10 +33,13 @@ Ethernet-encapsulated, use [VLANEncap](VLANEncap).
 
 Keyword arguments are:
 
-* VLAN&#95;ID — The VLAN ID, a number between 0 and 0xFFF.  Exactly one of VLAN&#95;ID and
+* VLAN&#95;ID —
+The VLAN ID, a number between 0 and 0xFFF.  Exactly one of VLAN&#95;ID and
 VLAN&#95;TCI must be set.  Note that VLAN IDs 0 and 0xFFF are reserved in 802.1Q.
-* VLAN&#95;PCP — The VLAN Priority Code Point, a number between 0 and 7.  Defaults to 0.
-* NATIVE&#95;VLAN — The native VLAN, a number between -1 and 0xFFF.  If the output VLAN ID equals
+* VLAN&#95;PCP —
+The VLAN Priority Code Point, a number between 0 and 7.  Defaults to 0.
+* NATIVE&#95;VLAN —
+The native VLAN, a number between -1 and 0xFFF.  If the output VLAN ID equals
 NATIVE&#95;VLAN, then the output packet is encapsulated in a conventional Ethernet
 header, rather than an 802.1Q header.  Set to -1 for no native VLAN.  Defaults
 to 0.
@@ -59,24 +62,23 @@ ELEMENT HANDLERS
 
     
 
-* <strong>src</strong> (read/write) — Return or set the SRC parameter.
-* <strong>dst</strong> (read/write) — Return or set the DST parameter.
-* <strong>ethertype</strong> (read/write) — Return or set the ETHERTYPE parameter.
-
+* <strong>src</strong> (read/write) —
+Return or set the SRC parameter.
+* <strong>dst</strong> (read/write) —
+Return or set the DST parameter.
+* <strong>ethertype</strong> (read/write) —
+Return or set the ETHERTYPE parameter.
 * <strong>vlan&#95;tci</strong> (read/write)
 
     Return or set the VLAN&#95;TCI parameter.
-
 
 * <strong>vlan&#95;id</strong> (read/write)
 
     Return or set the VLAN&#95;ID parameter.
 
-
 * <strong>vlan&#95;pcp</strong> (read/write)
 
     Return or set the VLAN&#95;PCP parameter.
-
 
 * <strong>native&#95;vlan</strong> (read/write)
 

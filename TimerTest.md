@@ -30,10 +30,12 @@ Keyword arguments are:
 
     
 
-* DELAY — Timestamp. If set, TimerTest schedules a timer starting DELAY seconds in the
+* DELAY —
+Timestamp. If set, TimerTest schedules a timer starting DELAY seconds in the
 future. On expiry, a message such as "<code>1000000000.010000: t1 :: TimerTest fired</code>"
 is printed to standard error.
-* BENCHMARK — Integer.  If set to a positive number, then TimerTest runs a timer
+* BENCHMARK —
+Integer.  If set to a positive number, then TimerTest runs a timer
 manipulation benchmark at installation time involving BENCHMARK total
 timers.  Default is 0 (don't benchmark).
 
@@ -47,14 +49,16 @@ ELEMENT HANDLERS
 
     
 
-* <strong>scheduled</strong> (read/write) — Boolean. Returns whether the TimerTest's timer is scheduled.
-* <strong>expiry</strong> (read-only) — Timestamp. Returns the expiration time for the TimerTest's timer, if any.
-
+* <strong>scheduled</strong> (read/write) —
+Boolean. Returns whether the TimerTest's timer is scheduled.
+* <strong>expiry</strong> (read-only) —
+Timestamp. Returns the expiration time for the TimerTest's timer, if any.
 * <strong>schedule&#95;after</strong> (write-only)
 
     Schedule the TimerTest's timer to fire after a given time.
 
-* <strong>unschedule</strong> (write-only) — Unschedule the TimerTest's timer.
+* <strong>unschedule</strong> (write-only) —
+Unschedule the TimerTest's timer.
 
 
 

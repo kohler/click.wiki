@@ -28,7 +28,8 @@ Keyword arguments are:
 
     
 
-* INCREMENTAL — Boolean.  If true, then incrementally update the aggregate annotation: given a
+* INCREMENTAL —
+Boolean.  If true, then incrementally update the aggregate annotation: given a
 paint annotation with value V, and an old aggregate annotation of O, the new
 aggregate annotation will equal (O &#42; 2^LENGTH) + V.  Default is false.
 

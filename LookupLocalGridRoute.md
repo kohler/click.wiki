@@ -42,11 +42,14 @@ Keywords are:
 
     
 
-* GWI — [GridGatewayInfo](GridGatewayInfo) element.  If provided, and indicates this node is a
+* GWI —
+[GridGatewayInfo](GridGatewayInfo) element.  If provided, and indicates this node is a
 gateway, send incoming packets for the generic gateway address to
 output 1.
-* LOG — GridGenericLogger element.  Object to log events to.
-* LT — [LinkTracker](LinkTracker) element.  If provided, used to obtain link stats for
+* LOG —
+GridGenericLogger element.  Object to log events to.
+* LT —
+[LinkTracker](LinkTracker) element.  If provided, used to obtain link stats for
 route callbacks.  Confused?  Me too!
 
 

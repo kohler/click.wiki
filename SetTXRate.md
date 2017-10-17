@@ -24,7 +24,8 @@ Regular Arguments:
 
     
 
-* RATE — Unsigned integer. Rate value is multiplied by 2 (i.e. 2
+* RATE —
+Unsigned integer. Rate value is multiplied by 2 (i.e. 2
 means 1 Mbps, 11 means 5.5 Mbps)
 
 
@@ -37,7 +38,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>rate</strong> (read/write) — Same as RATE Argument
+* <strong>rate</strong> (read/write) —
+Same as RATE Argument
 
 
 

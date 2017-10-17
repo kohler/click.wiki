@@ -21,14 +21,16 @@ Probematically determine the txrate for a give ethernet dst
 
     
 
-* RATE&#95;WINDOW — How long to remember tx packets
-* STEPUP — a value from 0 to 100 of what the percentage must be before
+* RATE&#95;WINDOW —
+How long to remember tx packets
+* STEPUP —
+a value from 0 to 100 of what the percentage must be before
 the rate is increased
-* STEPDOWN — a value from 0 to 100. when the percentage of successful packets
+* STEPDOWN —
+a value from 0 to 100. when the percentage of successful packets
 falls below this value, the card will try the next lowest rate
 
-* BEFORE&#95;SWITCH
-
+* BEFORE&#95;SWITCH —
     how many packets must be received before you calculate the rate
     for a give host. i.e. if you set this to 4, each rate will try
     at least 4 packets before switching up or down.

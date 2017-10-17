@@ -22,7 +22,8 @@ Keywords:
 
     
 
-* LOG — GridGenericLogger element.  If no LOG is specified in the configuration, no logging will occur.
+* LOG —
+GridGenericLogger element.  If no LOG is specified in the configuration, no logging will occur.
 
 
 

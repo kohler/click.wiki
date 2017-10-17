@@ -32,7 +32,8 @@ ELEMENT HANDLERS
 
     
 
-* <strong>signal</strong> (read-only) — Returns the unparsed version of the signal.
+* <strong>signal</strong> (read-only) —
+Returns the unparsed version of the signal.
 
 
 
