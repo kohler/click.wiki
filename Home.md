@@ -1,3 +1,3 @@
 Welcome to the click wiki.
 
-* [elements/Elements](Element documentation)
+* [elements](Element documentation)
