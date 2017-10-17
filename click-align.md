@@ -29,7 +29,7 @@ and
 **ToLinux**(n),
 have alignment requirements. The CheckIPHeader element, for example,
 expects that the packet begins with an IP header, and that this IP header
-is four-byte-aligned. Normally, Click does not guarantee this: elements
+is four-byte-aligned. Normally, Click does not guarantee this&#58; elements
 cannot know how input packets will be aligned. The
 **click-align**
 tool first analyzes the router configuration, then inserts
@@ -94,4 +94,4 @@ Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>
+<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>

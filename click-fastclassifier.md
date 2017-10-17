@@ -26,14 +26,14 @@ elements. It reads a router configuration file in the
 language and creates specialized C++ source code for each Classifier-like
 element. A Classifier is expanded into a series of if statements; for
 example, the expansion of ‘Classifier(0/80, -)’ contains something like
-this function:
+this function&#58;
 
 
 <pre>inline void
-FastClassifier&#95;a&#95;ac::length&#95;unchecked&#95;push(Packet &#42;p)
+FastClassifier&#95;a&#95;ac&#58;&#58;length&#95;unchecked&#95;push(Packet &#42;p)
 {
   const unsigned &#42;data = (const unsigned &#42;)(p-&gt;data() - 0);
- step&#95;0:
+ step&#95;0&#58;
   if ((data&#91;0&#93; &amp; 255U) == 128U) {
     output(0).push(p);
     return;
@@ -52,7 +52,7 @@ and any compiled packages, are combined into an archive and written to the
 standard output. You can install such an archive into the
 **click.o**(8)
 Linux kernel module with
-**click-install**(1):
+**click-install**(1)&#58;
 <br>  
 <pre>  % click-fastclassifier -k CONFIGURATION | click-install
 </pre>The
@@ -150,4 +150,4 @@ Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>
+<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>

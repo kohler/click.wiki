@@ -17,7 +17,7 @@ Description
 The
 **click-undead**
 tool speeds up some Click configurations by removing dead code. This
-includes:
+includes&#58;
 
 1. Any
 **Null**(n),
@@ -67,15 +67,15 @@ For example,
 **click-undead**
 will transform this configuration,
 <br>  
-<pre>   Idle -&gt; Counter -&gt; td1 :: ToDump(a);
-   InfiniteSource -&gt; ss :: StaticSwitch(1);
+<pre>   Idle -&gt; Counter -&gt; td1 &#58;&#58; ToDump(a);
+   InfiniteSource -&gt; ss &#58;&#58; StaticSwitch(1);
      ss&#91;0&#93; -&gt; ToDump(c);
-     ss&#91;1&#93; -&gt; Queue -&gt; rr :: RoundRobinSched;
+     ss&#91;1&#93; -&gt; Queue -&gt; rr &#58;&#58; RoundRobinSched;
      Idle -&gt; &#91;1&#93;rr;
-     rr -&gt; td2 :: ToDump(b);
-</pre>into this configuration:
+     rr -&gt; td2 &#58;&#58; ToDump(b);
+</pre>into this configuration&#58;
 <br>  
-<pre>   InfiniteSource -&gt; Queue -&gt; td2 :: ToDump(b);
+<pre>   InfiniteSource -&gt; Queue -&gt; td2 &#58;&#58; ToDump(b);
 </pre>Note that the resulting configuration is not guaranteed to have the same
 semantics as the input configuration. Here, for example, the result
 configuration does not truncate the files ‘a’ and ‘c’.
@@ -160,4 +160,4 @@ Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>
+<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>

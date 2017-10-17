@@ -16,9 +16,9 @@ statements define packet flow among them.
 Think of a Click router configuration as a directed graph of elements.
 Then declarations list the graph’s vertices and connections list its edges.
 
-A declaration looks like this:
+A declaration looks like this&#58;
 
-> _name_ :: _class_(<i>config</i>);
+> _name_ &#58;&#58; _class_(<i>config</i>);
 
 This introduces an element called
 _name_
@@ -27,7 +27,7 @@ _class_
 and configuration arguments
 _config_.
 
-A connection looks like this:
+A connection looks like this&#58;
 
 > _name1_ &#91;<i>port1</i>&#93; -&gt; &#91;<i>port2</i>&#93; _name2_;
 
@@ -66,23 +66,23 @@ Shorthand
 
 Empty configuration strings can be omitted.
 
-> _name_ :: _class_;
+> _name_ &#58;&#58; _class_;
 
 Multiple elements can be declared using a comma-separated list of names.
 
-> _name1_, _name2_, ..., _nameN_ ::
+> _name1_, _name2_, ..., _nameN_ &#58;&#58;
 > _class_(<i>config</i>);
 
 You may also declare an element without specifying its name. The
 system will choose an element name for you. Such elements are called
 _anonymous_.
-For example:
+For example&#58;
 
 > _class_(<i>config</i>);
 
 is equivalent to
 
-> _generatedname_ :: _class_(<i>config</i>);
+> _generatedname_ &#58;&#58; _class_(<i>config</i>);
 
 The
 _generatedname_
@@ -90,7 +90,7 @@ has the form
 ‘<i>class</i>@<i>number</i>’;
 Click chooses the
 _number_
-so that the name is unique. These numbers are predictable: when the
+so that the name is unique. These numbers are predictable&#58; when the
 system parses a Click file twice, that file’s anonymous elements will get
 the same generated names each time. Users may also declare elements with names
 like
@@ -101,7 +101,7 @@ character in their element names.
 ### Connection shorthand
 
 You can string together several connections into a single statement if the
-output element of one is the same as the input element of the other:
+output element of one is the same as the input element of the other&#58;
 
 > _a_ &#91;1&#93; -&gt; &#91;2&#93; _x_
 > &#91;3&#93; -&gt; &#91;4&#93; _b_;
@@ -111,7 +111,7 @@ means
 > _a_ &#91;1&#93; -&gt; &#91;2&#93; _x_;  
 > _x_ &#91;3&#93; -&gt; &#91;4&#93; _b_;
 
-A missing port number implies port &#91;0&#93;. These two lines mean the same thing:
+A missing port number implies port &#91;0&#93;. These two lines mean the same thing&#58;
 
 > _n1_ &#91;0&#93; -&gt; &#91;0&#93; _n2_;  
 > _n1_ -&gt; _n2_;
@@ -120,12 +120,12 @@ A missing port number implies port &#91;0&#93;. These two lines mean the same th
 Elements may also be declared inside connections, either with names or
 anonymously.  For instance,
 
-> ... -&gt; &#91;<i>p1</i>&#93; _name_ ::
+> ... -&gt; &#91;<i>p1</i>&#93; _name_ &#58;&#58;
 > _class_(<i>config</i>) &#91;<i>p2</i>&#93; -&gt; ...;
 
 means
 
-> _name_ :: _class_(<i>config</i>);  
+> _name_ &#58;&#58; _class_(<i>config</i>);  
 > ... -&gt; &#91;<i>p1</i>&#93; _name_ &#91;<i>p2</i>&#93; -&gt; ...;
 
 Similarly,
@@ -135,7 +135,7 @@ Similarly,
 
 means
 
-> _generatedname_ :: _class_(<i>config</i>);  
+> _generatedname_ &#58;&#58; _class_(<i>config</i>);  
 > ... -&gt; &#91;<i>p1</i>&#93; _generatedname_ &#91;<i>p2</i>&#93; -&gt; ...;
 
 
@@ -151,7 +151,7 @@ means
 > _n2_ -&gt; _x_;  
 > _n3_ -&gt; _x_;
 
-Port numbers are supported:
+Port numbers are supported&#58;
 
 > _n1_ &#91;<i>p1</i>&#93;, _n2_ &#91;<i>p2</i>&#93; -&gt; &#91;<i>p3</i>&#93; _x_;
 
@@ -166,11 +166,11 @@ list on the right.
 You may declare elements within a many-to-one connection, but unlike with declaration shorthand,
 each declaration applies to only one name. For example
 
-> _n1_, _n2_ :: _class_ -&gt; _n3_;
+> _n1_, _n2_ &#58;&#58; _class_ -&gt; _n3_;
 
 means
 
-> _n2_ :: _class_;  
+> _n2_ &#58;&#58; _class_;  
 > _n1_ -&gt; _n3_;  
 > _n2_ -&gt; _n3_;
 
@@ -181,20 +181,20 @@ was not declared.
 ### Many-to-many connections
 
 A many-to-many connection connects many outputs to many
-inputs. For example, consider a simple Classifier. This code:
+inputs. For example, consider a simple Classifier. This code&#58;
 
-> _c_ :: Classifier(00/01, 00/02, 00/03);  
-> _next_ :: _class_;
+> _c_ &#58;&#58; Classifier(00/01, 00/02, 00/03);  
+> _next_ &#58;&#58; _class_;
 > <br><br>  
 > _c_ &#91;0&#93; -&gt; Paint(0) -&gt; _next_;  
 > _c_ &#91;1&#93; -&gt; Paint(1) -&gt; _next_;  
 > _c_ &#91;2&#93; -&gt; Paint(2) -&gt; _next_;
 
-can more concisely be written like this, using the ‘=&gt;’ many-to-many connector:
+can more concisely be written like this, using the ‘=&gt;’ many-to-many connector&#58;
 
 > _c_ &#91;0&#93;, _c_ &#91;1&#93;, _c_ &#91;2&#93; =&gt; Paint(0), Paint(1), Paint(2) -&gt; _next_;
 
-or, even more concisely, any of the following:
+or, even more concisely, any of the following&#58;
 
 > _c_ &#91;0,1,2&#93; =&gt; Paint(0), Paint(1), Paint(2) -&gt; _next_;  
 > _c_ &#91;0-2&#93; =&gt; Paint(0), Paint(1), Paint(2) -&gt; _next_;  
@@ -207,16 +207,16 @@ element’s ports sequentially starting from 0.
 ### Element groups
 
 Element groups cleanly express small detours from a connection path.
-For example, consider:
+For example, consider&#58;
 
-> _c_ :: Classifier(00/01);  
+> _c_ &#58;&#58; Classifier(00/01);  
 > _x_ -&gt; _c_ -&gt; _y_;  
 > _c_ &#91;1&#93; -&gt; Paint(1) -&gt; _y_;
 
 Expressing the detour with an element group preserves the
-configuration’s overall linear flow:
+configuration’s overall linear flow&#58;
 
-> _x_ -&gt; _c_ :: Classifier(00/01) =&gt; (  
+> _x_ -&gt; _c_ &#58;&#58; Classifier(00/01) =&gt; (  
 > &nbsp;&nbsp;&nbsp;&nbsp;input &#91;0&#93; -&gt; output;  
 > &nbsp;&nbsp;&nbsp;&nbsp;input &#91;1&#93; -&gt; Paint(1) -&gt; output  
 > ) -&gt; _y_;
@@ -225,7 +225,7 @@ An element group is one or more Click statements enclosed in parentheses.
 Within the parentheses, the special pseudoelements "input" and
 "output" refer to connections from outside the group.  Click expands
 the group at parse time, so connections through "input" and "output"
-have no run-time overhead.  The following five lines are equivalent:
+have no run-time overhead.  The following five lines are equivalent&#58;
 
 > _x_ -&gt; _y_;  
 > _x_ -&gt; ( input -&gt; output ) -&gt; _y_;  
@@ -244,14 +244,14 @@ pseudoelement’s output ports.
 
 Element groups have implicit, overridable port specifications that
 list all their ports in sequential order.  For example, these three
-lines are equivalent:
+lines are equivalent&#58;
 
 > _x_ =&gt; ( &#91;0&#93;-&gt;&#91;0&#93;; &#91;1&#93;-&gt;&#91;1&#93; ) -&gt; _y_;  
 > _x_ =&gt; &#91;0,1&#93; ( &#91;0&#93;-&gt;&#91;0&#93;; &#91;1&#93;-&gt;&#91;1&#93; ) &#91;0,1&#93; -&gt; _y_;  
 > _x_ -&gt; _y_; _x_ &#91;1&#93; -&gt; _y_;
 
 It is an error to define an element group with nonsequential ports, or
-to leave one or more of its ports unconnected:
+to leave one or more of its ports unconnected&#58;
 
 > _x_ =&gt; &#91;0&#93; ( &#91;0&#93;-&gt;&#91;0&#93;; &#91;1&#93;-&gt;Idle ) -&gt; _y_; /&#42; Error! &#42;/  
 > _x_ =&gt; ( &#91;0&#93;-&gt;&#91;0&#93;; &#91;2&#93;-&gt;Idle ) -&gt; _y_; /&#42; Error! &#42;/
@@ -285,9 +285,9 @@ expands to
 
 > a -&gt; X -&gt; b;
 
-Here is a more complicated example, with multiple ports:
+Here is a more complicated example, with multiple ports&#58;
 
-> compound :: {  
+> compound &#58;&#58; {  
 > <tt>&nbsp;&nbsp;</tt>input -&gt; X -&gt; output;  
 > <tt>&nbsp;&nbsp;</tt>input &#91;1&#93; -&gt; Y -&gt; &#91;1&#93; output;  
 > };  
@@ -313,12 +313,12 @@ is the name of the compound element being expanded, and
 _componentname_
 is the name of the component element inside that compound. For example,
 
-> compound :: { input -&gt; x :: X -&gt; output };  
+> compound &#58;&#58; { input -&gt; x &#58;&#58; X -&gt; output };  
 > a -&gt; compound -&gt; b;
 
 is really expanded to
 
-> a -&gt; compound/x :: X -&gt; b;
+> a -&gt; compound/x &#58;&#58; X -&gt; b;
 
 For this purpose, anonymous compound elements are given constructed names
 like
@@ -336,7 +336,7 @@ but not "input &#91;1&#93;".
 
 The ‘elementclass’ statement lets the user name a frequently-occurring
 compound element, and use the name as if it were a primitive element class.
-Syntactically, it looks like this:
+Syntactically, it looks like this&#58;
 
 > elementclass
 > _identifier_
@@ -347,26 +347,26 @@ After this statement, every occurrence of the
 _identifier_
 will be replaced with the
 _compoundelement_.
-For example, this code, with an ‘elementclass’:
+For example, this code, with an ‘elementclass’&#58;
 
 > elementclass MyQueue {  
 > <tt>&nbsp;&nbsp;</tt>input -&gt; Queue -&gt; Shaper(1000) -&gt; output;  
 > }  
-> q :: MyQueue;  
+> q &#58;&#58; MyQueue;  
 > a -&gt; q -&gt; b;
 
-is equivalent to this code, without it:
+is equivalent to this code, without it&#58;
 
-> q :: { input -&gt; Queue -&gt; Shaper(1000) -&gt; output };  
+> q &#58;&#58; { input -&gt; Queue -&gt; Shaper(1000) -&gt; output };  
 > a -&gt; q -&gt; b;
 
-which roughly expands to:
+which roughly expands to&#58;
 
 > a -&gt; Queue -&gt; Shaper(1000) -&gt; b;
 
 
 The user can declare element classes that have the names of previously
-existing element classes:
+existing element classes&#58;
 
 > elementclass Queue {  
 > <tt>&nbsp;&nbsp;</tt>input -&gt; Queue -&gt; Shaper(1000) -&gt; output;  
@@ -400,14 +400,14 @@ are also supported. For example, this compound element
 > { COUNT $count | ... }
 
 takes a COUNT keyword parameter. Mismatched configuration parameters cause
-errors; for example:
+errors; for example&#58;
 
-> { $a, $b | ... } (1)         // Error: too few arguments  
-> { $a, $b | ... } (1, 2, 3)   // Error: too many arguments  
-> { COUNT $count | ... } (1)   // Error: missing ’COUNT’ parameter
+> { $a, $b | ... } (1)         // Error&#58; too few arguments  
+> { $a, $b | ... } (1, 2, 3)   // Error&#58; too many arguments  
+> { COUNT $count | ... } (1)   // Error&#58; missing ’COUNT’ parameter
 
 The special keyword ‘&#95;&#95;REST&#95;&#95;’ matches any additional arguments supplied to
-the compound element. For example:
+the compound element. For example&#58;
 
 > { $a, COUNT $count, &#95;&#95;REST&#95;&#95; $rest | ... }  
 > <tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt>(1, 2, COUNT 3, FOO 4)
@@ -421,12 +421,12 @@ all.
 
 As the compound is expanded, its components’ configuration strings are
 searched for references to the parameters. Any such references are replaced
-with the supplied arguments. For example, this code:
+with the supplied arguments. For example, this code&#58;
 
 > ... -&gt; { $a | input -&gt;  
 > <tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt>A(1, $a, 3) -&gt; output } (100) -&gt; ...
 
-expands to this:
+expands to this&#58;
 
 > ... -&gt; A(1, 100, 3) -&gt; ...
 
@@ -444,7 +444,7 @@ separated from one another by two vertical bars "<tt>||</tt>". Different
 definitions may have different numbers of input ports, different numbers of
 output ports, or different sets of configuration arguments. For example,
 this extended MyQueue compound element takes an optional capacity argument,
-just like Queue itself:
+just like Queue itself&#58;
 
 > elementclass MyQueue {  
 > <tt>&nbsp;&nbsp;</tt>input -&gt; Queue -&gt; Shaper(1000) -&gt; output;  
@@ -460,7 +460,7 @@ matches these properties exactly.
 
 It is also possible to extend an existing element class with new overloaded
 definitions with "<tt>...</tt>". For example, this definition introduces a
-two-argument version of Queue:
+two-argument version of Queue&#58;
 
 > elementclass Queue {  
 > <tt>&nbsp;&nbsp;</tt>$cap, $rate | input -&gt; Queue($cap)  
@@ -472,10 +472,10 @@ two-argument version of Queue:
 visible at a given declaration are those that lexically precede that
 declaration. For example, the following example is an error since the
 two-argument version of Test is not visible at the declaration where it is
-required:
+required&#58;
 
 > elementclass Test { $a | /&#42; nothing &#42;/ }  
-> test :: Test(1, 2);  
+> test &#58;&#58; Test(1, 2);  
 > elementclass Test { $a, $b | /&#42; nothing &#42;/ || ... }
 
 
@@ -492,7 +492,7 @@ which are replaced with single space characters. Inside single- or
 double-quoted strings, commas, spaces, and comment-starting sequences lose
 their regular meaning and are treated as normal characters.
 
-The most common object types are:
+The most common object types are&#58;
 
 1. **Strings.**
 Any sequence of characters.  Single- or double-quoted strings are allowed
@@ -512,11 +512,11 @@ and hexadecimal (starting with ‘0x’) are allowed.
 in decimal notation.    
 
 5. **Times and delays**
-in decimal real notation, followed by an optional unit: ‘s’/‘sec’, ‘ms’,
+in decimal real notation, followed by an optional unit&#58; ‘s’/‘sec’, ‘ms’,
 ‘us’, ‘ns’, ‘m’/‘min’, ‘h’/‘hr’.    
 
 6. **Bandwidths**
-in decimal real notation, followed by an optional unit: ‘bps’ or ‘Bps’ for
+in decimal real notation, followed by an optional unit&#58; ‘bps’ or ‘Bps’ for
 bits or bytes per second, with an optional SI prefix ‘k’, ‘M’, or ‘G’.  The
 default unit is generally ‘Bps’.    
 
@@ -527,12 +527,12 @@ in the conventional ‘n.n.n.n’ form (for example, ‘18.26.4.15’).
 in the CIDR form ‘n.n.n.n/k’ (for example, ‘18.26.4/24’).    
 
 9. **IPv6 addresses**
-in any of the conventional forms (for example, ‘::’,
-‘1080::8:800:200C:417A’, or ‘::18.26.4.15’).    
+in any of the conventional forms (for example, ‘&#58;&#58;’,
+‘1080&#58;&#58;8&#58;800&#58;200C&#58;417A’, or ‘&#58;&#58;18.26.4.15’).    
 
 10. **Ethernet addresses**
 in the standard ‘x-x-x-x-x-x’ form (for example,
-‘0-a0-c9-9c-fd-9c’), or the more conventional ‘x:x:x:x:x:x’ form.    
+‘0-a0-c9-9c-fd-9c’), or the more conventional ‘x&#58;x&#58;x&#58;x&#58;x&#58;x’ form.    
 
 11. **Element names.**
 
@@ -580,7 +580,7 @@ packages and libraries. Its argument is a comma-separated list of
 requirements.
 
 Packages, which are dynamic objects including new compiled element
-definitions, are included with ‘require(package)’ declarations:
+definitions, are included with ‘require(package)’ declarations&#58;
 
 > require(package fastclassifier, package specialcode);
 
@@ -591,7 +591,7 @@ any required packages are unavailable, an error is reported.
 
 Libraries, which are Click configuration files that (for instance) might
 declare new compound element definitions, are included with
-‘require(library)’ declarations:
+‘require(library)’ declarations&#58;
 
 > require(library mycompounds.click);
 
@@ -605,7 +605,7 @@ Parameter Definitions
 
 Parameters are defined using the ‘define’ statement. Its argument is a
 comma-separated list of pairs, each pair consisting of a configuration
-variable and a value:
+variable and a value&#58;
 
 > define($DEVNAME eth0, $COUNT 1);
 
@@ -613,7 +613,7 @@ This sets the ‘$DEVNAME’ parameter to ‘eth0’ and the ‘$COUNT’ parame
 ‘1’. Definitions are lexically scoped, so definitions inside a compound
 element are not visible outside it. However, all definitions in a given
 scope take place simultaneously, regardless of their ordering. The
-following two configurations have the same effect:
+following two configurations have the same effect&#58;
 
 > 1) define($a 2); Message($a)  
 > 2) Message($a); define($a 2)
@@ -631,7 +631,7 @@ Lexical Issues
 
 Click identifiers are nonempty sequences of letters, numbers, underscores
 ‘&#95;’, at-signs ‘@’, and slashes ‘/’ that do not begin or end with a slash.
-The system uses ‘@’ and ‘/’ for special purposes: ‘@’ in constructed names
+The system uses ‘@’ and ‘/’ for special purposes&#58; ‘@’ in constructed names
 for anonymous elements and prefixes, and ‘/’ in names for components of
 compound elements. Users are discouraged from using these characters in
 their own identifiers. Identifiers are case-sensitive. No component of an
@@ -643,13 +643,13 @@ may not be used as identifiers. The normal identifiers ‘input’ and ‘output
 have special meaning inside compound element definitions.
 
 The following characters and multi-character sequences are single Click
-tokens:
+tokens&#58;
 
-> -&gt;&nbsp;&nbsp;=&gt;&nbsp;&nbsp;::&nbsp;&nbsp;;&nbsp;&nbsp;,&nbsp;&nbsp;(&nbsp;&nbsp;)&nbsp;&nbsp;&#91;&nbsp;&nbsp;&#93;&nbsp;&nbsp;{&nbsp;&nbsp;}&nbsp;&nbsp;|&nbsp;&nbsp;||&nbsp;&nbsp;...
+> -&gt;&nbsp;&nbsp;=&gt;&nbsp;&nbsp;&#58;&#58;&nbsp;&nbsp;;&nbsp;&nbsp;,&nbsp;&nbsp;(&nbsp;&nbsp;)&nbsp;&nbsp;&#91;&nbsp;&nbsp;&#93;&nbsp;&nbsp;{&nbsp;&nbsp;}&nbsp;&nbsp;|&nbsp;&nbsp;||&nbsp;&nbsp;...
 
 
 Whitespace (using the C definition) and comments separate Click tokens.
-Click uses C++-style comments: from ‘//’ to the end of the line, or from
+Click uses C++-style comments&#58; from ‘//’ to the end of the line, or from
 ‘/&#42;’ to the next ‘&#42;/’. Either form of comment terminates an identifier, so
 this Click fragment
 
@@ -704,36 +704,36 @@ kernel module will not accept archives; use
 Bnf Grammar
 -----------
 
-_stmts_ ::= _stmts_ _stmt_ | _empty_  
-_stmt_ ::= _connection_  
+_stmts_ &#58;&#58;= _stmts_ _stmt_ | _empty_  
+_stmt_ &#58;&#58;= _connection_  
 <tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| _elementclassstmt_ | _requirestmt_  
 <tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| _definestmt_ | ";"  
-_connection_ ::= _elements_ _opt-conntail_ | _conntail_  
-_opt-conntail_ ::= _conntail_ | _empty_  
-_conntail_ ::= _arrow_ _elements_ _opt-conntail_ | _arrow_  
-_arrow_ ::= "-&gt;" | "=&gt;"  
-_elements_ ::= _element_ | _elements_ "," _element_  
-_element_ ::= _opt-port_ _element-reference_ _opt-port_  
-_element-reference_ ::= _element-name_  
-<tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| _element-name_ "::" _class_ _opt-config_  
+_connection_ &#58;&#58;= _elements_ _opt-conntail_ | _conntail_  
+_opt-conntail_ &#58;&#58;= _conntail_ | _empty_  
+_conntail_ &#58;&#58;= _arrow_ _elements_ _opt-conntail_ | _arrow_  
+_arrow_ &#58;&#58;= "-&gt;" | "=&gt;"  
+_elements_ &#58;&#58;= _element_ | _elements_ "," _element_  
+_element_ &#58;&#58;= _opt-port_ _element-reference_ _opt-port_  
+_element-reference_ &#58;&#58;= _element-name_  
+<tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| _element-name_ "&#58;&#58;" _class_ _opt-config_  
 <tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| _class_ _opt-config_  
 <tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| _group_  
-_element-name_ ::= identifier  
-_opt-port_ ::= "&#91;" _ports_ "&#93;" | _empty_  
-_ports_ ::= portnumber | _ports_ "," portnumber  
-_opt-config_ ::= "(" configstring ")" | _empty_  
-_class_ ::= identifier | "{" _compounds_ "}"  
+_element-name_ &#58;&#58;= identifier  
+_opt-port_ &#58;&#58;= "&#91;" _ports_ "&#93;" | _empty_  
+_ports_ &#58;&#58;= portnumber | _ports_ "," portnumber  
+_opt-config_ &#58;&#58;= "(" configstring ")" | _empty_  
+_class_ &#58;&#58;= identifier | "{" _compounds_ "}"  
 <tt>&nbsp;&nbsp;&nbsp;&nbsp;</tt>| "{" _compounds_ "||" "..." "}"  
-_compounds_ ::= _compound_ | _compounds_ "||" _compound_  
-_compound_ ::= _stmts_ | _opt-formals_ "|" _stmts_  
-_opt-formals_ ::= _formals_ | _empty_  
-_formals_ ::= _formal_ | _formals_ "," _formal_  
-_formal_ ::= parameter | identifier parameter  
-_group_ ::= "(" _stmts_ ")"  
-_elementclassstmt_ ::= "elementclass" identifier _class_  
-_requirestmt_ ::= "require" "(" configstring ")"  
-_definestmt_ ::= "define" "(" configstring ")"  
-_empty_ ::=
+_compounds_ &#58;&#58;= _compound_ | _compounds_ "||" _compound_  
+_compound_ &#58;&#58;= _stmts_ | _opt-formals_ "|" _stmts_  
+_opt-formals_ &#58;&#58;= _formals_ | _empty_  
+_formals_ &#58;&#58;= _formal_ | _formals_ "," _formal_  
+_formal_ &#58;&#58;= parameter | identifier parameter  
+_group_ &#58;&#58;= "(" _stmts_ ")"  
+_elementclassstmt_ &#58;&#58;= "elementclass" identifier _class_  
+_requirestmt_ &#58;&#58;= "require" "(" configstring ")"  
+_definestmt_ &#58;&#58;= "define" "(" configstring ")"  
+_empty_ &#58;&#58;=
 
 See Also
 --------
@@ -746,4 +746,4 @@ Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>
+<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>

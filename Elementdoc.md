@@ -297,7 +297,7 @@ Comment Syntax
 --------------
 
 Each piece of documentation is stored in a single block comment
-‘<tt>/&#42;...&#42;/</tt>’. Two kinds of block comment are recognized:
+‘<tt>/&#42;...&#42;/</tt>’. Two kinds of block comment are recognized&#58;
 
 
 <pre>    /&#42;
@@ -336,7 +336,7 @@ text; they are described in the next section.
     Begin the summary section. This should contain a very short,
     one-line summary of the element’s function. For example, for a
     _Queue_(n)
-    element:
+    element&#58;
     
     <pre>   =s storage
        stores packets in a FIFO queue
@@ -356,7 +356,7 @@ text; they are described in the next section.
     
     
     The <tt>=c</tt> section gives the element’s name and any of its
-    configuration arguments. For example:
+    configuration arguments. For example&#58;
     
     <pre>   =c
        IPEncap(PROTOCOL, SADDR, DADDR)
@@ -364,7 +364,7 @@ text; they are described in the next section.
 
 Configuration arguments should be specified as all-upper-case words. The
     description section will use those upper-case words to talk about the
-    arguments. Use brackets to show that an argument is optional:
+    arguments. Use brackets to show that an argument is optional&#58;
     
     <pre>   =c
        UDPIPEncap(SADDR, SPORT, DADDR, DPORT &#91;, CHECKSUM?&#93;)
@@ -372,7 +372,7 @@ Configuration arguments should be specified as all-upper-case words. The
 
 Do not use anything more complicated than brackets. If an element has
     complex syntax, either use upper-case words and talk about the syntax more
-    in the description section, or give multiple lines:
+    in the description section, or give multiple lines&#58;
     
     <pre>   =c
        ControlSocket(tcp, PORTNUMBER &#91;, READONLY?&#93;)
@@ -382,7 +382,7 @@ Do not use anything more complicated than brackets. If an element has
 * <tt>=io</tt>
 
     Begin the inputs and outputs section. This section mentions how many inputs
-    and outputs the element has. It is usually quite short; for example:
+    and outputs the element has. It is usually quite short; for example&#58;
     
     <pre>   =io
        None
@@ -393,7 +393,7 @@ Do not use anything more complicated than brackets. If an element has
 
     Begin the processing type section. This section mentions the processing
     types of the element’s input and output ports. It is usually quite short; for
-    example:
+    example&#58;
     
     <pre>   =processing
        Push inputs, pull outputs
@@ -422,7 +422,7 @@ Do not use anything more complicated than brackets. If an element has
     handlers that the element installs. _Handlername_ should be the name of
     the handler, and _type_ its type (either ‘<tt>read-only</tt>’,
     ‘<tt>write-only</tt>’, or ‘<tt>read/write</tt>’). The following text should
-    describe that handler. For example:
+    describe that handler. For example&#58;
     
     <pre>   =h capacity read/write
        Returns or sets the queue's capacity.
@@ -432,14 +432,14 @@ Do not use anything more complicated than brackets. If an element has
 
     Begin the "see also" section. Use this section to mention other relevant
     elements and programs, when appropriate. The more references, the better.
-    For example:
+    For example&#58;
     
     <pre>   =a RED, FrontDropQueue
     </pre>The optional _text_ is just part of the body of the section.
     
     
     The references in this section should be either manual page references,
-    like ‘<tt>tcpdump(1)</tt>’, or text references, like ‘RFC 959: File Transfer
+    like ‘<tt>tcpdump(1)</tt>’, or text references, like ‘RFC 959&#58; File Transfer
     Protocol’. However, the first paragraph in the section is special; there,
     you can just give element names without ‘<tt>(n)</tt>’ suffixes.
 
@@ -488,10 +488,10 @@ If one of these references occurs in some other section, it will be
     _format_. Valid <i>format</i>s include ‘html’, ‘man’, and ‘roff’. The
     paragraph ends at the next command or blank line, and it consists of text
     in the given format, not element documentation. For example, this code
-    includes a picture in HTML mode:
+    includes a picture in HTML mode&#58;
     
     <pre>   =for html
-       &lt;p&gt;Here is a pretty picture:
+       &lt;p&gt;Here is a pretty picture&#58;
        &lt;img src="pretty.gif"&gt;&lt;/p&gt;
     
        Back to B&lt;normal text&gt; here.
@@ -517,7 +517,7 @@ treated as text. (Unless it starts with a space or tab; see verbatim text,
 below.) This text is formatted nicely, and perhaps even justified. You can
 use several formatting commands inside normal text; they consist of an
 uppercase letter, followed by ‘<tt>&lt;</tt>’, some text, and ‘<tt>&gt;</tt>’. The
-commands are:
+commands are&#58;
 
 * <tt>B&lt;</tt><i>text</i><tt>&gt;</tt>
 
@@ -551,7 +551,7 @@ commands are:
 
 * <tt>E&lt;</tt><i>name</i><tt>&gt;</tt>
 
-    Print the HTML-style entity named _name_. There are six entities:
+    Print the HTML-style entity named _name_. There are six entities&#58;
     <tt>E&lt;lt&gt;</tt> is ‘&lt;’, <tt>E&lt;gt&gt;</tt> is ‘&gt;’, <tt>E&lt;amp&gt;</tt> is ‘&amp;’,
     <tt>E&lt;solid&gt;</tt> is ‘/’, <tt>E&lt;verbar&gt;</tt> is ‘|’, <tt>E&lt;star&gt;</tt> is ‘&#42;’,
     and <tt>E&lt;eq&gt;</tt> is ‘=’. This is useful for typing one of these characters
@@ -569,11 +569,11 @@ Lines that start with a space or tab character are printed out
 verbatim—that is, without any changes, and with the line breaks and
 indentation you specified. You can’t use formatting commands
 in verbatim text. Verbatim text is useful for showing example code; for
-example:
+example&#58;
 
 
 <pre>  This code
-     q :: Queue;
+     q &#58;&#58; Queue;
      ... -&gt; RED(5, 50, 0.02) -&gt; q -&gt; ...
   adds RED dropping to q.
 </pre>
@@ -632,4 +632,4 @@ Author
 
 Eddie Kohler, kohler@seas.harvard.edu  
 Robert Morris, rtm@lcs.mit.edu  
-<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>
+<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>

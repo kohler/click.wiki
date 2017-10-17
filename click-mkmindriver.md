@@ -153,4 +153,4 @@ Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http://www.read.seas.harvard.edu">http://www.read.seas.harvard.edu</a>
+<a href="http&#58;//www.read.seas.harvard.edu">http&#58;//www.read.seas.harvard.edu</a>

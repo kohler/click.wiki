@@ -29,7 +29,7 @@ RouterLink "element class" has no definition. If you want to execute a
 combined configuration, edit the configuration to replace the RouterLinks
 with real elements representing the relevant link properties. For example,
 this definition gives point-to-point links 10&nbsp;microsecond latency and
-1&nbsp;MBps bandwidth:
+1&nbsp;MBps bandwidth&#58;
 
 
 <pre>   elementclass RouterLink { $srcclass, $srcargs, $dstclass, $dstargs |
@@ -82,7 +82,7 @@ or
 element, you can use its device name argument instead of its name.
 
 Link options are one-way, so if there is a duplex connection, you will need
-to give two arguments: ‘A.eth0=B.eth1 B.eth1=A.eth0’, for example. You can
+to give two arguments&#58; ‘A.eth0=B.eth1 B.eth1=A.eth0’, for example. You can
 also support more than two routers sharing a link; for example,
 ‘A.eth0=B.eth1 A.eth0=C.eth2’.
 
@@ -160,4 +160,4 @@ Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>
+<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>

@@ -116,7 +116,7 @@ will use the standard input or output instead, as appropriate.
     Click kernel module; see
     **--uninstall**.
 
-* **-U**, <b>--user=</b><i>USER</i>&#91;:<i>GROUP</i>&#93;
+* **-U**, <b>--user=</b><i>USER</i>&#91;&#58;<i>GROUP</i>&#93;
 
     Set the user ID and group ID of the /click directory hierarchy to
     _USER_
@@ -167,7 +167,7 @@ Exit Status
 -----------
 
 **Click-install**
-exits with one of the following return values:
+exits with one of the following return values&#58;
 
 * **0**
 
@@ -198,4 +198,4 @@ Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>
+<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>

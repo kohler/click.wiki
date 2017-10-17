@@ -32,7 +32,7 @@ compiled packages, are combined into an archive and written to the standard
 output. You can install such an archive into the
 **click.o**(8)
 Linux kernel module with
-**click-install**(1):
+**click-install**(1)&#58;
 <br>  
 <pre>  % click-devirtualize -k CONFIGURATION | click-install
 </pre>The
@@ -118,7 +118,7 @@ will use the standard input or output instead, as appropriate.
     _file_.
     This file can contain any number of lines. Comments start with ‘&#35;’;
     non-blank, non-comment lines should have devirtualization directives. There
-    is currently one directive: "noclass
+    is currently one directive&#58; "noclass
     _class1 class2_..."
     is equivalent to several ‘--no-devirtualize
     <i>class</i>i’
@@ -145,4 +145,4 @@ Author
 ------
 
 Eddie Kohler, kohler@seas.harvard.edu  
-<a href="http://www.pdos.lcs.mit.edu/click/">http://www.pdos.lcs.mit.edu/click/</a>
+<a href="http&#58;//www.pdos.lcs.mit.edu/click/">http&#58;//www.pdos.lcs.mit.edu/click/</a>
