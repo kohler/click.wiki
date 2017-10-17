@@ -54,7 +54,7 @@ As a kernel thread.
 
 <div class="level3">
 
-Grid is a set of protocols for routing in multi-hop ad-hoc wireless networks. See [http://pdos.lcs.mit.edu/grid](https://web.archive.org/web/20161107021801/http://pdos.lcs.mit.edu/grid "http://pdos.lcs.mit.edu/grid") for further details.
+Grid is a set of protocols for routing in multi-hop ad-hoc wireless networks. See [http://pdos.lcs.mit.edu/grid](http://pdos.lcs.mit.edu/grid "http://pdos.lcs.mit.edu/grid") for further details.
 
 </div>
 
@@ -78,7 +78,7 @@ Edit and run conf/make-ip-conf.pl script to generate a full Click IP router
 
 <div class="level3">
 
-Click uses push/pull processing and some elements continuously generate push/pull requests even if no packets are present. See [http://pdos.csail.mit.edu/papers/click:tocs00/paper.pdf](https://web.archive.org/web/20161107021801/http://pdos.csail.mit.edu/papers/click:tocs00/paper.pdf "http://pdos.csail.mit.edu/papers/click:tocs00/paper.pdf") for more details.
+Click uses push/pull processing and some elements continuously generate push/pull requests even if no packets are present. See [http://pdos.csail.mit.edu/papers/click:tocs00/paper.pdf](http://pdos.csail.mit.edu/papers/click:tocs00/paper.pdf "http://pdos.csail.mit.edu/papers/click:tocs00/paper.pdf") for more details.
 
 </div>
 
@@ -88,7 +88,7 @@ Click uses push/pull processing and some elements continuously generate push/pul
 
 <div class="level3">
 
-Benjie Chen, who designed the extensions, never wrote a document describing how to do this. For now, you'll have to look at our additions to Linux's 'struct device', and the way they are used by our drivers. You can always write us and ask for help: [click@pdos.lcs.mit.edu](https://web.archive.org/web/20161107021801/mailto:click@pdos.lcs.mit.edu "click@pdos.lcs.mit.edu").
+Benjie Chen, who designed the extensions, never wrote a document describing how to do this. For now, you'll have to look at our additions to Linux's 'struct device', and the way they are used by our drivers. You can always write us and ask for help: [click@pdos.lcs.mit.edu](mailto:click@pdos.lcs.mit.edu "click@pdos.lcs.mit.edu").
 
 </div>
 
@@ -128,7 +128,7 @@ void add_handlers();		// set up element handlers
 int initialize(ErrorHandler *);	// initialize element
 void cleanup(CleanupStage);	// clean up element state</pre>
 
-All these functions are described in the [Click programming manual](https://web.archive.org/web/20161107021801/http://www.read.cs.ucla.edu/click/doxygen/ "http://www.read.cs.ucla.edu/click/doxygen/"), which is constructed from comments in the source code.
+All these functions are described in the [Click programming manual](http://www.read.cs.ucla.edu/click/doxygen/ "http://www.read.cs.ucla.edu/click/doxygen/"), which is constructed from comments in the source code.
 
 Make sure that your .cc file exports the element class with EXPORT_ELEMENT. For example, the nullelement.cc file ends with:
 
