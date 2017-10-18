@@ -14,7 +14,7 @@ Yes. But Click is currently running on hundreds of thousands of active networkin
 
 <div class="level3">
 
-Try a version of Linux for which we distribute a specific patch. See the INSTALL file for a list of patches.
+Try a version of Linux for which we distribute a specific patch. See the INSTALL file for a list of patches. Alternatively you may want to try the userlevel mode that does not require to compile against Linux headers.
 
 </div>
 
@@ -22,7 +22,8 @@ Try a version of Linux for which we distribute a specific patch. See the INSTALL
 
 <div class="level3">
 
-On a 700 MHz Pentium III, we could get 456,000 64-byte packets a second through a Click router with eight active DEC Tulip fast Ethernet cards. Current rates are also good.
+On a 700 MHz Pentium III, we could get 456,000 64-byte packets a second through a Click router with eight active DEC Tulip fast Ethernet cards.
+Using a more recent Intel Xeon E5 at 2.4 Ghz, the Click router can handle around 4GBps of 64-byte packets (~7.5MPPS) per CPU cores in userlevel mode with DPDK.
 
 </div>
 
@@ -38,7 +39,7 @@ Device driver improvements, including polling, and language-level optimizations.
 
 <div class="level3">
 
-You should be able to do that right now if you use DEC Tulip fast Ethernet cards or Intel E1000 gigabit Ethernet cards. These are the main device drivers that we have changed to use our polling extensions to Linux.
+You should be able to do that right now if you use DEC Tulip fast Ethernet cards or Intel E1000 gigabit Ethernet cards. These are the main device drivers that we have changed to use our polling extensions to Linux. For the recent numbers, any DPDK-compatible multi-gigabit NICs such as Intel 82599 or Intel X(L)710 will do.
 
 </div>
 
@@ -62,7 +63,7 @@ Grid is a set of protocols for routing in multi-hop ad-hoc wireless networks. Se
 
 <div class="level3">
 
-Use Google search with the site:pdos.csail.mit.edu tag.
+Use Google search with the site:pdos.csail.mit.edu tag. Note that the mailing list does not exists anymore.
 
 </div>
 
