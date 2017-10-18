@@ -98,6 +98,21 @@ will use the standard input or output instead, as appropriate.
     threads.  Only available if Click was configured with the
     --enable-user-multithread option.
 
+* **-a**
+
+* **--affinity**
+
+    Pin all threads to cores exclusively. Thread 0 to core 0, thread 1
+    to core 1, ...
+
+* **--dpdk DPDK_ARGS --**
+
+    Run in DPDK mode, passing DPDK_ARGS to the DPDK EAL. Only available
+    if Click was configured with the --enable-dpdk option. The options 
+    --threads and -a will be ignored when using DPDK. Use the DPDK EAL
+    -c or -l arguments instead. Please refer to the DPDK documentation
+    for more informations about EAL arguments.
+
 * **--simtime**
 
     Run in simulation time rather than real time, turning Click into an
