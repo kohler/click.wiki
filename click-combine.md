@@ -69,11 +69,11 @@ supply the option
 If
 _e1_
 is a
-**ToDevice**(n) element, then you can use its device name argument instead of its name.
+[<b>ToDevice</b>](ToDevice) element, then you can use its device name argument instead of its name.
 Similarly, if
 _e2_
 is a
-**PollDevice**(n) or
+[<b>PollDevice</b>](PollDevice) or
 **FromDevice**(n) element, you can use its device name argument instead of its name.
 
 Link options are one-way, so if there is a duplex connection, you will need
@@ -144,7 +144,7 @@ will use the standard input or output instead, as appropriate.
 See Also
 --------
 
-[<b>click-uncombine</b>](click-uncombine), [<b>click-xform</b>](click-xform), [<b>click</b>](Language), **PollDevice**(n), **FromDevice**(n), **ToDevice**(n)
+[<b>click-uncombine</b>](click-uncombine), [<b>click-xform</b>](click-xform), [<b>click</b>](Language), [<b>PollDevice</b>](PollDevice), **FromDevice**(n), [<b>ToDevice</b>](ToDevice)
 
 Author
 ------

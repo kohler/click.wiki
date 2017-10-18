@@ -30,7 +30,7 @@ _sink element_.
 Click packet source elements include
 **FromDevice**(n) and
 [<b>InfiniteSource</b>](InfiniteSource); packet sink elements include
-[<b>ToDump</b>](ToDump), **ToDevice**(n), and
+[<b>ToDump</b>](ToDump), [<b>ToDevice</b>](ToDevice), and
 [<b>Discard</b>](Discard) (when it is used as a pull element).    
 
 3. Dead ports on scheduler elements
@@ -131,7 +131,7 @@ will use the standard input or output instead, as appropriate.
 See Also
 --------
 
-[<b>click</b>](Userlevel), [<b>click-install</b>](click-install), [<b>click</b>](Language), [<b>click.o</b>](Linuxmodule), [<b>Discard</b>](Discard), **FromDevice**(n), [<b>InfiniteSource</b>](InfiniteSource), [<b>ToDump</b>](ToDump), **ToDevice**(n)
+[<b>click</b>](Userlevel), [<b>click-install</b>](click-install), [<b>click</b>](Language), [<b>click.o</b>](Linuxmodule), [<b>Discard</b>](Discard), **FromDevice**(n), [<b>InfiniteSource</b>](InfiniteSource), [<b>ToDump</b>](ToDump), [<b>ToDevice</b>](ToDevice)
 
 Author
 ------
