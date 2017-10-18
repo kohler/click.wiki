@@ -53,7 +53,7 @@ Boolean. Determines whether to print each packet's IP length field. Default is
 false.
 * TIMESTAMP —
 Boolean. Determines whether to print each packet's timestamp in seconds since
-1970. Default is true.
+\1970. Default is true.
 * AGGREGATE —
 Boolean. Determines whether to print each packet's aggregate annotation.
 Default is false.

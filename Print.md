@@ -34,7 +34,7 @@ packet data), &#96;HEX' (print packet data in hexadecimal), or &#96;ASCII' (prin
 packet data in plaintext).  Default is &#96;HEX'.
 * TIMESTAMP —
 Boolean.  If true, prints each packet's timestamp in seconds since
-1970.  Default is false.
+\1970.  Default is false.
 * PRINTANNO —
 Boolean.  If true, prints each packet's user annotation bytes.  Default is
 false.

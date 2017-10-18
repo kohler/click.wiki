@@ -26,7 +26,7 @@ Keyword arguments are:
 
 * TIMESTAMP —
 Boolean.  Determines whether to print each packet's timestamp in seconds since
-1970.  Default is false.
+\1970.  Default is false.
 * QUIET —
 Boolean.  If true, don't print any Aironet header info, just
 decapsulate the 802.11 packet and pass it through.  Default is false.

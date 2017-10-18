@@ -29,7 +29,7 @@ Keyword arguments are:
 
 * TIMESTAMP —
 Boolean. Determines whether to print each packet's timestamp in seconds since
-1970. Default is true.
+\1970. Default is true.
 * ETHER —
 Boolean.  Determines whether to print each packet's Ethernet addresses.
 Default is false.
