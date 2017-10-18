@@ -74,7 +74,7 @@ Similarly, if
 _e2_
 is a
 [<b>PollDevice</b>](PollDevice) or
-**FromDevice**(n) element, you can use its device name argument instead of its name.
+[<b>FromDevice</b>](FromDevice) element, you can use its device name argument instead of its name.
 
 Link options are one-way, so if there is a duplex connection, you will need
 to give two arguments: ‘A.eth0=B.eth1 B.eth1=A.eth0’, for example. You can
@@ -144,7 +144,7 @@ will use the standard input or output instead, as appropriate.
 See Also
 --------
 
-[<b>click-uncombine</b>](click-uncombine), [<b>click-xform</b>](click-xform), [<b>click</b>](Language), [<b>PollDevice</b>](PollDevice), **FromDevice**(n), [<b>ToDevice</b>](ToDevice)
+[<b>click-uncombine</b>](click-uncombine), [<b>click-xform</b>](click-xform), [<b>click</b>](Language), [<b>PollDevice</b>](PollDevice), [<b>FromDevice</b>](FromDevice), [<b>ToDevice</b>](ToDevice)
 
 Author
 ------
