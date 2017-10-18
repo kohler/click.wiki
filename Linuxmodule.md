@@ -36,7 +36,7 @@ _handlers_.
 installs a router configuration by writing it to /click/config or
 /click/hotconfig.  The configuration can use most of Click’s element classes
 (see
-**elements**(n)). Several element classes control how the module receives and transmits
+[<b>elements</b>](Elements)). Several element classes control how the module receives and transmits
 packets:
 **FromDevice**(n) and
 [<b>PollDevice</b>](PollDevice) steal packets from devices before Linux processes them,
@@ -292,7 +292,7 @@ through
 See Also
 --------
 
-[<b>click</b>](Userlevel), [<b>click-align</b>](click-align), [<b>click-install</b>](click-install), [<b>click-uninstall</b>](click-uninstall), **insmod**(1), **rmmod**(1), [<b>click</b>](Language), **elements**(n), **FromDevice**(n), [<b>PollDevice</b>](PollDevice), [<b>ToDevice</b>](ToDevice), [<b>FromHost</b>](FromHost), [<b>ToHost</b>](ToHost), [<b>Queue</b>](Queue)
+[<b>click</b>](Userlevel), [<b>click-align</b>](click-align), [<b>click-install</b>](click-install), [<b>click-uninstall</b>](click-uninstall), **insmod**(1), **rmmod**(1), [<b>click</b>](Language), [<b>elements</b>](Elements), **FromDevice**(n), [<b>PollDevice</b>](PollDevice), [<b>ToDevice</b>](ToDevice), [<b>FromHost</b>](FromHost), [<b>ToHost</b>](ToHost), [<b>Queue</b>](Queue)
 
 Author
 ------

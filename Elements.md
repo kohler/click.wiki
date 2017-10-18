@@ -153,6 +153,7 @@ Network Devices
 ---------------
 
 * **[DPDKInfo](DPDKInfo)** — Set DPDK global parameters.
+* **[FromDevice](FromDevice)** — reads packets from network device (Linux kernel)
 * **[FromDevice.u](FromDevice.u)** — reads packets from network device (user-level)
 * **[FromDPDKDevice](FromDPDKDevice)** — reads packets from network device using Intel's DPDK (user-level)
 * **[FromSimDevice.u](FromSimDevice.u)** — reads packets from a simulator device
@@ -787,6 +788,7 @@ Alphabetical list
 * **[ForceUDP](ForceUDP)** — sets UDP packet fields
 * **[FromCapDump](FromCapDump)** — reads packets from a 'cap' output file
 * **[FromDAGDump](FromDAGDump)** — reads packets from a DAG/ERF file
+* **[FromDevice](FromDevice)** — reads packets from network device (Linux kernel)
 * **[FromDevice.u](FromDevice.u)** — reads packets from network device (user-level)
 * **[FromDPDKDevice](FromDPDKDevice)** — reads packets from network device using Intel's DPDK (user-level)
 * **[FromDump](FromDump)** — reads packets from a tcpdump file
