@@ -22,3 +22,5 @@ Welcome to the click wiki.
     * [click-undead](click-undead)
     * [click-uninstall](click-uninstall)
     * [click-xform](click-xform)
+
+* [Click Under the Hood]
