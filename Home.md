@@ -23,4 +23,4 @@ Welcome to the click wiki.
     * [click-uninstall](click-uninstall)
     * [click-xform](click-xform)
 
-* [Click Under the Hood]
+* [Click Under the Hood](Click-Under-the-Hood)
