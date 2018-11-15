@@ -43,7 +43,7 @@ Boolean; available only in the Linux kernel module.  If true, prints the
 current CPU ID for every packet.  Default is false.
 * HEADROOM —
 Boolean.  If true, prints each packet's headroom and tailroom, in the format
-"(h&#91;headroom&#93; t&#91;tailroom&#93;)".  Defaut is false.
+"(h&#91;headroom&#93; t&#91;tailroom&#93;)".  Default is false.
 * ACTIVE —
 Boolean.  If false, don't print messages.  Default is true.
 
